@@ -1,0 +1,494 @@
+{
+  "cask": "telegram",
+  "name": "Telegram for macOS",
+  "detectedAt": "2026-11-29T15:44:37.057Z",
+  "from": {
+    "version": "13.2.0,283494",
+    "appVersion": "13.2.0",
+    "build": "283494",
+    "url": "https://osx.telegram.org/updates/Telegram-13.2.0.283494.app.zip",
+    "sha256": "614418f797eb875fafecfcbcc21cc23a61cfab98c70012cefe6b94a338478c91",
+    "bytes": 169551059,
+    "scannedAt": "2026-11-13T14:47:34.598Z",
+    "fingerprint": "bada9f172dfeef2fe52daea09d2070f7",
+    "report": "reports/2026-11-13__13.2.0_283467__to__13.2.0_283494.json"
+  },
+  "to": {
+    "version": "13.3.0,283603",
+    "appVersion": "13.3.0",
+    "build": "283603",
+    "url": "https://osx.telegram.org/updates/Telegram-13.3.0.283603.app.zip",
+    "sha256": "2c8de112466c3e718f2e39d6f5e459f89c07fe4e327c7376832307e02fdd0f24",
+    "bytes": 169002044,
+    "scannedAt": "2026-11-29T15:44:37.057Z",
+    "fingerprint": "7dddd2341499bbb30482f50a66c501b4"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Telegram",
+      "bundleId": "ru.keepcoder.Telegram"
+    },
+    "from": {
+      "version": "13.2.0",
+      "build": "283494",
+      "takenAt": "2026-11-13T14:47:34.539Z",
+      "path": "Telegram for macOS 13.2.0,283494 (Homebrew cask telegram)"
+    },
+    "to": {
+      "version": "13.3.0",
+      "build": "283603",
+      "takenAt": "2026-11-29T15:44:37.012Z",
+      "path": "Telegram for macOS 13.3.0,283603 (Homebrew cask telegram)"
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "category": "privacy",
+        "change": "added",
+        "title": "Can now ask for access to System audio recording",
+        "detail": "NSAudioCaptureUsageDescription: “Telegram records the sound of your calls on this Mac when you turn on call summaries for the AI Assistant.”",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "updater",
+        "change": "changed",
+        "title": "Update signing key changed",
+        "detail": "Future updates are verified against a different key. Confirm this with the developer.",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: Autoupdate",
+        "detail": "team 6N38VWS5BX",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: TelegramUpdateDelta",
+        "detail": "team 6N38VWS5BX",
+        "where": [
+          "Contents/Helpers/TelegramUpdateDelta"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: SharedCore.framework",
+        "detail": "sharedcore.SharedCore · v1.0 · team 6N38VWS5BX",
+        "where": [
+          "Contents/Frameworks/SharedCore.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New helper app: Updater.app",
+        "detail": "org.sparkle-project.Sparkle.Updater · v2.9.6 · team 6N38VWS5BX",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AIAssistantUI_AIAssistantUI.bundle",
+        "detail": "aiassistantui.AIAssistantUI.resources",
+        "where": [
+          "Contents/Resources/AIAssistantUI_AIAssistantUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AlertsUI_AlertsUI.bundle",
+        "detail": "alertsui.AlertsUI.resources",
+        "where": [
+          "Contents/Resources/AlertsUI_AlertsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LocalAgent_LocalAgent.bundle",
+        "detail": "localagent.LocalAgent.resources",
+        "where": [
+          "Contents/Resources/LocalAgent_LocalAgent.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LocalAnimations_LocalAnimations.bundle",
+        "detail": "localanimations.LocalAnimations.resources",
+        "where": [
+          "Contents/Resources/LocalAnimations_LocalAnimations.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PeerInfoUI_PeerInfoUI.bundle",
+        "detail": "peerinfoui.PeerInfoUI.resources",
+        "where": [
+          "Contents/Resources/PeerInfoUI_PeerInfoUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: StoriesUI_StoriesUI.bundle",
+        "detail": "storiesui.StoriesUI.resources",
+        "where": [
+          "Contents/Resources/StoriesUI_StoriesUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SwiftMath_SwiftMath.bundle",
+        "detail": "swiftmath.SwiftMath.resources",
+        "where": [
+          "Contents/XPCServices/DocumentFastService.xpc/Contents/Resources/SwiftMath_SwiftMath.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SwiftMath_SwiftMath.bundle",
+        "detail": "swiftmath.SwiftMath.resources",
+        "where": [
+          "Contents/XPCServices/DocumentRecognitionService.xpc/Contents/Resources/SwiftMath_SwiftMath.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SwiftMath_SwiftMath.bundle",
+        "detail": "swiftmath.SwiftMath.resources",
+        "where": [
+          "Contents/XPCServices/DocumentService.xpc/Contents/Resources/SwiftMath_SwiftMath.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: WidgetSandbox_WidgetSandboxResources.bundle",
+        "detail": "widget-sandbox.WidgetSandboxResources.resources",
+        "where": [
+          "Contents/XPCServices/WidgetService.xpc/Contents/Resources/WidgetSandbox_WidgetSandboxResources.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: CallsMediaHelper.xpc",
+        "detail": "org.telegram.calls.RemoteVideo · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox",
+        "where": [
+          "Contents/XPCServices/CallsMediaHelper.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: CodeHighlightService.xpc",
+        "detail": "ru.keepcoder.Telegram.CodeHighlight · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/CodeHighlightService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: DocumentFastService.xpc",
+        "detail": "ru.keepcoder.Telegram.DocumentFast · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/DocumentFastService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: DocumentRecognitionService.xpc",
+        "detail": "ru.keepcoder.Telegram.DocumentRecognition · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/DocumentRecognitionService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: DocumentService.xpc",
+        "detail": "ru.keepcoder.Telegram.Document · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/DocumentService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: ImageDecodeService.xpc",
+        "detail": "ru.keepcoder.Telegram.ImageDecode · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/ImageDecodeService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: ImageDecodeService.xpc",
+        "detail": "ru.keepcoder.Telegram.ImageDecode · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/ImageDecodeService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LottieRenderService.xpc",
+        "detail": "ru.keepcoder.Telegram.LottieRender · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/LottieRenderService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LottieRenderService.xpc",
+        "detail": "ru.keepcoder.Telegram.LottieRender · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/LottieRenderService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: MediaDecodeService.xpc",
+        "detail": "ru.keepcoder.Telegram.MediaDecode · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/MediaDecodeService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: MediaDecodeStandbyService.xpc",
+        "detail": "ru.keepcoder.Telegram.MediaDecodeStandby · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/MediaDecodeStandbyService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: ModelPreviewService.xpc",
+        "detail": "ru.keepcoder.Telegram.ModelPreviewService · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/ModelPreviewService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: WidgetService.xpc",
+        "detail": "ru.keepcoder.Telegram.WidgetService · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/WidgetService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain anthropic.com",
+        "detail": "console.anthropic.com",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain openai.com",
+        "detail": "platform.openai.com",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain openrouter.ai",
+        "detail": "openrouter.ai",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain telegram.dog",
+        "detail": "telegram.dog",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain x.ai",
+        "detail": "console.x.ai",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed executable: fileop",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/fileop"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed helper app: Autoupdate.app",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: HTMLBubbles_HTMLBubbles.bundle",
+        "where": [
+          "Contents/Resources/HTMLBubbles_HTMLBubbles.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: twidget_Twidget3D.bundle",
+        "where": [
+          "Contents/Resources/twidget_Twidget3D.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: WidgetSandbox_WidgetSandbox.bundle",
+        "where": [
+          "Contents/Resources/WidgetSandbox_WidgetSandbox.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: WidgetSandbox_WidgetSandbox.bundle",
+        "where": [
+          "Contents/XPCServices/WidgetEngineService.xpc/Contents/Resources/WidgetSandbox_WidgetSandbox.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed XPC service: WidgetEngineService.xpc",
+        "where": [
+          "Contents/XPCServices/WidgetEngineService.xpc"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Sparkle.framework 1.21.0 90-gfce013f → 2.9.6",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "31 domains no longer mentioned",
+        "detail": "blackpawn.com, bobatkins.com, cemyuksel.com, desmos.com, euclideanspace.com, fox-toolkit.org, gamedev.net, geomalgorithms.com, greenend.org.uk, ideone.com, indiana.edu, jacksondunstan.com, jsperf.com, khronos.org, mathworks.com, oodesign.com, paulbourke.net, ppsloan.org, regex101.com, rorydriscoll.com, russellcottrell.com, serverfault.com, stackexchange.com, stackoverflow.com, stanford.edu, terathon.com, threejs.org, uiuc.edu, wikipedia.org, wolfram.com, youtu.be"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "maps.apple.com",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -13.8 MB (-3.6%), files 730 → 376"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 13.2.0 (283494) → 13.3.0 (283603)"
+      }
+    ],
+    "counts": {
+      "high": 2,
+      "notable": 32,
+      "info": 12
+    },
+    "identical": false
+  }
+}
