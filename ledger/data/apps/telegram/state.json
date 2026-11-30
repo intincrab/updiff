@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "13.3.0,283611",
+      "appVersion": "13.3.0",
+      "build": "283611",
+      "url": "https://osx.telegram.org/updates/Telegram-13.3.0.283611.app.zip",
+      "sha256": "ff6e505ec131c14e95a1223efd4a0a630a861bd097f85a521b247b3d6e43c293",
+      "bytes": 168998325,
+      "scannedAt": "2026-11-30T19:32:45.580Z",
+      "fingerprint": "3c8399dc3bf12a08c3fca1ff77386dc2",
+      "report": "reports/2026-11-30__13.3.0_283603__to__13.3.0_283611.json"
+    },
+    {
       "version": "13.3.0,283603",
       "appVersion": "13.3.0",
       "build": "283603",
@@ -37,17 +48,17 @@
   "name": "Telegram for macOS",
   "homepage": "https://macos.telegram.org/",
   "desc": "Messaging app with a focus on speed and security",
-  "lastCheckedAt": "2026-11-29T15:44:28.263Z",
+  "lastCheckedAt": "2026-11-30T19:32:32.223Z",
   "latest": {
-    "version": "13.3.0,283603",
+    "version": "13.3.0,283611",
     "appVersion": "13.3.0",
-    "build": "283603",
-    "url": "https://osx.telegram.org/updates/Telegram-13.3.0.283603.app.zip",
-    "sha256": "2c8de112466c3e718f2e39d6f5e459f89c07fe4e327c7376832307e02fdd0f24",
-    "bytes": 169002044,
-    "scannedAt": "2026-11-29T15:44:37.057Z",
-    "fingerprint": "7dddd2341499bbb30482f50a66c501b4",
-    "report": "reports/2026-11-29__13.2.0_283494__to__13.3.0_283603.json"
+    "build": "283611",
+    "url": "https://osx.telegram.org/updates/Telegram-13.3.0.283611.app.zip",
+    "sha256": "ff6e505ec131c14e95a1223efd4a0a630a861bd097f85a521b247b3d6e43c293",
+    "bytes": 168998325,
+    "scannedAt": "2026-11-30T19:32:45.580Z",
+    "fingerprint": "3c8399dc3bf12a08c3fca1ff77386dc2",
+    "report": "reports/2026-11-30__13.3.0_283603__to__13.3.0_283611.json"
   },
   "bundleId": "ru.keepcoder.Telegram"
 }

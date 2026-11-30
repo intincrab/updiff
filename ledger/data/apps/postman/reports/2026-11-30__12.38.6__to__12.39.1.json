@@ -1,0 +1,75 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-11-30T19:32:31.736Z",
+  "from": {
+    "version": "12.38.6",
+    "appVersion": "12.38.6",
+    "build": "12.38.6",
+    "url": "https://dl.pstmn.io/download/version/12.38.6/osx_arm64",
+    "sha256": "1cdc02f00668e9d9f15e73a2489a3f665538bdebc01c1db2dbc4e40589dd2aff",
+    "bytes": 210083750,
+    "scannedAt": "2026-11-27T16:51:46.008Z",
+    "fingerprint": "4eb96be41bd5399c381431abcdfe82c0",
+    "report": "reports/2026-11-27__12.38.5__to__12.38.6.json"
+  },
+  "to": {
+    "version": "12.39.1",
+    "appVersion": "12.39.1",
+    "build": "12.39.1",
+    "url": "https://dl.pstmn.io/download/version/12.39.1/osx_arm64",
+    "sha256": "15da7c22c48b528f71ccae41fc58521f6ae026d486533d153d0030016b66ca6f",
+    "bytes": 210090367,
+    "scannedAt": "2026-11-30T19:32:31.736Z",
+    "fingerprint": "7caeab0338a3240760fd457566b49878"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.38.6",
+      "build": "12.38.6",
+      "takenAt": "2026-11-27T16:51:45.615Z",
+      "path": "Postman 12.38.6 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.39.1",
+      "build": "12.39.1",
+      "takenAt": "2026-11-30T19:32:31.078Z",
+      "path": "Postman 12.39.1 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under googleapis.com",
+        "detail": "oauth2.googleapis.com, secretmanager.googleapis.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +64.0 KB (+0.0%), files 3517 → 3517"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.38.6 (12.38.6) → 12.39.1 (12.39.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}
