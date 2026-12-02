@@ -1,0 +1,137 @@
+{
+  "cask": "notion",
+  "name": "Notion",
+  "detectedAt": "2026-12-02T03:10:28.330Z",
+  "from": {
+    "version": "7.44.1",
+    "appVersion": "7.44.1",
+    "build": "7.44.1",
+    "url": "https://desktop-release.notion-static.com/Notion-7.44.1-arm64.dmg",
+    "sha256": "fe9d2db639d202e758ecda773a0367a07e1fae03ae885ded1a458e77cd7b2f43",
+    "bytes": 121500157,
+    "scannedAt": "2026-11-20T15:40:17.581Z",
+    "fingerprint": "246890635265b06fead78d58b414523e",
+    "report": "reports/2026-11-20__7.44.0__to__7.44.1.json"
+  },
+  "to": {
+    "version": "7.46.0",
+    "appVersion": "7.46.0",
+    "build": "7.46.0",
+    "url": "https://desktop-release.notion-static.com/Notion-7.46.0-arm64.dmg",
+    "sha256": "f600359f237da15734419ba714d64dafef5603f6b93bf0e03ed474675d730b60",
+    "bytes": 120647979,
+    "scannedAt": "2026-12-02T03:10:28.330Z",
+    "fingerprint": "5e4172d0f82d8916ec98c867ae15b22a"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Notion",
+      "bundleId": "notion.id"
+    },
+    "from": {
+      "version": "7.44.1",
+      "build": "7.44.1",
+      "takenAt": "2026-11-20T15:40:17.522Z",
+      "path": "Notion 7.44.1 (Homebrew cask notion)"
+    },
+    "to": {
+      "version": "7.46.0",
+      "build": "7.46.0",
+      "takenAt": "2026-12-02T03:10:28.292Z",
+      "path": "Notion 7.46.0 (Homebrew cask notion)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New native Node module: progress_bar.node",
+        "where": [
+          "Contents/Resources/app.asar.unpacked/node_modules/@notionhq/desktop-native-ui/progress_bar.node"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "package",
+        "change": "added",
+        "title": "1 new bundled npm package",
+        "detail": "@notionhq/desktop-native-ui@0.0.0",
+        "where": [
+          "Contents/Resources/app.asar"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain amplitude.com",
+        "detail": "mcp.amplitude.com, mcp.eu.amplitude.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.webpack/main/index.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vercel.com",
+        "detail": "api.vercel.com, vercel.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.webpack/main/index.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed native Node module: progress_bar.node",
+        "where": [
+          "Contents/Resources/app.asar.unpacked/node_modules/@jasonscheirer/native-progress-bar/build/Release/progress_bar.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "removed",
+        "title": "1 bundled npm package removed",
+        "detail": "@jasonscheirer/native-progress-bar"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "43 domains no longer mentioned",
+        "detail": "126.com, 163.com, aol.com, appleid.com, chatgpt.com, claudemcpcontent.com, foxmail.com, gmail.com, gmx.com, gmx.de, googlemail.com, hey.com, hotmail.com, hotmail.fr, icloud.com, kakao.com, live.com, mac.com, mail.com, mail.ru, me.com, msn.com, naver.com, oaiusercontent.com, office.com, office365.com, onetrust.com, outlook.com, pm.me, proton.me, protonmail.com, qq.com, s.io, sentry-cdn.com, sina.com, spotlightjs.com, web.de, yahoo.com, yahoo.com.br, yahoo.fr, yandex.com, yeah.net, zoho.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under notion.com",
+        "detail": "enterprise.dev.notion.com, enterprise.notion.com, enterprise.stg.notion.com",
+        "where": [
+          "Contents/Resources/app.asar:.webpack/main/index.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -4.0 MB (-1.5%), files 156 → 160"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 7.44.1 (7.44.1) → 7.46.0 (7.46.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 4,
+      "info": 6
+    },
+    "identical": false
+  }
+}

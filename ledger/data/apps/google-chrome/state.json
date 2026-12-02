@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "158.0.8127.108",
+      "appVersion": "158.0.8127.108",
+      "build": "8127.108",
+      "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
+      "sha256": "3ac723865e954d488bb7ea8c1d6eb313ca8edce9346b61f942ca4fccaa0649a7",
+      "bytes": 289280846,
+      "scannedAt": "2026-12-02T03:10:24.952Z",
+      "fingerprint": "b3d6d2cb655cf993af6d9fd32f3ab074",
+      "report": "reports/2026-12-02__158.0.8127.89__to__158.0.8127.108.json"
+    },
+    {
       "version": "158.0.8127.89",
       "appVersion": "158.0.8127.89",
       "build": "8127.89",
@@ -72,16 +83,16 @@
   "homepage": "https://www.google.com/chrome/",
   "desc": "Web browser",
   "latest": {
-    "version": "158.0.8127.89",
-    "appVersion": "158.0.8127.89",
-    "build": "8127.89",
+    "version": "158.0.8127.108",
+    "appVersion": "158.0.8127.108",
+    "build": "8127.108",
     "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
-    "sha256": "b7b8c9169275631c1065b865ba2e64bf0f620fa4e507b72c1b5abb5383d2b0f1",
-    "bytes": 289260301,
-    "scannedAt": "2026-11-24T18:01:22.447Z",
-    "fingerprint": "ef71d57d331796628796d5581591023b",
-    "report": "reports/2026-11-24__158.0.8127.37__to__158.0.8127.89.json"
+    "sha256": "3ac723865e954d488bb7ea8c1d6eb313ca8edce9346b61f942ca4fccaa0649a7",
+    "bytes": 289280846,
+    "scannedAt": "2026-12-02T03:10:24.952Z",
+    "fingerprint": "b3d6d2cb655cf993af6d9fd32f3ab074",
+    "report": "reports/2026-12-02__158.0.8127.89__to__158.0.8127.108.json"
   },
   "bundleId": "com.google.Chrome",
-  "lastCheckedAt": "2026-11-30T19:32:12.444Z"
+  "lastCheckedAt": "2026-12-02T03:09:50.848Z"
 }

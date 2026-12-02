@@ -1,0 +1,102 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-12-02T03:10:43.398Z",
+  "from": {
+    "version": "12.39.1",
+    "appVersion": "12.39.1",
+    "build": "12.39.1",
+    "url": "https://dl.pstmn.io/download/version/12.39.1/osx_arm64",
+    "sha256": "15da7c22c48b528f71ccae41fc58521f6ae026d486533d153d0030016b66ca6f",
+    "bytes": 210090367,
+    "scannedAt": "2026-11-30T19:32:31.736Z",
+    "fingerprint": "7caeab0338a3240760fd457566b49878",
+    "report": "reports/2026-11-30__12.38.6__to__12.39.1.json"
+  },
+  "to": {
+    "version": "12.39.2",
+    "appVersion": "12.39.2",
+    "build": "12.39.2",
+    "url": "https://dl.pstmn.io/download/version/12.39.2/osx_arm64",
+    "sha256": "ec9dc05e1ca1702d5e4fcf8de0a7b48898026d9df2f7d0fa257fa44fbd2cf45a",
+    "bytes": 211971378,
+    "scannedAt": "2026-12-02T03:10:43.398Z",
+    "fingerprint": "d038f42188ffd0e6433431ca5d652c21"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.39.1",
+      "build": "12.39.1",
+      "takenAt": "2026-11-30T19:32:31.078Z",
+      "path": "Postman 12.39.1 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.39.2",
+      "build": "12.39.2",
+      "takenAt": "2026-12-02T03:10:43.097Z",
+      "path": "Postman 12.39.2 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain eviware.com",
+        "detail": "eviware.com",
+        "where": [
+          "Contents/Resources/data/postman-cli/postman.bundled.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain internal.api",
+        "detail": "internal.api",
+        "where": [
+          "Contents/Resources/data/postman-cli/postman.bundled.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "4 bundled npm packages changed version",
+        "detail": "@postman/dataset-engine-bin 0.0.1-beta.64 → 0.0.1-beta.71, @postman/dataset-engine-sdk 0.1.0-beta.40 → 0.1.0-beta.41, @postman/ds-engine-bin-darwin-arm64 0.0.1-beta.64 → 0.0.1-beta.71, @postman/performance-test 0.0.80-beta.22 → 0.0.80-beta.29"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under stoplight.io",
+        "detail": "stoplight.io",
+        "where": [
+          "Contents/Resources/data/postman-cli/postman.bundled.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +7.7 MB (+1.7%), files 3517 → 3521"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.39.1 (12.39.1) → 12.39.2 (12.39.2)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 2,
+      "info": 4
+    },
+    "identical": false
+  }
+}

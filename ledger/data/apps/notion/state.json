@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "7.46.0",
+      "appVersion": "7.46.0",
+      "build": "7.46.0",
+      "url": "https://desktop-release.notion-static.com/Notion-7.46.0-arm64.dmg",
+      "sha256": "f600359f237da15734419ba714d64dafef5603f6b93bf0e03ed474675d730b60",
+      "bytes": 120647979,
+      "scannedAt": "2026-12-02T03:10:28.330Z",
+      "fingerprint": "5e4172d0f82d8916ec98c867ae15b22a",
+      "report": "reports/2026-12-02__7.44.1__to__7.46.0.json"
+    },
+    {
       "version": "7.44.1",
       "appVersion": "7.44.1",
       "build": "7.44.1",
@@ -59,17 +70,17 @@
   "name": "Notion",
   "homepage": "https://www.notion.com/",
   "desc": "App to write, plan, collaborate, and get organised",
-  "lastCheckedAt": "2026-11-30T19:32:12.761Z",
+  "lastCheckedAt": "2026-12-02T03:10:25.061Z",
   "latest": {
-    "version": "7.44.1",
-    "appVersion": "7.44.1",
-    "build": "7.44.1",
-    "url": "https://desktop-release.notion-static.com/Notion-7.44.1-arm64.dmg",
-    "sha256": "fe9d2db639d202e758ecda773a0367a07e1fae03ae885ded1a458e77cd7b2f43",
-    "bytes": 121500157,
-    "scannedAt": "2026-11-20T15:40:17.581Z",
-    "fingerprint": "246890635265b06fead78d58b414523e",
-    "report": "reports/2026-11-20__7.44.0__to__7.44.1.json"
+    "version": "7.46.0",
+    "appVersion": "7.46.0",
+    "build": "7.46.0",
+    "url": "https://desktop-release.notion-static.com/Notion-7.46.0-arm64.dmg",
+    "sha256": "f600359f237da15734419ba714d64dafef5603f6b93bf0e03ed474675d730b60",
+    "bytes": 120647979,
+    "scannedAt": "2026-12-02T03:10:28.330Z",
+    "fingerprint": "5e4172d0f82d8916ec98c867ae15b22a",
+    "report": "reports/2026-12-02__7.44.1__to__7.46.0.json"
   },
   "bundleId": "notion.id"
 }

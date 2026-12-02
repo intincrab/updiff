@@ -1,0 +1,74 @@
+{
+  "cask": "arc",
+  "name": "Arc",
+  "detectedAt": "2026-12-02T03:09:14.983Z",
+  "from": {
+    "version": "1.174.3,91540",
+    "appVersion": "1.174.3",
+    "build": "91540",
+    "url": "https://releases.arc.net/release/Arc-1.174.3-91540.zip",
+    "sha256": "635b589e560762bde2d0b43bc7135328e5d4039a2110fc943286ac191c64b4d0",
+    "bytes": 469740279,
+    "scannedAt": "2026-11-25T17:28:10.498Z",
+    "fingerprint": "0c49b22f4e9f38e9b16b0233d95d4114",
+    "report": "reports/2026-11-25__1.174.2_91442__to__1.174.3_91540.json"
+  },
+  "to": {
+    "version": "1.175.0,91669",
+    "appVersion": "1.175.0",
+    "build": "91669",
+    "url": "https://releases.arc.net/release/Arc-1.175.0-91669.zip",
+    "sha256": "f45b74abb58b8547f61eaba1001a5ef111d0a71f6e6188fe5def8c949008f945",
+    "bytes": 469884113,
+    "scannedAt": "2026-12-02T03:09:14.983Z",
+    "fingerprint": "a2ec28000997ed60e70b094f205faa70"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Arc",
+      "bundleId": "company.thebrowser.Browser"
+    },
+    "from": {
+      "version": "1.174.3",
+      "build": "91540",
+      "takenAt": "2026-11-25T17:28:10.241Z",
+      "path": "Arc 1.174.3,91540 (Homebrew cask arc)"
+    },
+    "to": {
+      "version": "1.175.0",
+      "build": "91669",
+      "takenAt": "2026-12-02T03:09:14.828Z",
+      "path": "Arc 1.175.0,91669 (Homebrew cask arc)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Lottie.framework 1.0 → 4.4.3",
+        "where": [
+          "Contents/Frameworks/Lottie.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +538.0 KB (+0.1%), files 1112 → 1113"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.174.3 (91540) → 1.175.0 (91669)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}

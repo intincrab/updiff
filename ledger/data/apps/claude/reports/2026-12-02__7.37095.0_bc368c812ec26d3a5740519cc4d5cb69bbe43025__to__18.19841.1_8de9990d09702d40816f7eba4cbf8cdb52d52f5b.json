@@ -1,0 +1,544 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-02T03:09:29.397Z",
+  "from": {
+    "version": "7.37095.0,bc368c812ec26d3a5740519cc4d5cb69bbe43025",
+    "appVersion": "7.37095.0",
+    "build": "7.37095.0",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/7.37095.0/Claude-bc368c812ec26d3a5740519cc4d5cb69bbe43025.zip",
+    "sha256": "800806556cacece6bdacbb9f3aef1849a9ed8d6fc2ee0eb2ed881a098d094eab",
+    "bytes": 407313465,
+    "scannedAt": "2026-11-25T17:29:33.348Z",
+    "fingerprint": "f4941b1adc558540dec9648d09841f5c",
+    "report": "reports/2026-11-25__6.28899.6_2f5fc59b2d1c672dd9dced86720c50f48cca0cf9__to__7.37095.0_bc368c812ec26d3a5740519cc4d5cb69bbe43025.json"
+  },
+  "to": {
+    "version": "18.19841.1,8de9990d09702d40816f7eba4cbf8cdb52d52f5b",
+    "appVersion": "18.19841.1",
+    "build": "18.19841.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.zip",
+    "sha256": "dd349468cd1705cc73f34e392cb3f912e7723cc1af72786c5b77e55c4b4bd96e",
+    "bytes": 413966225,
+    "scannedAt": "2026-12-02T03:09:29.397Z",
+    "fingerprint": "267080bf364b5749b76bc98823155d6b"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "7.37095.0",
+      "build": "7.37095.0",
+      "takenAt": "2026-11-25T17:29:33.277Z",
+      "path": "Claude 7.37095.0,bc368c812ec26d3a5740519cc4d5cb69bbe43025 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "18.19841.1",
+      "build": "18.19841.1",
+      "takenAt": "2026-12-02T03:09:29.351Z",
+      "path": "Claude 18.19841.1,8de9990d09702d40816f7eba4cbf8cdb52d52f5b (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 45.3.3 → 45.4.1",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain aleeas.com",
+        "detail": "aleeas.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain anonaddy.com",
+        "detail": "anonaddy.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain anonaddy.me",
+        "detail": "anonaddy.me (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain avocat.fr",
+        "detail": "avocat.fr (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain foo.com",
+        "detail": "foo.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/previewRefusalWorker-DFNr4Jfm.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gamil.com",
+        "detail": "gamil.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gmai.com",
+        "detail": "gmai.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gmaill.com",
+        "detail": "gmaill.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gmal.com",
+        "detail": "gmal.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gmial.com",
+        "detail": "gmial.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gmil.com",
+        "detail": "gmil.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gmsil.com",
+        "detail": "gmsil.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gnail.com",
+        "detail": "gnail.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain healthmail.ie",
+        "detail": "healthmail.ie (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotamil.com",
+        "detail": "hotamil.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotmai.com",
+        "detail": "hotmai.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotmal.com",
+        "detail": "hotmal.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotmial.com",
+        "detail": "hotmial.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotmil.com",
+        "detail": "hotmil.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotnail.com",
+        "detail": "hotnail.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hscni.net",
+        "detail": "hscni.net (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain iclud.com",
+        "detail": "iclud.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain icluod.com",
+        "detail": "icluod.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain icoud.com",
+        "detail": "icoud.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain idf.il",
+        "detail": "idf.il (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain mail.mil",
+        "detail": "mail.mil (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain mozmail.com",
+        "detail": "mozmail.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain nhs.net",
+        "detail": "nhs.net (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain nhs.uk",
+        "detail": "wales.nhs.uk (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain notaires.fr",
+        "detail": "notaires.fr (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain otulook.com",
+        "detail": "otulook.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain oultook.com",
+        "detail": "oultook.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlok.com",
+        "detail": "outlok.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outloo.com",
+        "detail": "outloo.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain passinbox.com",
+        "detail": "passinbox.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c686e6975-BGFSfDX_.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain protonmial.com",
+        "detail": "protonmial.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain yaho.com",
+        "detail": "yaho.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain yahooo.com",
+        "detail": "yahooo.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain yhaoo.com",
+        "detail": "yhaoo.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain yhoo.com",
+        "detail": "yhoo.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-chrome-H9OfsO5D.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "8 domains no longer mentioned",
+        "detail": "electoralcommission.org.uk, mac.com, me.com, msn.com, pm.me, protonmail.ch, rocketmail.com, service-public.fr"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "developer.apple.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c49d37e5f-Dv93hMib.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under claude.com",
+        "detail": "slack.mcp.claude.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c24f06d42-CeGuDLuz.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under example.com",
+        "detail": "standins.a.example.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c6eed310c-DwyeYFIW.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "developers.google.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/cad23927a-4zAV44V5.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under claudeusercontent.com",
+        "detail": "pages.claudeusercontent.com, pages.staging.claudeusercontent.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/engine.worker-CdvEEfVw.js",
+          "Contents/Resources/ion-dist.asar:assets/rumEncoder.worker-Dlt3VnQp.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-BXYMu0rv.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under googleapis.com",
+        "detail": "chatmcp.googleapis.com, classroommcp.googleapis.com, people.googleapis.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c24f06d42-CeGuDLuz.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/cad23927a-4zAV44V5.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +16.6 MB (+1.7%), files 315 → 315"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 7.37095.0 (7.37095.0) → 18.19841.1 (18.19841.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 41,
+      "info": 9
+    },
+    "identical": false
+  }
+}

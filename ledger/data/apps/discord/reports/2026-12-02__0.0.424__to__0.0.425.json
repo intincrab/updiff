@@ -1,0 +1,84 @@
+{
+  "cask": "discord",
+  "name": "Discord",
+  "detectedAt": "2026-12-02T03:09:50.717Z",
+  "from": {
+    "version": "0.0.424",
+    "appVersion": "0.0.424",
+    "build": "0.0.424",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.424/Discord.dmg",
+    "sha256": "38617824808249eecce6377d6e467936bf695f62662dbcf372e95c930a7b7e4d",
+    "bytes": 234017026,
+    "scannedAt": "2026-11-24T18:00:26.461Z",
+    "fingerprint": "b993e32225d72857e32252e3e5ec01b7",
+    "report": "reports/2026-11-24__0.0.423__to__0.0.424.json"
+  },
+  "to": {
+    "version": "0.0.425",
+    "appVersion": "0.0.425",
+    "build": "0.0.425",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.425/Discord.dmg",
+    "sha256": "771f23f0f5e9c79560e61c991b75f313c05ecf3f7c923518acf0d4c0775f3e6e",
+    "bytes": 233973859,
+    "scannedAt": "2026-12-02T03:09:50.717Z",
+    "fingerprint": "47ddf851dea981af08559eed50cbf0f4"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Discord",
+      "bundleId": "com.hnc.Discord"
+    },
+    "from": {
+      "version": "0.0.424",
+      "build": "0.0.424",
+      "takenAt": "2026-11-24T18:00:26.407Z",
+      "path": "Discord 0.0.424 (Homebrew cask discord)"
+    },
+    "to": {
+      "version": "0.0.425",
+      "build": "0.0.425",
+      "takenAt": "2026-12-02T03:09:50.587Z",
+      "path": "Discord 0.0.425 (Homebrew cask discord)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 44.11.4 → 44.11.5",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain docs.rs",
+        "detail": "docs.rs",
+        "where": [
+          "Contents/Resources/updater.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -512.3 KB (-0.1%), files 286 → 286"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 0.0.424 (0.0.424) → 0.0.425 (0.0.425)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 2,
+      "info": 2
+    },
+    "identical": false
+  }
+}

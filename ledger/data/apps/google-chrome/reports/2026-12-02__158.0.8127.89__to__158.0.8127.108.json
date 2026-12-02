@@ -1,0 +1,74 @@
+{
+  "cask": "google-chrome",
+  "name": "Google Chrome",
+  "detectedAt": "2026-12-02T03:10:24.952Z",
+  "from": {
+    "version": "158.0.8127.89",
+    "appVersion": "158.0.8127.89",
+    "build": "8127.89",
+    "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
+    "sha256": "b7b8c9169275631c1065b865ba2e64bf0f620fa4e507b72c1b5abb5383d2b0f1",
+    "bytes": 289260301,
+    "scannedAt": "2026-11-24T18:01:22.447Z",
+    "fingerprint": "ef71d57d331796628796d5581591023b",
+    "report": "reports/2026-11-24__158.0.8127.37__to__158.0.8127.89.json"
+  },
+  "to": {
+    "version": "158.0.8127.108",
+    "appVersion": "158.0.8127.108",
+    "build": "8127.108",
+    "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
+    "sha256": "3ac723865e954d488bb7ea8c1d6eb313ca8edce9346b61f942ca4fccaa0649a7",
+    "bytes": 289280846,
+    "scannedAt": "2026-12-02T03:10:24.952Z",
+    "fingerprint": "b3d6d2cb655cf993af6d9fd32f3ab074"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Google Chrome",
+      "bundleId": "com.google.Chrome"
+    },
+    "from": {
+      "version": "158.0.8127.89",
+      "build": "8127.89",
+      "takenAt": "2026-11-24T18:01:16.183Z",
+      "path": "Google Chrome 158.0.8127.89 (Homebrew cask google-chrome)"
+    },
+    "to": {
+      "version": "158.0.8127.108",
+      "build": "8127.108",
+      "takenAt": "2026-12-02T03:10:24.732Z",
+      "path": "Google Chrome 158.0.8127.108 (Homebrew cask google-chrome)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Google Chrome Framework.framework 158.0.8127.89 → 158.0.8127.108",
+        "where": [
+          "Contents/Frameworks/Google Chrome Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -1.0 MB (-0.1%), files 385 → 385"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 158.0.8127.89 (8127.89) → 158.0.8127.108 (8127.108)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}
