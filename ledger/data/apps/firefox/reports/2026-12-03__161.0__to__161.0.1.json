@@ -1,0 +1,65 @@
+{
+  "cask": "firefox",
+  "name": "Mozilla Firefox",
+  "detectedAt": "2026-12-03T07:55:00.295Z",
+  "from": {
+    "version": "161.0",
+    "appVersion": "161.0",
+    "build": "16126.11.18",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/mac/en-US/Firefox%20161.0.dmg",
+    "sha256": "18f398ada9ba9faa5458dc01c2a68fc7df35517283be2e7a421a0867c5f47f83",
+    "bytes": 167399384,
+    "scannedAt": "2026-11-24T18:00:41.315Z",
+    "fingerprint": "f9e385fe32eab7f3c650b78884116bb9",
+    "report": "reports/2026-11-24__160.0.1__to__161.0.json"
+  },
+  "to": {
+    "version": "161.0.1",
+    "appVersion": "161.0.1",
+    "build": "16126.11.30",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
+    "sha256": "ca0d765e5c4bbf95015aafedafcbfb3a5dfd610cbf3287d84f84e82812e48956",
+    "bytes": 166986443,
+    "scannedAt": "2026-12-03T07:55:00.295Z",
+    "fingerprint": "da14df993af1985f02b2693cc16c1a62"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Firefox",
+      "bundleId": "org.mozilla.firefox"
+    },
+    "from": {
+      "version": "161.0",
+      "build": "16126.11.18",
+      "takenAt": "2026-11-24T18:00:41.268Z",
+      "path": "Mozilla Firefox 161.0 (Homebrew cask firefox)"
+    },
+    "to": {
+      "version": "161.0.1",
+      "build": "16126.11.30",
+      "takenAt": "2026-12-03T07:55:00.206Z",
+      "path": "Mozilla Firefox 161.0.1 (Homebrew cask firefox)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -1.0 MB (-0.2%), files 110 → 110"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 161.0 (16126.11.18) → 161.0.1 (16126.11.30)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

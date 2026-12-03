@@ -1,0 +1,947 @@
+{
+  "cask": "telegram",
+  "name": "Telegram for macOS",
+  "detectedAt": "2026-12-03T07:55:35.826Z",
+  "from": {
+    "version": "13.3.0,283611",
+    "appVersion": "13.3.0",
+    "build": "283611",
+    "url": "https://osx.telegram.org/updates/Telegram-13.3.0.283611.app.zip",
+    "sha256": "ff6e505ec131c14e95a1223efd4a0a630a861bd097f85a521b247b3d6e43c293",
+    "bytes": 168998325,
+    "scannedAt": "2026-11-30T19:32:45.580Z",
+    "fingerprint": "3c8399dc3bf12a08c3fca1ff77386dc2",
+    "report": "reports/2026-11-30__13.3.0_283603__to__13.3.0_283611.json"
+  },
+  "to": {
+    "version": "13.4.0,283645",
+    "appVersion": "13.4.0",
+    "build": "283645",
+    "url": "https://osx.telegram.org/updates/Telegram-13.4.0.283645.app.zip",
+    "sha256": "1cf0f8edc022693978b67d62e90cc40c8d2fa5e22272d29a2e48406d4a46cce1",
+    "bytes": 222837665,
+    "scannedAt": "2026-12-03T07:55:35.826Z",
+    "fingerprint": "edcd8363c8b2d98d5862f1ff38d17ea2"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Telegram",
+      "bundleId": "ru.keepcoder.Telegram"
+    },
+    "from": {
+      "version": "13.3.0",
+      "build": "283611",
+      "takenAt": "2026-11-30T19:32:45.530Z",
+      "path": "Telegram for macOS 13.3.0,283611 (Homebrew cask telegram)"
+    },
+    "to": {
+      "version": "13.4.0",
+      "build": "283645",
+      "takenAt": "2026-12-03T07:55:35.712Z",
+      "path": "Telegram for macOS 13.4.0,283645 (Homebrew cask telegram)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AboutFeatureUI_AboutFeatureUI.bundle",
+        "detail": "aboutfeatureui.AboutFeatureUI.resources",
+        "where": [
+          "Contents/Resources/AboutFeatureUI_AboutFeatureUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AddTonBalanceUI_AddTonBalanceUI.bundle",
+        "detail": "addtonbalanceui.AddTonBalanceUI.resources",
+        "where": [
+          "Contents/Resources/AddTonBalanceUI_AddTonBalanceUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AffiliateUI_AffiliateUI.bundle",
+        "detail": "affiliateui.AffiliateUI.resources",
+        "where": [
+          "Contents/Resources/AffiliateUI_AffiliateUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AssistantStudio_AssistantStudio.bundle",
+        "detail": "assistantstudio.AssistantStudio.resources",
+        "where": [
+          "Contents/Resources/AssistantStudio_AssistantStudio.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AudioPlayerUI_AudioPlayerUI.bundle",
+        "detail": "audioplayerui.AudioPlayerUI.resources",
+        "where": [
+          "Contents/Resources/AudioPlayerUI_AudioPlayerUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AuthUI_AuthUI.bundle",
+        "detail": "authui.AuthUI.resources",
+        "where": [
+          "Contents/Resources/AuthUI_AuthUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: AvatarEditorUI_AvatarEditorUI.bundle",
+        "detail": "avatareditorui.AvatarEditorUI.resources",
+        "where": [
+          "Contents/Resources/AvatarEditorUI_AvatarEditorUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: BoostUI_BoostUI.bundle",
+        "detail": "boostui.BoostUI.resources",
+        "where": [
+          "Contents/Resources/BoostUI_BoostUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: BusinessUI_BusinessUI.bundle",
+        "detail": "businessui.BusinessUI.resources",
+        "where": [
+          "Contents/Resources/BusinessUI_BusinessUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: CalendarUI_CalendarUI.bundle",
+        "detail": "calendarui.CalendarUI.resources",
+        "where": [
+          "Contents/Resources/CalendarUI_CalendarUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: CallsUI_CallsUI.bundle",
+        "detail": "callsui.CallsUI.resources",
+        "where": [
+          "Contents/Resources/CallsUI_CallsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChangePhoneNumberUI_ChangePhoneNumberUI.bundle",
+        "detail": "changephonenumberui.ChangePhoneNumberUI.resources",
+        "where": [
+          "Contents/Resources/ChangePhoneNumberUI_ChangePhoneNumberUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChannelAdminUI_ChannelAdminUI.bundle",
+        "detail": "channeladminui.ChannelAdminUI.resources",
+        "where": [
+          "Contents/Resources/ChannelAdminUI_ChannelAdminUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChannelSettingsUI_ChannelSettingsUI.bundle",
+        "detail": "channelsettingsui.ChannelSettingsUI.resources",
+        "where": [
+          "Contents/Resources/ChannelSettingsUI_ChannelSettingsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChatExportUI_ChatExportUI.bundle",
+        "detail": "chatexportui.ChatExportUI.resources",
+        "where": [
+          "Contents/Resources/ChatExportUI_ChatExportUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChatHistoryModel_ChatHistoryModel.bundle",
+        "detail": "chathistorymodel.ChatHistoryModel.resources",
+        "where": [
+          "Contents/Resources/ChatHistoryModel_ChatHistoryModel.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChatListUI_ChatListUI.bundle",
+        "detail": "chatlistui.ChatListUI.resources",
+        "where": [
+          "Contents/Resources/ChatListUI_ChatListUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ChatUI_ChatUI.bundle",
+        "detail": "chatui.ChatUI.resources",
+        "where": [
+          "Contents/Resources/ChatUI_ChatUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: CommunityUI_CommunityUI.bundle",
+        "detail": "communityui.CommunityUI.resources",
+        "where": [
+          "Contents/Resources/CommunityUI_CommunityUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ComposeUI_ComposeUI.bundle",
+        "detail": "composeui.ComposeUI.resources",
+        "where": [
+          "Contents/Resources/ComposeUI_ComposeUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: CrashRecoveryUI_CrashRecoveryUI.bundle",
+        "detail": "crashrecoveryui.CrashRecoveryUI.resources",
+        "where": [
+          "Contents/Resources/CrashRecoveryUI_CrashRecoveryUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: DateSelectorUI_DateSelectorUI.bundle",
+        "detail": "dateselectorui.DateSelectorUI.resources",
+        "where": [
+          "Contents/Resources/DateSelectorUI_DateSelectorUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: EditTagLabelUI_EditTagLabelUI.bundle",
+        "detail": "edittaglabelui.EditTagLabelUI.resources",
+        "where": [
+          "Contents/Resources/EditTagLabelUI_EditTagLabelUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: EntertainmentUI_EntertainmentUI.bundle",
+        "detail": "entertainmentui.EntertainmentUI.resources",
+        "where": [
+          "Contents/Resources/EntertainmentUI_EntertainmentUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: FolderSharingUI_FolderSharingUI.bundle",
+        "detail": "foldersharingui.FolderSharingUI.resources",
+        "where": [
+          "Contents/Resources/FolderSharingUI_FolderSharingUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ForumSettingsUI_ForumSettingsUI.bundle",
+        "detail": "forumsettingsui.ForumSettingsUI.resources",
+        "where": [
+          "Contents/Resources/ForumSettingsUI_ForumSettingsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: GalleryUI_GalleryUI.bundle",
+        "detail": "galleryui.GalleryUI.resources",
+        "where": [
+          "Contents/Resources/GalleryUI_GalleryUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: GigagroupUI_GigagroupUI.bundle",
+        "detail": "gigagroupui.GigagroupUI.resources",
+        "where": [
+          "Contents/Resources/GigagroupUI_GigagroupUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: GroupCallScreenUI_GroupCallScreenUI.bundle",
+        "detail": "groupcallscreenui.GroupCallScreenUI.resources",
+        "where": [
+          "Contents/Resources/GroupCallScreenUI_GroupCallScreenUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: GroupsInCommonUI_GroupsInCommonUI.bundle",
+        "detail": "groupsincommonui.GroupsInCommonUI.resources",
+        "where": [
+          "Contents/Resources/GroupsInCommonUI_GroupsInCommonUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: HiddenSpaceUI_HiddenSpaceUI.bundle",
+        "detail": "hiddenspaceui.HiddenSpaceUI.resources",
+        "where": [
+          "Contents/Resources/HiddenSpaceUI_HiddenSpaceUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: InactiveChannelsUI_InactiveChannelsUI.bundle",
+        "detail": "inactivechannelsui.InactiveChannelsUI.resources",
+        "where": [
+          "Contents/Resources/InactiveChannelsUI_InactiveChannelsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: InputDataUI_InputDataUI.bundle",
+        "detail": "inputdataui.InputDataUI.resources",
+        "where": [
+          "Contents/Resources/InputDataUI_InputDataUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: InstantPageUI_InstantPageUI.bundle",
+        "detail": "instantpageui.InstantPageUI.resources",
+        "where": [
+          "Contents/Resources/InstantPageUI_InstantPageUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: InviteLinksUI_InviteLinksUI.bundle",
+        "detail": "invitelinksui.InviteLinksUI.resources",
+        "where": [
+          "Contents/Resources/InviteLinksUI_InviteLinksUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LocationUI_LocationUI.bundle",
+        "detail": "locationui.LocationUI.resources",
+        "where": [
+          "Contents/Resources/LocationUI_LocationUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomCompiler.bundle",
+        "detail": "loom.LoomCompiler.resources",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/LoomCompileService.xpc/Contents/Resources/Loom_LoomCompiler.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomCompiler.bundle",
+        "detail": "loom.LoomCompiler.resources",
+        "where": [
+          "Contents/Resources/Loom_LoomCompiler.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomCompiler.bundle",
+        "detail": "loom.LoomCompiler.resources",
+        "where": [
+          "Contents/XPCServices/LoomCompileService.xpc/Contents/Resources/Loom_LoomCompiler.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomUI.bundle",
+        "detail": "loom.LoomUI.resources",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/Resources/Loom_LoomUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomUI.bundle",
+        "detail": "loom.LoomUI.resources",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/LoomCompileService.xpc/Contents/Resources/Loom_LoomUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomUI.bundle",
+        "detail": "loom.LoomUI.resources",
+        "where": [
+          "Contents/Resources/Loom_LoomUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Loom_LoomUI.bundle",
+        "detail": "loom.LoomUI.resources",
+        "where": [
+          "Contents/XPCServices/LoomCompileService.xpc/Contents/Resources/Loom_LoomUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LoomPlugins_LoomPlugins.bundle",
+        "detail": "loomplugins.LoomPlugins.resources",
+        "where": [
+          "Contents/Resources/LoomPlugins_LoomPlugins.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LoomTelegram_LoomTelegram.bundle",
+        "detail": "loomtelegram.LoomTelegram.resources",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/Resources/LoomTelegram_LoomTelegram.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LoomTelegram_LoomTelegram.bundle",
+        "detail": "loomtelegram.LoomTelegram.resources",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/LoomCompileService.xpc/Contents/Resources/LoomTelegram_LoomTelegram.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LoomTelegram_LoomTelegram.bundle",
+        "detail": "loomtelegram.LoomTelegram.resources",
+        "where": [
+          "Contents/Resources/LoomTelegram_LoomTelegram.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LoomTelegram_LoomTelegram.bundle",
+        "detail": "loomtelegram.LoomTelegram.resources",
+        "where": [
+          "Contents/XPCServices/LoomCompileService.xpc/Contents/Resources/LoomTelegram_LoomTelegram.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: MediaRecorderUI_MediaRecorderUI.bundle",
+        "detail": "mediarecorderui.MediaRecorderUI.resources",
+        "where": [
+          "Contents/Resources/MediaRecorderUI_MediaRecorderUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ModelPreviewUI_ModelPreviewUI.bundle",
+        "detail": "modelpreviewui.ModelPreviewUI.resources",
+        "where": [
+          "Contents/Resources/ModelPreviewUI_ModelPreviewUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: MonetizationUI_MonetizationUI.bundle",
+        "detail": "monetizationui.MonetizationUI.resources",
+        "where": [
+          "Contents/Resources/MonetizationUI_MonetizationUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: NewsUI_NewsUI.bundle",
+        "detail": "newsui.NewsUI.resources",
+        "where": [
+          "Contents/Resources/NewsUI_NewsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PasscodeUI_PasscodeUI.bundle",
+        "detail": "passcodeui.PasscodeUI.resources",
+        "where": [
+          "Contents/Resources/PasscodeUI_PasscodeUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PasskeysUI_PasskeysUI.bundle",
+        "detail": "passkeysui.PasskeysUI.resources",
+        "where": [
+          "Contents/Resources/PasskeysUI_PasskeysUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PassportUI_PassportUI.bundle",
+        "detail": "passportui.PassportUI.resources",
+        "where": [
+          "Contents/Resources/PassportUI_PassportUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PaymentsUI_PaymentsUI.bundle",
+        "detail": "paymentsui.PaymentsUI.resources",
+        "where": [
+          "Contents/Resources/PaymentsUI_PaymentsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PeerMediaUI_PeerMediaUI.bundle",
+        "detail": "peermediaui.PeerMediaUI.resources",
+        "where": [
+          "Contents/Resources/PeerMediaUI_PeerMediaUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PeerModerationUI_PeerModerationUI.bundle",
+        "detail": "peermoderationui.PeerModerationUI.resources",
+        "where": [
+          "Contents/Resources/PeerModerationUI_PeerModerationUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PollResultsUI_PollResultsUI.bundle",
+        "detail": "pollresultsui.PollResultsUI.resources",
+        "where": [
+          "Contents/Resources/PollResultsUI_PollResultsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PremiumUI_PremiumUI.bundle",
+        "detail": "premiumui.PremiumUI.resources",
+        "where": [
+          "Contents/Resources/PremiumUI_PremiumUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: PreviewSenderUI_PreviewSenderUI.bundle",
+        "detail": "previewsenderui.PreviewSenderUI.resources",
+        "where": [
+          "Contents/Resources/PreviewSenderUI_PreviewSenderUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ProxyUI_ProxyUI.bundle",
+        "detail": "proxyui.ProxyUI.resources",
+        "where": [
+          "Contents/Resources/ProxyUI_ProxyUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: QuickSwitcher_QuickSwitcher.bundle",
+        "detail": "quickswitcher.QuickSwitcher.resources",
+        "where": [
+          "Contents/Resources/QuickSwitcher_QuickSwitcher.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ReportUI_ReportUI.bundle",
+        "detail": "reportui.ReportUI.resources",
+        "where": [
+          "Contents/Resources/ReportUI_ReportUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SelectColorUI_SelectColorUI.bundle",
+        "detail": "selectcolorui.SelectColorUI.resources",
+        "where": [
+          "Contents/Resources/SelectColorUI_SelectColorUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SelectCountryUI_SelectCountryUI.bundle",
+        "detail": "selectcountryui.SelectCountryUI.resources",
+        "where": [
+          "Contents/Resources/SelectCountryUI_SelectCountryUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SelectPeersUI_SelectPeersUI.bundle",
+        "detail": "selectpeersui.SelectPeersUI.resources",
+        "where": [
+          "Contents/Resources/SelectPeersUI_SelectPeersUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SessionsUI_SessionsUI.bundle",
+        "detail": "sessionsui.SessionsUI.resources",
+        "where": [
+          "Contents/Resources/SessionsUI_SessionsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SettingsUI_SettingsUI.bundle",
+        "detail": "settingsui.SettingsUI.resources",
+        "where": [
+          "Contents/Resources/SettingsUI_SettingsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ShareUI_ShareUI.bundle",
+        "detail": "shareui.ShareUI.resources",
+        "where": [
+          "Contents/Resources/ShareUI_ShareUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SidebarUI_SidebarUI.bundle",
+        "detail": "sidebarui.SidebarUI.resources",
+        "where": [
+          "Contents/Resources/SidebarUI_SidebarUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: StarsUI_StarsUI.bundle",
+        "detail": "starsui.StarsUI.resources",
+        "where": [
+          "Contents/Resources/StarsUI_StarsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: StatisticsUI_StatisticsUI.bundle",
+        "detail": "statisticsui.StatisticsUI.resources",
+        "where": [
+          "Contents/Resources/StatisticsUI_StatisticsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: StickerSettingsUI_StickerSettingsUI.bundle",
+        "detail": "stickersettingsui.StickerSettingsUI.resources",
+        "where": [
+          "Contents/Resources/StickerSettingsUI_StickerSettingsUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: TranslateUI_TranslateUI.bundle",
+        "detail": "translateui.TranslateUI.resources",
+        "where": [
+          "Contents/Resources/TranslateUI_TranslateUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: VerifyAgeUI_VerifyAgeUI.bundle",
+        "detail": "verifyageui.VerifyAgeUI.resources",
+        "where": [
+          "Contents/Resources/VerifyAgeUI_VerifyAgeUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: WallpaperUI_WallpaperUI.bundle",
+        "detail": "wallpaperui.WallpaperUI.resources",
+        "where": [
+          "Contents/Resources/WallpaperUI_WallpaperUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: WebAppUI_WebAppUI.bundle",
+        "detail": "webappui.WebAppUI.resources",
+        "where": [
+          "Contents/Resources/WebAppUI_WebAppUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: WidgetUI_WidgetUI.bundle",
+        "detail": "widgetui.WidgetUI.resources",
+        "where": [
+          "Contents/Resources/WidgetUI_WidgetUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: AudioDecodeService.xpc",
+        "detail": "ru.keepcoder.Telegram.AudioDecodeService · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/AudioDecodeService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LiveCaptionsService.xpc",
+        "detail": "ru.keepcoder.Telegram.LiveCaptions · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/LiveCaptionsService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LoomAssetService.xpc",
+        "detail": "ru.keepcoder.Telegram.LoomAssetService · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/LoomAssetService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LoomCMSVerifier.xpc",
+        "detail": "ru.keepcoder.Telegram.LoomCMSVerifier · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/LoomCMSVerifier.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LoomCompileService.xpc",
+        "detail": "ru.keepcoder.Telegram.LoomCompile · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/LoomCompileService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New XPC service: LoomCompileService.xpc",
+        "detail": "ru.keepcoder.Telegram.LoomCompile · v1.0 · team 6N38VWS5BX · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string",
+        "where": [
+          "Contents/XPCServices/LoomCompileService.xpc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain githubusercontent.com",
+        "detail": "raw.githubusercontent.com",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "itunes.apple.com",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under telegram.org",
+        "detail": "core.telegram.org",
+        "where": [
+          "Contents/XPCServices/LoomCompileService.xpc/Contents/MacOS/LoomCompileService",
+          "Contents/PlugIns/TelegramShare.appex/Contents/XPCServices/LoomCompileService.xpc/Contents/MacOS/LoomCompileService",
+          "Contents/PlugIns/TelegramShare.appex/Contents/MacOS/TelegramShare"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +103.4 MB (+28.0%), files 376 → 1180"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 13.3.0 (283611) → 13.4.0 (283645)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 86,
+      "info": 4
+    },
+    "identical": false
+  }
+}

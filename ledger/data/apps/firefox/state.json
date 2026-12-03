@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "161.0.1",
+      "appVersion": "161.0.1",
+      "build": "16126.11.30",
+      "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
+      "sha256": "ca0d765e5c4bbf95015aafedafcbfb3a5dfd610cbf3287d84f84e82812e48956",
+      "bytes": 166986443,
+      "scannedAt": "2026-12-03T07:55:00.295Z",
+      "fingerprint": "da14df993af1985f02b2693cc16c1a62",
+      "report": "reports/2026-12-03__161.0__to__161.0.1.json"
+    },
+    {
       "version": "161.0",
       "appVersion": "161.0",
       "build": "16126.11.18",
@@ -48,17 +59,17 @@
   "name": "Mozilla Firefox",
   "homepage": "https://www.mozilla.org/firefox/",
   "desc": "Web browser",
-  "lastCheckedAt": "2026-12-02T03:09:50.821Z",
+  "lastCheckedAt": "2026-12-03T07:54:45.067Z",
   "latest": {
-    "version": "161.0",
-    "appVersion": "161.0",
-    "build": "16126.11.18",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/mac/en-US/Firefox%20161.0.dmg",
-    "sha256": "18f398ada9ba9faa5458dc01c2a68fc7df35517283be2e7a421a0867c5f47f83",
-    "bytes": 167399384,
-    "scannedAt": "2026-11-24T18:00:41.315Z",
-    "fingerprint": "f9e385fe32eab7f3c650b78884116bb9",
-    "report": "reports/2026-11-24__160.0.1__to__161.0.json"
+    "version": "161.0.1",
+    "appVersion": "161.0.1",
+    "build": "16126.11.30",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
+    "sha256": "ca0d765e5c4bbf95015aafedafcbfb3a5dfd610cbf3287d84f84e82812e48956",
+    "bytes": 166986443,
+    "scannedAt": "2026-12-03T07:55:00.295Z",
+    "fingerprint": "da14df993af1985f02b2693cc16c1a62",
+    "report": "reports/2026-12-03__161.0__to__161.0.1.json"
   },
   "bundleId": "org.mozilla.firefox"
 }

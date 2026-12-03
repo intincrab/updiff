@@ -1,0 +1,120 @@
+{
+  "cask": "visual-studio-code",
+  "name": "Microsoft Visual Studio Code",
+  "detectedAt": "2026-12-03T07:55:54.397Z",
+  "from": {
+    "version": "1.148.0",
+    "appVersion": "1.148.0",
+    "build": "1.148.0",
+    "url": "https://update.code.visualstudio.com/1.148.0/darwin-arm64/stable",
+    "sha256": "5a6d11ecf8bed45860f81379bc55d1551e561c37076cb4ab8e2c562b3017e183",
+    "bytes": 390423209,
+    "scannedAt": "2026-11-25T17:30:15.362Z",
+    "fingerprint": "eb5c09e1c748b7568875a3601b42bbd3",
+    "report": "reports/2026-11-25__1.147.0__to__1.148.0.json"
+  },
+  "to": {
+    "version": "1.149.0",
+    "appVersion": "1.149.0",
+    "build": "1.149.0",
+    "url": "https://update.code.visualstudio.com/1.149.0/darwin-arm64/stable",
+    "sha256": "5e93e551fefb60e6eda2766b5a7e04f856b510bb9d55a9a6783a4a483dba63b0",
+    "bytes": 383920492,
+    "scannedAt": "2026-12-03T07:55:54.397Z",
+    "fingerprint": "6af06667b18daf21d0f520ae876e5d2e"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Code",
+      "bundleId": "com.microsoft.VSCode"
+    },
+    "from": {
+      "version": "1.148.0",
+      "build": "1.148.0",
+      "takenAt": "2026-11-25T17:30:15.069Z",
+      "path": "Microsoft Visual Studio Code 1.148.0 (Homebrew cask visual-studio-code)"
+    },
+    "to": {
+      "version": "1.149.0",
+      "build": "1.149.0",
+      "takenAt": "2026-12-03T07:55:54.082Z",
+      "path": "Microsoft Visual Studio Code 1.149.0 (Homebrew cask visual-studio-code)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 43.8.10 → 43.8.13",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "package",
+        "change": "added",
+        "title": "2 new bundled npm packages",
+        "detail": "bl@4.1.0, chownr@1.1.4",
+        "where": [
+          "Contents/Resources/app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain foo.bar",
+        "detail": "foo.bar",
+        "where": [
+          "Contents/Resources/app/extensions/pdf-preview/preview-out/index.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain xfa.org",
+        "detail": "www.xfa.org",
+        "where": [
+          "Contents/Resources/app/extensions/pdf-preview/preview-out/pdfjs/pdf.worker.min.mjs"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed native Node module: msal-node-runtime.node",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/msal-node-runtime.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "2 domains no longer mentioned",
+        "detail": "cloud.microsoft, deno.land"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -29.3 MB (-2.9%), files 3457 → 3292"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.148.0 (1.148.0) → 1.149.0 (1.149.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 4,
+      "info": 4
+    },
+    "identical": false
+  }
+}

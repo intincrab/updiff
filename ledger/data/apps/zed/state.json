@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "1.31.0",
+      "appVersion": "1.31.0",
+      "build": "20261202.153132",
+      "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.dmg",
+      "sha256": "bc101faab896a34f4f10f09ccb39edbbccc06aa4ba8b220703b6173d7284abf0",
+      "bytes": 90717172,
+      "scannedAt": "2026-12-03T07:56:24.991Z",
+      "fingerprint": "46d9010f0da171d9253111764b710dd2",
+      "report": "reports/2026-12-03__1.30.2__to__1.31.0.json"
+    },
+    {
       "version": "1.30.2",
       "appVersion": "1.30.2",
       "build": "20261125.161922",
@@ -48,17 +59,17 @@
   "name": "Zed",
   "homepage": "https://zed.dev/",
   "desc": "Multiplayer code editor",
-  "lastCheckedAt": "2026-12-02T03:10:43.607Z",
+  "lastCheckedAt": "2026-12-03T07:56:22.214Z",
   "latest": {
-    "version": "1.30.2",
-    "appVersion": "1.30.2",
-    "build": "20261125.161922",
-    "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/Zed-aarch64.dmg",
-    "sha256": "36ab60379627730fc3ac6ab79bc57dba7a1cf6d6df8117b8e22190d9b639fff5",
-    "bytes": 88057394,
-    "scannedAt": "2026-11-26T17:08:49.939Z",
-    "fingerprint": "42796b4173f68ebee501f7eb281f5176",
-    "report": "reports/2026-11-26__1.29.3__to__1.30.2.json"
+    "version": "1.31.0",
+    "appVersion": "1.31.0",
+    "build": "20261202.153132",
+    "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.dmg",
+    "sha256": "bc101faab896a34f4f10f09ccb39edbbccc06aa4ba8b220703b6173d7284abf0",
+    "bytes": 90717172,
+    "scannedAt": "2026-12-03T07:56:24.991Z",
+    "fingerprint": "46d9010f0da171d9253111764b710dd2",
+    "report": "reports/2026-12-03__1.30.2__to__1.31.0.json"
   },
   "bundleId": "dev.zed.Zed"
 }

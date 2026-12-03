@@ -1,0 +1,109 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-03T07:54:44.689Z",
+  "from": {
+    "version": "26.1120.50957",
+    "appVersion": "26.1120.50957",
+    "build": "30866",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1120.50957.zip",
+    "sha256": "2c16671fcaad5291a2f6be135e1282961d5342639c3db55514a1af1a881dde6f",
+    "bytes": 662370089,
+    "scannedAt": "2026-11-25T17:29:23.827Z",
+    "fingerprint": "975a7e8793e1d67b3bd3ada67ad0e9fb",
+    "report": "reports/2026-11-25__26.1120.41243__to__26.1120.50957.json"
+  },
+  "to": {
+    "version": "26.1123.92249",
+    "appVersion": "26.1123.92249",
+    "build": "32874",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.92249.zip",
+    "sha256": "a67e5722b0ec0a6c8e695a4f31d65761dcf61b4009abf3ba48023b5d0893c475",
+    "bytes": 654272830,
+    "scannedAt": "2026-12-03T07:54:44.689Z",
+    "fingerprint": "ee4bacc84fb587c8a72b1005a2bd5c2f"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1120.50957",
+      "build": "30866",
+      "takenAt": "2026-11-25T17:29:23.401Z",
+      "path": "ChatGPT 26.1120.50957 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1123.92249",
+      "build": "32874",
+      "takenAt": "2026-12-03T07:54:44.142Z",
+      "path": "ChatGPT 26.1123.92249 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain 163.com",
+        "detail": "163.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/470903.4b19772fe3.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain brew.sh",
+        "detail": "formulae.brew.sh",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain url.provided",
+        "detail": "no.url.provided",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "3 bundled npm packages changed version",
+        "detail": "@oai/cua 0.2.8 → 0.2.9, @oai/cua-repl 0.1.6 → 0.1.8, @oai/sky 0.7.26 → 0.8.0"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "3 domains no longer mentioned",
+        "detail": "openai.comtracing, provided.localioreadcafilesource, provided.localoverflow"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -22.3 MB (-1.6%), files 3228 → 3240"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1120.50957 (30866) → 26.1123.92249 (32874)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 3,
+      "info": 4
+    },
+    "identical": false
+  }
+}
