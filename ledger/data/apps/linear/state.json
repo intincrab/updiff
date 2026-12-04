@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "1.32.9",
+      "appVersion": "1.32.9",
+      "build": "1.32.9",
+      "url": "https://releases.linear.app/Linear-1.32.9-universal.dmg",
+      "sha256": "e68d7a425f298d69112a10f6ad64bea79b917befc0a365799065bd26aea20351",
+      "bytes": 235054347,
+      "scannedAt": "2026-12-04T15:07:37.820Z",
+      "fingerprint": "88ed5d5a9613dce3e5db933d2871e6ac",
+      "report": "reports/2026-12-04__1.32.8__to__1.32.9.json"
+    },
+    {
       "version": "1.32.8",
       "appVersion": "1.32.8",
       "build": "1.32.8",
@@ -15,16 +26,17 @@
   "name": "Linear",
   "homepage": "https://linear.app/",
   "desc": "App to manage software development and track bugs",
-  "lastCheckedAt": "2026-12-03T07:55:00.792Z",
+  "lastCheckedAt": "2026-12-04T15:07:28.799Z",
   "latest": {
-    "version": "1.32.8",
-    "appVersion": "1.32.8",
-    "build": "1.32.8",
-    "url": "https://releases.linear.app/Linear-1.32.8-universal.dmg",
-    "sha256": "08d42b917bc44068231d47a9e14ae9fdac2ca95fa6b451e810fcda0f756ed4a3",
-    "bytes": 234444861,
-    "scannedAt": "2026-11-07T17:44:59.259Z",
-    "fingerprint": "1bb744c7a33fb60d16017f600e566db7"
+    "version": "1.32.9",
+    "appVersion": "1.32.9",
+    "build": "1.32.9",
+    "url": "https://releases.linear.app/Linear-1.32.9-universal.dmg",
+    "sha256": "e68d7a425f298d69112a10f6ad64bea79b917befc0a365799065bd26aea20351",
+    "bytes": 235054347,
+    "scannedAt": "2026-12-04T15:07:37.820Z",
+    "fingerprint": "88ed5d5a9613dce3e5db933d2871e6ac",
+    "report": "reports/2026-12-04__1.32.8__to__1.32.9.json"
   },
   "bundleId": "com.linear"
 }

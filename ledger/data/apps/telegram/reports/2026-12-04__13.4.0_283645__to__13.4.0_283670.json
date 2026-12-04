@@ -1,0 +1,65 @@
+{
+  "cask": "telegram",
+  "name": "Telegram for macOS",
+  "detectedAt": "2026-12-04T15:08:29.100Z",
+  "from": {
+    "version": "13.4.0,283645",
+    "appVersion": "13.4.0",
+    "build": "283645",
+    "url": "https://osx.telegram.org/updates/Telegram-13.4.0.283645.app.zip",
+    "sha256": "1cf0f8edc022693978b67d62e90cc40c8d2fa5e22272d29a2e48406d4a46cce1",
+    "bytes": 222837665,
+    "scannedAt": "2026-12-03T07:55:35.826Z",
+    "fingerprint": "edcd8363c8b2d98d5862f1ff38d17ea2",
+    "report": "reports/2026-12-03__13.3.0_283611__to__13.4.0_283645.json"
+  },
+  "to": {
+    "version": "13.4.0,283670",
+    "appVersion": "13.4.0",
+    "build": "283670",
+    "url": "https://osx.telegram.org/updates/Telegram-13.4.0.283670.app.zip",
+    "sha256": "2c54594ac51fe0b39a5adefa8175c5032d5cb319b3e01907b644fe0782565d69",
+    "bytes": 223552863,
+    "scannedAt": "2026-12-04T15:08:29.100Z",
+    "fingerprint": "9f76a371e2958622705630a21c4bf5f8"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Telegram",
+      "bundleId": "ru.keepcoder.Telegram"
+    },
+    "from": {
+      "version": "13.4.0",
+      "build": "283645",
+      "takenAt": "2026-12-03T07:55:35.712Z",
+      "path": "Telegram for macOS 13.4.0,283645 (Homebrew cask telegram)"
+    },
+    "to": {
+      "version": "13.4.0",
+      "build": "283670",
+      "takenAt": "2026-12-04T15:08:29.002Z",
+      "path": "Telegram for macOS 13.4.0,283670 (Homebrew cask telegram)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +1.3 MB (+0.3%), files 1180 → 1180"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 13.4.0 (283645) → 13.4.0 (283670)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "cask": "warp",
+  "name": "Warp",
+  "detectedAt": "2026-12-04T15:08:43.911Z",
+  "from": {
+    "version": "0.2026.11.18.08.17.stable_06",
+    "appVersion": "0.2026.11.18.08.17.06",
+    "build": "0.2026.11.18.08.17.06",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.11.18.08.17.stable_06&package=dmg",
+    "sha256": "2b21b90a3010a724baf9f5a3a1ff97e34c538c505d098b6f9439e755b7f54fb1",
+    "bytes": 343333375,
+    "scannedAt": "2026-11-26T17:08:27.456Z",
+    "fingerprint": "426537b3e5c58bbe99b141524adff3c5",
+    "report": "reports/2026-11-26__0.2026.11.18.08.17.stable_05__to__0.2026.11.18.08.17.stable_06.json"
+  },
+  "to": {
+    "version": "0.2026.12.02.08.21.stable_02",
+    "appVersion": "0.2026.12.02.08.21.02",
+    "build": "0.2026.12.02.08.21.02",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.12.02.08.21.stable_02&package=dmg",
+    "sha256": "b75b4518947d78c7c1eeb313809e43f3c5d5973a26d4c1e3873475f175eb8cb1",
+    "bytes": 343401162,
+    "scannedAt": "2026-12-04T15:08:43.911Z",
+    "fingerprint": "e4e22e6234c8f5c5c06520524a901cc5"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Warp",
+      "bundleId": "dev.warp.Warp-Stable"
+    },
+    "from": {
+      "version": "0.2026.11.18.08.17.06",
+      "build": "0.2026.11.18.08.17.06",
+      "takenAt": "2026-11-26T17:08:27.289Z",
+      "path": "Warp 0.2026.11.18.08.17.stable_06 (Homebrew cask warp)"
+    },
+    "to": {
+      "version": "0.2026.12.02.08.21.02",
+      "build": "0.2026.12.02.08.21.02",
+      "takenAt": "2026-12-04T15:08:43.501Z",
+      "path": "Warp 0.2026.12.02.08.21.stable_02 (Homebrew cask warp)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain 1password.com",
+        "detail": "developer.1password.com",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain brew.sh",
+        "detail": "docs.brew.sh",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain github.comacceptapplication",
+        "detail": "api.github.comacceptapplication",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain helper--addurl.https",
+        "detail": "github.com.helper--addurl.https",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain signin.dualstack",
+        "detail": "signin.dualstack",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain url.provided",
+        "detail": "no.url.provided",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "4 domains no longer mentioned",
+        "detail": "azure.comvalid, claude.com, helperurl.https, x.ai"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +192.6 KB (+0.0%), files 249 → 251"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 0.2026.11.18.08.17.06 (0.2026.11.18.08.17.06) → 0.2026.12.02.08.21.02 (0.2026.12.02.08.21.02)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 6,
+      "info": 3
+    },
+    "identical": false
+  }
+}

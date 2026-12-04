@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "1.3.12.2781",
+      "appVersion": "1.3.12.2781",
+      "build": "1.3.12.2781",
+      "url": "https://download.scdn.co/SpotifyARM64.dmg",
+      "sha256": "a459bd59a8f96ccc97b41c6adf998f0d8ab7ed66d06694702ee1efa65dd0a0b8",
+      "bytes": 181361212,
+      "scannedAt": "2026-12-04T15:08:17.926Z",
+      "fingerprint": "a768dbdef2f5c942fa9a83d47356cbc0",
+      "report": "reports/2026-12-04__1.3.11.2657__to__1.3.12.2781.json"
+    },
+    {
       "version": "1.3.11.2657",
       "appVersion": "1.3.11.2657",
       "build": "1.3.11.2657",
@@ -48,17 +59,17 @@
   "name": "Spotify",
   "homepage": "https://www.spotify.com/",
   "desc": "Music streaming service",
-  "lastCheckedAt": "2026-12-03T07:55:19.137Z",
+  "lastCheckedAt": "2026-12-04T15:07:56.974Z",
   "latest": {
-    "version": "1.3.11.2657",
-    "appVersion": "1.3.11.2657",
-    "build": "1.3.11.2657",
+    "version": "1.3.12.2781",
+    "appVersion": "1.3.12.2781",
+    "build": "1.3.12.2781",
     "url": "https://download.scdn.co/SpotifyARM64.dmg",
-    "sha256": "4b6f3cf223ef32aa369b678e3f53617a7b05a670adb46bf8d3efb0c217f76bf9",
-    "bytes": 179337839,
-    "scannedAt": "2026-11-27T16:52:27.586Z",
-    "fingerprint": "aaf151cff6d927cb349fead0696c7828",
-    "report": "reports/2026-11-27__1.3.10.2586__to__1.3.11.2657.json"
+    "sha256": "a459bd59a8f96ccc97b41c6adf998f0d8ab7ed66d06694702ee1efa65dd0a0b8",
+    "bytes": 181361212,
+    "scannedAt": "2026-12-04T15:08:17.926Z",
+    "fingerprint": "a768dbdef2f5c942fa9a83d47356cbc0",
+    "report": "reports/2026-12-04__1.3.11.2657__to__1.3.12.2781.json"
   },
   "bundleId": "com.spotify.client"
 }

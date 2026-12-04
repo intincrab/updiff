@@ -1,0 +1,95 @@
+{
+  "cask": "spotify",
+  "name": "Spotify",
+  "detectedAt": "2026-12-04T15:08:17.926Z",
+  "from": {
+    "version": "1.3.11.2657",
+    "appVersion": "1.3.11.2657",
+    "build": "1.3.11.2657",
+    "url": "https://download.scdn.co/SpotifyARM64.dmg",
+    "sha256": "4b6f3cf223ef32aa369b678e3f53617a7b05a670adb46bf8d3efb0c217f76bf9",
+    "bytes": 179337839,
+    "scannedAt": "2026-11-27T16:52:27.586Z",
+    "fingerprint": "aaf151cff6d927cb349fead0696c7828",
+    "report": "reports/2026-11-27__1.3.10.2586__to__1.3.11.2657.json"
+  },
+  "to": {
+    "version": "1.3.12.2781",
+    "appVersion": "1.3.12.2781",
+    "build": "1.3.12.2781",
+    "url": "https://download.scdn.co/SpotifyARM64.dmg",
+    "sha256": "a459bd59a8f96ccc97b41c6adf998f0d8ab7ed66d06694702ee1efa65dd0a0b8",
+    "bytes": 181361212,
+    "scannedAt": "2026-12-04T15:08:17.926Z",
+    "fingerprint": "a768dbdef2f5c942fa9a83d47356cbc0"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Spotify",
+      "bundleId": "com.spotify.client"
+    },
+    "from": {
+      "version": "1.3.11.2657",
+      "build": "1.3.11.2657",
+      "takenAt": "2026-11-27T16:52:27.313Z",
+      "path": "Spotify 1.3.11.2657 (Homebrew cask spotify)"
+    },
+    "to": {
+      "version": "1.3.12.2781",
+      "build": "1.3.12.2781",
+      "takenAt": "2026-12-04T15:08:17.884Z",
+      "path": "Spotify 1.3.12.2781 (Homebrew cask spotify)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: spotify_gpu_probe",
+        "detail": "team 2FNC3A47ZF",
+        "where": [
+          "Contents/MacOS/spotify_gpu_probe"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain demofox.org",
+        "detail": "blog.demofox.org",
+        "where": [
+          "Contents/MacOS/spotify_gpu_probe"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain shadertoy.com",
+        "detail": "www.shadertoy.com",
+        "where": [
+          "Contents/MacOS/spotify_gpu_probe"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +5.0 MB (+1.2%), files 441 → 442"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.3.11.2657 (1.3.11.2657) → 1.3.12.2781 (1.3.12.2781)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 3,
+      "info": 2
+    },
+    "identical": false
+  }
+}

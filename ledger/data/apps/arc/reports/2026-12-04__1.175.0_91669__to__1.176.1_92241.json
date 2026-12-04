@@ -1,0 +1,161 @@
+{
+  "cask": "arc",
+  "name": "Arc",
+  "detectedAt": "2026-12-04T15:06:43.989Z",
+  "from": {
+    "version": "1.175.0,91669",
+    "appVersion": "1.175.0",
+    "build": "91669",
+    "url": "https://releases.arc.net/release/Arc-1.175.0-91669.zip",
+    "sha256": "f45b74abb58b8547f61eaba1001a5ef111d0a71f6e6188fe5def8c949008f945",
+    "bytes": 469884113,
+    "scannedAt": "2026-12-02T03:09:14.983Z",
+    "fingerprint": "a2ec28000997ed60e70b094f205faa70",
+    "report": "reports/2026-12-02__1.174.3_91540__to__1.175.0_91669.json"
+  },
+  "to": {
+    "version": "1.176.1,92241",
+    "appVersion": "1.176.1",
+    "build": "92241",
+    "url": "https://releases.arc.net/release/Arc-1.176.1-92241.zip",
+    "sha256": "5a6e7a0cb3e36a5d1f2f44a8ac8cee775d1419af0cfa27f0c8e3a74dffb0bb30",
+    "bytes": 469593878,
+    "scannedAt": "2026-12-04T15:06:43.989Z",
+    "fingerprint": "b4844642195d1792b3e3f46ff38663fc"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Arc",
+      "bundleId": "company.thebrowser.Browser"
+    },
+    "from": {
+      "version": "1.175.0",
+      "build": "91669",
+      "takenAt": "2026-12-02T03:09:14.828Z",
+      "path": "Arc 1.175.0,91669 (Homebrew cask arc)"
+    },
+    "to": {
+      "version": "1.176.1",
+      "build": "92241",
+      "takenAt": "2026-12-04T15:06:43.640Z",
+      "path": "Arc 1.176.1,92241 (Homebrew cask arc)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain filecrypt.co",
+        "detail": "filecrypt.co",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain freightwaves.com",
+        "detail": "academy.freightwaves.com",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain indianmasterminds.com",
+        "detail": "indianmasterminds.com",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain theshorten.net",
+        "detail": "theshorten.net",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ArcCore.framework 158.0.8127.89 → 158.0.8127.108",
+        "where": [
+          "Contents/Frameworks/ArcCore.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "3 domains no longer mentioned",
+        "detail": "browserinternal.com, filestackapi.com, imgix.net"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under filecrypt.cc",
+        "detail": "filecrypt.cc",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under filecrypt.to",
+        "detail": "filecrypt.to",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under openai.com",
+        "detail": "bzrcdn.openai.com",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under pxf.io",
+        "detail": "temuaffiliateprogram.pxf.io",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -562.5 KB (-0.1%), files 1113 → 1113"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.175.0 (91669) → 1.176.1 (92241)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 4,
+      "info": 8
+    },
+    "identical": false
+  }
+}

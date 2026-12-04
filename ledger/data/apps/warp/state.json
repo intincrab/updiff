@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "0.2026.12.02.08.21.stable_02",
+      "appVersion": "0.2026.12.02.08.21.02",
+      "build": "0.2026.12.02.08.21.02",
+      "url": "https://app.warp.dev/download/brew?version=v0.2026.12.02.08.21.stable_02&package=dmg",
+      "sha256": "b75b4518947d78c7c1eeb313809e43f3c5d5973a26d4c1e3873475f175eb8cb1",
+      "bytes": 343401162,
+      "scannedAt": "2026-12-04T15:08:43.911Z",
+      "fingerprint": "e4e22e6234c8f5c5c06520524a901cc5",
+      "report": "reports/2026-12-04__0.2026.11.18.08.17.stable_06__to__0.2026.12.02.08.21.stable_02.json"
+    },
+    {
       "version": "0.2026.11.18.08.17.stable_06",
       "appVersion": "0.2026.11.18.08.17.06",
       "build": "0.2026.11.18.08.17.06",
@@ -70,17 +81,17 @@
   "name": "Warp",
   "homepage": "https://www.warp.dev/terminal",
   "desc": "Rust-based terminal",
-  "lastCheckedAt": "2026-12-03T07:55:54.722Z",
+  "lastCheckedAt": "2026-12-04T15:08:29.141Z",
   "latest": {
-    "version": "0.2026.11.18.08.17.stable_06",
-    "appVersion": "0.2026.11.18.08.17.06",
-    "build": "0.2026.11.18.08.17.06",
-    "url": "https://app.warp.dev/download/brew?version=v0.2026.11.18.08.17.stable_06&package=dmg",
-    "sha256": "2b21b90a3010a724baf9f5a3a1ff97e34c538c505d098b6f9439e755b7f54fb1",
-    "bytes": 343333375,
-    "scannedAt": "2026-11-26T17:08:27.456Z",
-    "fingerprint": "426537b3e5c58bbe99b141524adff3c5",
-    "report": "reports/2026-11-26__0.2026.11.18.08.17.stable_05__to__0.2026.11.18.08.17.stable_06.json"
+    "version": "0.2026.12.02.08.21.stable_02",
+    "appVersion": "0.2026.12.02.08.21.02",
+    "build": "0.2026.12.02.08.21.02",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.12.02.08.21.stable_02&package=dmg",
+    "sha256": "b75b4518947d78c7c1eeb313809e43f3c5d5973a26d4c1e3873475f175eb8cb1",
+    "bytes": 343401162,
+    "scannedAt": "2026-12-04T15:08:43.911Z",
+    "fingerprint": "e4e22e6234c8f5c5c06520524a901cc5",
+    "report": "reports/2026-12-04__0.2026.11.18.08.17.stable_06__to__0.2026.12.02.08.21.stable_02.json"
   },
   "bundleId": "dev.warp.Warp-Stable"
 }

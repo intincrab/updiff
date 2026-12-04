@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "1.176.1,92241",
+      "appVersion": "1.176.1",
+      "build": "92241",
+      "url": "https://releases.arc.net/release/Arc-1.176.1-92241.zip",
+      "sha256": "5a6e7a0cb3e36a5d1f2f44a8ac8cee775d1419af0cfa27f0c8e3a74dffb0bb30",
+      "bytes": 469593878,
+      "scannedAt": "2026-12-04T15:06:43.989Z",
+      "fingerprint": "b4844642195d1792b3e3f46ff38663fc",
+      "report": "reports/2026-12-04__1.175.0_91669__to__1.176.1_92241.json"
+    },
+    {
       "version": "1.175.0,91669",
       "appVersion": "1.175.0",
       "build": "91669",
@@ -92,17 +103,17 @@
   "name": "Arc",
   "homepage": "https://arc.net/",
   "desc": "Chromium based browser",
-  "lastCheckedAt": "2026-12-03T07:53:40.672Z",
+  "lastCheckedAt": "2026-12-04T15:06:22.050Z",
   "latest": {
-    "version": "1.175.0,91669",
-    "appVersion": "1.175.0",
-    "build": "91669",
-    "url": "https://releases.arc.net/release/Arc-1.175.0-91669.zip",
-    "sha256": "f45b74abb58b8547f61eaba1001a5ef111d0a71f6e6188fe5def8c949008f945",
-    "bytes": 469884113,
-    "scannedAt": "2026-12-02T03:09:14.983Z",
-    "fingerprint": "a2ec28000997ed60e70b094f205faa70",
-    "report": "reports/2026-12-02__1.174.3_91540__to__1.175.0_91669.json"
+    "version": "1.176.1,92241",
+    "appVersion": "1.176.1",
+    "build": "92241",
+    "url": "https://releases.arc.net/release/Arc-1.176.1-92241.zip",
+    "sha256": "5a6e7a0cb3e36a5d1f2f44a8ac8cee775d1419af0cfa27f0c8e3a74dffb0bb30",
+    "bytes": 469593878,
+    "scannedAt": "2026-12-04T15:06:43.989Z",
+    "fingerprint": "b4844642195d1792b3e3f46ff38663fc",
+    "report": "reports/2026-12-04__1.175.0_91669__to__1.176.1_92241.json"
   },
   "bundleId": "company.thebrowser.Browser"
 }

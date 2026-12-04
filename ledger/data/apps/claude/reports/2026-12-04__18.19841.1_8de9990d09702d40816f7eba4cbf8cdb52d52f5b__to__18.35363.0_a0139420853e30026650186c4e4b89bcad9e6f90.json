@@ -1,0 +1,157 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-04T15:07:23.870Z",
+  "from": {
+    "version": "18.19841.1,8de9990d09702d40816f7eba4cbf8cdb52d52f5b",
+    "appVersion": "18.19841.1",
+    "build": "18.19841.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.zip",
+    "sha256": "dd349468cd1705cc73f34e392cb3f912e7723cc1af72786c5b77e55c4b4bd96e",
+    "bytes": 413966225,
+    "scannedAt": "2026-12-02T03:09:29.397Z",
+    "fingerprint": "267080bf364b5749b76bc98823155d6b",
+    "report": "reports/2026-12-02__7.37095.0_bc368c812ec26d3a5740519cc4d5cb69bbe43025__to__18.19841.1_8de9990d09702d40816f7eba4cbf8cdb52d52f5b.json"
+  },
+  "to": {
+    "version": "18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90",
+    "appVersion": "18.35363.0",
+    "build": "18.35363.0",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.0/Claude-a0139420853e30026650186c4e4b89bcad9e6f90.zip",
+    "sha256": "82e00f3ab3b3da276f4ee0b9347b2a60d6be8fb8dbcdf2ed26a6d3a7b8151e08",
+    "bytes": 397769084,
+    "scannedAt": "2026-12-04T15:07:23.870Z",
+    "fingerprint": "d91a5122357580a8b2cbc51bdc45c646"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "18.19841.1",
+      "build": "18.19841.1",
+      "takenAt": "2026-12-02T03:09:29.351Z",
+      "path": "Claude 18.19841.1,8de9990d09702d40816f7eba4cbf8cdb52d52f5b (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "18.35363.0",
+      "build": "18.35363.0",
+      "takenAt": "2026-12-04T15:07:23.823Z",
+      "path": "Claude 18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "ws 8.21.3 → 8.23.0"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "4 domains no longer mentioned",
+        "detail": "hbr.org, mitre.org, sequoiacap.com, website.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under bitbucket.org",
+        "detail": "ssh.bitbucket.org",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/index.chunk-CDyZCHAh.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under example.com",
+        "detail": "help.example.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c9622fcb4-BdZA_FqJ.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "docs.cloud.google.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c4b356ba3-BpiTpioF.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under gstatic.com",
+        "detail": "maps.gstatic.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/engine.worker-D8ZKqYYp.js",
+          "Contents/Resources/ion-dist.asar:assets/rumEncoder.worker-JLJWRLdI.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-160-FX4Old8v.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under claudeusercontent.com",
+        "detail": "maps.claudeusercontent.com, maps.staging.claudeusercontent.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/engine.worker-D8ZKqYYp.js",
+          "Contents/Resources/ion-dist.asar:assets/rumEncoder.worker-JLJWRLdI.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-160-FX4Old8v.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under googleapis.com",
+        "detail": "mapsresources-pa.googleapis.com, places.googleapis.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/engine.worker-D8ZKqYYp.js",
+          "Contents/Resources/ion-dist.asar:assets/rumEncoder.worker-JLJWRLdI.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-160-FX4Old8v.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under googleusercontent.com",
+        "detail": "lh4.googleusercontent.com, lh5.googleusercontent.com, lh6.googleusercontent.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/engine.worker-D8ZKqYYp.js",
+          "Contents/Resources/ion-dist.asar:assets/rumEncoder.worker-JLJWRLdI.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-160-FX4Old8v.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -5.6 MB (-0.6%), files 315 → 315"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 18.19841.1 (18.19841.1) → 18.35363.0 (18.35363.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 11
+    },
+    "identical": false
+  }
+}
