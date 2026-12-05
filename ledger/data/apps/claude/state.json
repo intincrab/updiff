@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30",
+      "appVersion": "18.35363.2",
+      "build": "18.35363.2",
+      "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.zip",
+      "sha256": "ca154fdcc5547f2520c9a6235fb994d2f4cc259207fcbe350f319b1289eb23ae",
+      "bytes": 397915330,
+      "scannedAt": "2026-12-05T15:50:25.816Z",
+      "fingerprint": "ac2c87254356548a1bd7864b0fd611db",
+      "report": "reports/2026-12-05__18.35363.0_a0139420853e30026650186c4e4b89bcad9e6f90__to__18.35363.2_46c892d3651cef29a7cebafbbdd8b13e91f4be30.json"
+    },
+    {
       "version": "18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90",
       "appVersion": "18.35363.0",
       "build": "18.35363.0",
@@ -136,17 +147,17 @@
   "name": "Claude",
   "homepage": "https://claude.com/download",
   "desc": "Anthropic's official Claude AI desktop app",
-  "lastCheckedAt": "2026-12-04T15:07:06.591Z",
+  "lastCheckedAt": "2026-12-05T15:50:01.620Z",
   "latest": {
-    "version": "18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90",
-    "appVersion": "18.35363.0",
-    "build": "18.35363.0",
-    "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.0/Claude-a0139420853e30026650186c4e4b89bcad9e6f90.zip",
-    "sha256": "82e00f3ab3b3da276f4ee0b9347b2a60d6be8fb8dbcdf2ed26a6d3a7b8151e08",
-    "bytes": 397769084,
-    "scannedAt": "2026-12-04T15:07:23.870Z",
-    "fingerprint": "d91a5122357580a8b2cbc51bdc45c646",
-    "report": "reports/2026-12-04__18.19841.1_8de9990d09702d40816f7eba4cbf8cdb52d52f5b__to__18.35363.0_a0139420853e30026650186c4e4b89bcad9e6f90.json"
+    "version": "18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30",
+    "appVersion": "18.35363.2",
+    "build": "18.35363.2",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.zip",
+    "sha256": "ca154fdcc5547f2520c9a6235fb994d2f4cc259207fcbe350f319b1289eb23ae",
+    "bytes": 397915330,
+    "scannedAt": "2026-12-05T15:50:25.816Z",
+    "fingerprint": "ac2c87254356548a1bd7864b0fd611db",
+    "report": "reports/2026-12-05__18.35363.0_a0139420853e30026650186c4e4b89bcad9e6f90__to__18.35363.2_46c892d3651cef29a7cebafbbdd8b13e91f4be30.json"
   },
   "bundleId": "com.anthropic.claudefordesktop"
 }

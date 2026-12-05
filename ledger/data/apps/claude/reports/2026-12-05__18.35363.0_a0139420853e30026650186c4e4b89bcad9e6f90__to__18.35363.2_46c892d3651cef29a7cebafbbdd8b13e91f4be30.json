@@ -1,0 +1,74 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-05T15:50:25.816Z",
+  "from": {
+    "version": "18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90",
+    "appVersion": "18.35363.0",
+    "build": "18.35363.0",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.0/Claude-a0139420853e30026650186c4e4b89bcad9e6f90.zip",
+    "sha256": "82e00f3ab3b3da276f4ee0b9347b2a60d6be8fb8dbcdf2ed26a6d3a7b8151e08",
+    "bytes": 397769084,
+    "scannedAt": "2026-12-04T15:07:23.870Z",
+    "fingerprint": "d91a5122357580a8b2cbc51bdc45c646",
+    "report": "reports/2026-12-04__18.19841.1_8de9990d09702d40816f7eba4cbf8cdb52d52f5b__to__18.35363.0_a0139420853e30026650186c4e4b89bcad9e6f90.json"
+  },
+  "to": {
+    "version": "18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30",
+    "appVersion": "18.35363.2",
+    "build": "18.35363.2",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.zip",
+    "sha256": "ca154fdcc5547f2520c9a6235fb994d2f4cc259207fcbe350f319b1289eb23ae",
+    "bytes": 397915330,
+    "scannedAt": "2026-12-05T15:50:25.816Z",
+    "fingerprint": "ac2c87254356548a1bd7864b0fd611db"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "18.35363.0",
+      "build": "18.35363.0",
+      "takenAt": "2026-12-04T15:07:23.823Z",
+      "path": "Claude 18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "18.35363.2",
+      "build": "18.35363.2",
+      "takenAt": "2026-12-05T15:50:25.751Z",
+      "path": "Claude 18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 45.4.1 → 45.6.1",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +778.0 KB (+0.1%), files 315 → 315"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 18.35363.0 (18.35363.0) → 18.35363.2 (18.35363.2)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 2
+    },
+    "identical": false
+  }
+}

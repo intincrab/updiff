@@ -1,0 +1,138 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-05T15:50:01.469Z",
+  "from": {
+    "version": "26.1123.101703",
+    "appVersion": "26.1123.101703",
+    "build": "33106",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.101703.zip",
+    "sha256": "272edeae16bc702b6e25eeb040153b10cde26604645e8af14ee9ded0bc8fe34a",
+    "bytes": 654270604,
+    "scannedAt": "2026-12-04T15:07:06.522Z",
+    "fingerprint": "d2d7e66f8eb8c6cbfdbca1265c86979e",
+    "report": "reports/2026-12-04__26.1123.92249__to__26.1123.101703.json"
+  },
+  "to": {
+    "version": "26.1201.41126",
+    "appVersion": "26.1201.41126",
+    "build": "33981",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1201.41126.zip",
+    "sha256": "a4843925893ed66060e8b3c9ae7a77f5556b0b9edf93348e22fd5331dc806e13",
+    "bytes": 648568601,
+    "scannedAt": "2026-12-05T15:50:01.469Z",
+    "fingerprint": "fb69fb38e1a5cca6a8fcafc2a400b64f"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1123.101703",
+      "build": "33106",
+      "takenAt": "2026-12-04T15:07:06.187Z",
+      "path": "ChatGPT 26.1123.101703 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1201.41126",
+      "build": "33981",
+      "takenAt": "2026-12-05T15:50:00.385Z",
+      "path": "ChatGPT 26.1201.41126 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain appgardenapps.dev",
+        "detail": "appgardenapps.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/early-bootstrap-916-3539fd2a37f1bebe.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain comimages.unavailable",
+        "detail": "codex-cloud-backend.chatgpt.comimages.unavailable",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain octanejs.dev",
+        "detail": "octanejs.dev",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/872306.26d028ff27.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain provided.localluna",
+        "detail": "no.url.provided.localluna",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Codex Framework.framework 158.0.8127.89 → 158.0.8127.108",
+        "where": [
+          "Contents/Frameworks/Codex Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "4 bundled npm packages changed version",
+        "detail": "@oai/cua 0.2.9 → 0.2.8, @oai/cua-repl 0.1.8 → 0.1.7, @oai/sky 0.8.0 → 0.8.1, semver 7.8.1|7.8.5 → 7.8.5"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "11 domains no longer mentioned",
+        "detail": "brew.sh, chatgpt.comthis, details.cloud, feedback.no, option.ca, option.co, option.de, option.il, option.in, option.me, url.dll"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under openai.org",
+        "detail": "auth.api.openai.org",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/early-bootstrap-916-3539fd2a37f1bebe.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -15.7 MB (-1.1%), files 3240 → 3243"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1123.101703 (33106) → 26.1201.41126 (33981)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 4,
+      "info": 6
+    },
+    "identical": false
+  }
+}
