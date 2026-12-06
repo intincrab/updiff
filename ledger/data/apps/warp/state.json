@@ -81,7 +81,7 @@
   "name": "Warp",
   "homepage": "https://www.warp.dev/terminal",
   "desc": "Rust-based terminal",
-  "lastCheckedAt": "2026-12-05T15:50:51.446Z",
+  "lastCheckedAt": "2026-12-06T15:50:14.472Z",
   "latest": {
     "version": "0.2026.12.02.08.21.stable_02",
     "appVersion": "0.2026.12.02.08.21.02",
