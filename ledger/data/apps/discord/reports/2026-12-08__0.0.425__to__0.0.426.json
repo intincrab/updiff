@@ -1,0 +1,74 @@
+{
+  "cask": "discord",
+  "name": "Discord",
+  "detectedAt": "2026-12-08T18:50:47.729Z",
+  "from": {
+    "version": "0.0.425",
+    "appVersion": "0.0.425",
+    "build": "0.0.425",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.425/Discord.dmg",
+    "sha256": "771f23f0f5e9c79560e61c991b75f313c05ecf3f7c923518acf0d4c0775f3e6e",
+    "bytes": 233973859,
+    "scannedAt": "2026-12-02T03:09:50.717Z",
+    "fingerprint": "47ddf851dea981af08559eed50cbf0f4",
+    "report": "reports/2026-12-02__0.0.424__to__0.0.425.json"
+  },
+  "to": {
+    "version": "0.0.426",
+    "appVersion": "0.0.426",
+    "build": "0.0.426",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.426/Discord.dmg",
+    "sha256": "0a35144e88882bf11af124679beb7a681d8b7b161880dad9613728e13509853f",
+    "bytes": 233743150,
+    "scannedAt": "2026-12-08T18:50:47.729Z",
+    "fingerprint": "3d2039ba88acfd51ebe94dfedbe96c41"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Discord",
+      "bundleId": "com.hnc.Discord"
+    },
+    "from": {
+      "version": "0.0.425",
+      "build": "0.0.425",
+      "takenAt": "2026-12-02T03:09:50.587Z",
+      "path": "Discord 0.0.425 (Homebrew cask discord)"
+    },
+    "to": {
+      "version": "0.0.426",
+      "build": "0.0.426",
+      "takenAt": "2026-12-08T18:50:47.679Z",
+      "path": "Discord 0.0.426 (Homebrew cask discord)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 44.11.5 → 44.12.0",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -95.5 KB (-0.0%), files 286 → 286"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 0.0.425 (0.0.425) → 0.0.426 (0.0.426)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 2
+    },
+    "identical": false
+  }
+}

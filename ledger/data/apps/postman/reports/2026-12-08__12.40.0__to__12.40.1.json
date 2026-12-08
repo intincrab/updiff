@@ -1,0 +1,65 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-12-08T18:51:07.855Z",
+  "from": {
+    "version": "12.40.0",
+    "appVersion": "12.40.0",
+    "build": "12.40.0",
+    "url": "https://dl.pstmn.io/download/version/12.40.0/osx_arm64",
+    "sha256": "50a1c8d8652cb04ed4b40123b87e2dbefbaf51bb32bc372de8d74e49b9e73dcc",
+    "bytes": 211064012,
+    "scannedAt": "2026-12-07T19:57:32.441Z",
+    "fingerprint": "98010ea89796013daf6f64e5beff892c",
+    "report": "reports/2026-12-07__12.39.6__to__12.40.0.json"
+  },
+  "to": {
+    "version": "12.40.1",
+    "appVersion": "12.40.1",
+    "build": "12.40.1",
+    "url": "https://dl.pstmn.io/download/version/12.40.1/osx_arm64",
+    "sha256": "acae2993e57fd14d13ed0a7fd7bed423017bab1fb3b425b80a73a57ce0dea5ff",
+    "bytes": 211048337,
+    "scannedAt": "2026-12-08T18:51:07.855Z",
+    "fingerprint": "fcb19b04abd64d79db0b80d20ce86d62"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.40.0",
+      "build": "12.40.0",
+      "takenAt": "2026-12-07T19:57:32.219Z",
+      "path": "Postman 12.40.0 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.40.1",
+      "build": "12.40.1",
+      "takenAt": "2026-12-08T18:51:07.330Z",
+      "path": "Postman 12.40.1 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +11.1 KB (+0.0%), files 3521 → 3521"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.40.0 (12.40.0) → 12.40.1 (12.40.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "12.40.1",
+      "appVersion": "12.40.1",
+      "build": "12.40.1",
+      "url": "https://dl.pstmn.io/download/version/12.40.1/osx_arm64",
+      "sha256": "acae2993e57fd14d13ed0a7fd7bed423017bab1fb3b425b80a73a57ce0dea5ff",
+      "bytes": 211048337,
+      "scannedAt": "2026-12-08T18:51:07.855Z",
+      "fingerprint": "fcb19b04abd64d79db0b80d20ce86d62",
+      "report": "reports/2026-12-08__12.40.0__to__12.40.1.json"
+    },
+    {
       "version": "12.40.0",
       "appVersion": "12.40.0",
       "build": "12.40.0",
@@ -169,17 +180,17 @@
   "name": "Postman",
   "homepage": "https://www.postman.com/",
   "desc": "Collaboration platform for API development",
-  "lastCheckedAt": "2026-12-07T19:57:17.175Z",
+  "lastCheckedAt": "2026-12-08T18:50:48.205Z",
   "latest": {
-    "version": "12.40.0",
-    "appVersion": "12.40.0",
-    "build": "12.40.0",
-    "url": "https://dl.pstmn.io/download/version/12.40.0/osx_arm64",
-    "sha256": "50a1c8d8652cb04ed4b40123b87e2dbefbaf51bb32bc372de8d74e49b9e73dcc",
-    "bytes": 211064012,
-    "scannedAt": "2026-12-07T19:57:32.441Z",
-    "fingerprint": "98010ea89796013daf6f64e5beff892c",
-    "report": "reports/2026-12-07__12.39.6__to__12.40.0.json"
+    "version": "12.40.1",
+    "appVersion": "12.40.1",
+    "build": "12.40.1",
+    "url": "https://dl.pstmn.io/download/version/12.40.1/osx_arm64",
+    "sha256": "acae2993e57fd14d13ed0a7fd7bed423017bab1fb3b425b80a73a57ce0dea5ff",
+    "bytes": 211048337,
+    "scannedAt": "2026-12-08T18:51:07.855Z",
+    "fingerprint": "fcb19b04abd64d79db0b80d20ce86d62",
+    "report": "reports/2026-12-08__12.40.0__to__12.40.1.json"
   },
   "bundleId": "com.postmanlabs.mac"
 }
