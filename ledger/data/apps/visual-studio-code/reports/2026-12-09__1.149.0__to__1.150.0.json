@@ -1,0 +1,228 @@
+{
+  "cask": "visual-studio-code",
+  "name": "Microsoft Visual Studio Code",
+  "detectedAt": "2026-12-09T21:28:02.781Z",
+  "from": {
+    "version": "1.149.0",
+    "appVersion": "1.149.0",
+    "build": "1.149.0",
+    "url": "https://update.code.visualstudio.com/1.149.0/darwin-arm64/stable",
+    "sha256": "5e93e551fefb60e6eda2766b5a7e04f856b510bb9d55a9a6783a4a483dba63b0",
+    "bytes": 383920492,
+    "scannedAt": "2026-12-03T07:55:54.397Z",
+    "fingerprint": "6af06667b18daf21d0f520ae876e5d2e",
+    "report": "reports/2026-12-03__1.148.0__to__1.149.0.json"
+  },
+  "to": {
+    "version": "1.150.0",
+    "appVersion": "1.150.0",
+    "build": "1.150.0",
+    "url": "https://update.code.visualstudio.com/1.150.0/darwin-arm64/stable",
+    "sha256": "31a90ddefe68a95eb6164aa6e34e9fcbf565ca0fd500f9135fc85629ff1a8a33",
+    "bytes": 353217240,
+    "scannedAt": "2026-12-09T21:28:02.781Z",
+    "fingerprint": "bc32a5527edf1ca58323a280df31cbfb"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Code",
+      "bundleId": "com.microsoft.VSCode"
+    },
+    "from": {
+      "version": "1.149.0",
+      "build": "1.149.0",
+      "takenAt": "2026-12-03T07:55:54.082Z",
+      "path": "Microsoft Visual Studio Code 1.149.0 (Homebrew cask visual-studio-code)"
+    },
+    "to": {
+      "version": "1.150.0",
+      "build": "1.150.0",
+      "takenAt": "2026-12-09T21:28:02.520Z",
+      "path": "Microsoft Visual Studio Code 1.150.0 (Homebrew cask visual-studio-code)"
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable copilot-launcher can now control other apps through Apple Events",
+        "detail": "com.apple.security.automation.apple-events = true",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/copilot-launcher"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable copilot-launcher can now record from the microphone",
+        "detail": "com.apple.security.device.audio-input = true",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/copilot-launcher"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable copilot-launcher can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/copilot-launcher"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: copilot-launcher",
+        "detail": "team UBF8T346G9 · entitlements: com.apple.security.automation.apple-events, com.apple.security.cs.allow-jit, com.apple.security.device.audio-input, com.apple.security.device.camera",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/copilot-launcher"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain azure.net",
+        "detail": "vault.azure.net",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/runtime.node"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain githubcopilot.comhttps",
+        "detail": "api.githubcopilot.comhttps",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/runtime.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed executable: rg",
+        "where": [
+          "Contents/Resources/app/extensions/copilot/node_modules/@github/copilot/sdk/ripgrep/bin/darwin-arm64/rg"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed executable: tgrep",
+        "where": [
+          "Contents/Resources/app/extensions/copilot/node_modules/@github/copilot/sdk/tgrep/bin/darwin-arm64/tgrep"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed executable: tgrep",
+        "where": [
+          "Contents/Resources/app/extensions/copilot/node_modules/@github/copilot/tgrep/bin/darwin-arm64/tgrep"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed native Node module: cli-native.node",
+        "where": [
+          "Contents/Resources/app/extensions/copilot/node_modules/@github/copilot/sdk/prebuilds/darwin-arm64/cli-native.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed native Node module: runtime.node",
+        "where": [
+          "Contents/Resources/app/extensions/copilot/node_modules/@github/copilot/sdk/prebuilds/darwin-arm64/runtime.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "removed",
+        "title": "1 bundled npm package removed",
+        "detail": "@github/copilot"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "5 domains no longer mentioned",
+        "detail": "api.github, api.githubcopilot, cloudforge.com, progress.info, provided.localinitial"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "apps.apple.com",
+        "where": [
+          "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "Contents/Resources/app/out/vs/sessions/sessions.desktop.main.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "play.google.com",
+        "where": [
+          "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "Contents/Resources/app/out/vs/sessions/sessions.desktop.main.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under office.com",
+        "detail": "loki.delve.office.com",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/runtime.node",
+          "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "Contents/Resources/app/out/vs/sessions/sessions.desktop.main.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under docker.io",
+        "detail": "index.docker.io, registry.docker.io",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@devcontainers/cli/dist/spec-node/devContainersSpecCLI.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -47.9 MB (-4.9%), files 3292 → 3526"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.149.0 (1.149.0) → 1.150.0 (1.150.0)"
+      }
+    ],
+    "counts": {
+      "high": 3,
+      "notable": 3,
+      "info": 13
+    },
+    "identical": false
+  }
+}

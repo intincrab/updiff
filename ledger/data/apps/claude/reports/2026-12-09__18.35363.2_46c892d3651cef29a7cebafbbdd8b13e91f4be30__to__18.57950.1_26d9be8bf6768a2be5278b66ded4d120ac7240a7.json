@@ -1,0 +1,413 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-09T21:26:06.800Z",
+  "from": {
+    "version": "18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30",
+    "appVersion": "18.35363.2",
+    "build": "18.35363.2",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.zip",
+    "sha256": "ca154fdcc5547f2520c9a6235fb994d2f4cc259207fcbe350f319b1289eb23ae",
+    "bytes": 397915330,
+    "scannedAt": "2026-12-05T15:50:25.816Z",
+    "fingerprint": "ac2c87254356548a1bd7864b0fd611db",
+    "report": "reports/2026-12-05__18.35363.0_a0139420853e30026650186c4e4b89bcad9e6f90__to__18.35363.2_46c892d3651cef29a7cebafbbdd8b13e91f4be30.json"
+  },
+  "to": {
+    "version": "18.57950.1,26d9be8bf6768a2be5278b66ded4d120ac7240a7",
+    "appVersion": "18.57950.1",
+    "build": "18.57950.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.1/Claude-26d9be8bf6768a2be5278b66ded4d120ac7240a7.zip",
+    "sha256": "b4d259b53747e8eed8e2c4c7410f1fd61e0c1980bc255482adf3538e6121f2db",
+    "bytes": 434395951,
+    "scannedAt": "2026-12-09T21:26:06.800Z",
+    "fingerprint": "18f3f2a81fd84d1f96f4cef1cb03af72"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "18.35363.2",
+      "build": "18.35363.2",
+      "takenAt": "2026-12-05T15:50:25.751Z",
+      "path": "Claude 18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "18.57950.1",
+      "build": "18.57950.1",
+      "takenAt": "2026-12-09T21:26:06.725Z",
+      "path": "Claude 18.57950.1,26d9be8bf6768a2be5278b66ded4d120ac7240a7 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "entitlement",
+        "change": "added",
+        "title": "App gained entitlement com.apple.developer.associated-domains",
+        "detail": "com.apple.developer.associated-domains = [\"webcredentials:claude.ai\"]",
+        "where": [
+          "Contents/MacOS/Claude"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain adc-e.uk",
+        "detail": "cloud.adc-e.uk (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-8-BaiSrzdF.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain amazonaws.com.cn",
+        "detail": "amazonaws.com.cn (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-8-BaiSrzdF.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain amazonaws.eu",
+        "detail": "amazonaws.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-8-BaiSrzdF.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain codeberg.org",
+        "detail": "codeberg.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Bom9qBCo.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain facebook.github.io",
+        "detail": "facebook.github.io",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gitea.com",
+        "detail": "gitea.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Bom9qBCo.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ibm.com",
+        "detail": "www.ibm.com",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/lock-worker.22061bb82a8d1ca9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ic.gov",
+        "detail": "c2s.ic.gov, csp.hci.ic.gov (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-8-BaiSrzdF.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain inria.fr",
+        "detail": "core-math.gitlabpages.inria.fr",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain iptc.org",
+        "detail": "cv.iptc.org, iptc.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/shell/frame-shell-broker.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/frame-shell-broker-Dw3INgDN.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain lsu.edu",
+        "detail": "www.math.lsu.edu",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain musl-libc.org",
+        "detail": "www.musl-libc.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain puc-rio.br",
+        "detail": "www.inf.puc-rio.br",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain rust-lang.org",
+        "detail": "thanks.rust-lang.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain sgov.gov",
+        "detail": "sc2s.sgov.gov (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-8-BaiSrzdF.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain stackexchange.com",
+        "detail": "tex.stackexchange.com, unix.stackexchange.com",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js",
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain tug.org",
+        "detail": "www.tug.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain w3c.github.io",
+        "detail": "w3c.github.io",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain w3schools.com",
+        "detail": "www.w3schools.com",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain wikibooks.org",
+        "detail": "en.wikibooks.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "node-pty 1.2.0-beta.14 → 1.2.0-beta.18"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "3 domains no longer mentioned",
+        "detail": "prosemirror.net, your-company.com, your-plugin-docs.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "devimages-cdn.apple.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-C-I3rfyC.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under azure.com",
+        "detail": "dev.azure.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Bom9qBCo.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under claude.com",
+        "detail": "assets.claude.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c8303d452-DSDma1GC.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under claudeusercontent.com",
+        "detail": "frame.claudeusercontent.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Cf8fAbbS.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under example.com",
+        "detail": "x.example.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Cf8fAbbS.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under googleusercontent.com",
+        "detail": "1062961139910-ch6t4bjic58c92losvd23797v5jpqo41.apps.googleusercontent.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-DnR0dLd5.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under ietf.org",
+        "detail": "datatracker.ietf.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under mozilla.org",
+        "detail": "developer.mozilla.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under salesforce.com",
+        "detail": "api.salesforce.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-34-Ag1t31xr.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under visualstudio.com",
+        "detail": "visualstudio.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Bom9qBCo.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under whatwg.org",
+        "detail": "url.spec.whatwg.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/runtime/_runtime/katex-0.16.47.91aacf47072fdd9d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +108.3 MB (+10.9%), files 315 → 316"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 18.35363.2 (18.35363.2) → 18.57950.1 (18.57950.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 21,
+      "info": 15
+    },
+    "identical": false
+  }
+}

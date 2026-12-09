@@ -1,0 +1,94 @@
+{
+  "cask": "google-chrome",
+  "name": "Google Chrome",
+  "detectedAt": "2026-12-09T21:26:56.944Z",
+  "from": {
+    "version": "158.0.8127.108",
+    "appVersion": "158.0.8127.108",
+    "build": "8127.108",
+    "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
+    "sha256": "3ac723865e954d488bb7ea8c1d6eb313ca8edce9346b61f942ca4fccaa0649a7",
+    "bytes": 289280846,
+    "scannedAt": "2026-12-02T03:10:24.952Z",
+    "fingerprint": "b3d6d2cb655cf993af6d9fd32f3ab074",
+    "report": "reports/2026-12-02__158.0.8127.89__to__158.0.8127.108.json"
+  },
+  "to": {
+    "version": "159.0.8154.59",
+    "appVersion": "159.0.8154.59",
+    "build": "8154.59",
+    "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
+    "sha256": "6a061f8d62883d5a57366fa40be27493c03d0060aa4bf0371f581a4c3cae135d",
+    "bytes": 290812534,
+    "scannedAt": "2026-12-09T21:26:56.944Z",
+    "fingerprint": "b670a33aeac4564dc123d81370c93a0a"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Google Chrome",
+      "bundleId": "com.google.Chrome"
+    },
+    "from": {
+      "version": "158.0.8127.108",
+      "build": "8127.108",
+      "takenAt": "2026-12-02T03:10:24.732Z",
+      "path": "Google Chrome 158.0.8127.108 (Homebrew cask google-chrome)"
+    },
+    "to": {
+      "version": "159.0.8154.59",
+      "build": "8154.59",
+      "takenAt": "2026-12-09T21:26:56.667Z",
+      "path": "Google Chrome 159.0.8154.59 (Homebrew cask google-chrome)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain digicert.dev",
+        "detail": "phase2.mtc.digicert.dev",
+        "where": [
+          "Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.59/Google Chrome Framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Google Chrome Framework.framework 158.0.8127.108 → 159.0.8154.59",
+        "where": [
+          "Contents/Frameworks/Google Chrome Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under google.com",
+        "detail": "docs.cloud.google.com, search.google.com",
+        "where": [
+          "Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.59/Google Chrome Framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +2.2 MB (+0.3%), files 385 → 383"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 158.0.8127.108 (8127.108) → 159.0.8154.59 (8154.59)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 4
+    },
+    "identical": false
+  }
+}

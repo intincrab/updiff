@@ -1,0 +1,132 @@
+{
+  "cask": "telegram",
+  "name": "Telegram for macOS",
+  "detectedAt": "2026-12-09T21:27:49.344Z",
+  "from": {
+    "version": "13.4.0,283679",
+    "appVersion": "13.4.0",
+    "build": "283679",
+    "url": "https://osx.telegram.org/updates/Telegram-13.4.0.283679.app.zip",
+    "sha256": "44d28f33e1130f18dbf7d6b95c7b8d1eb698ddbe3f09db09b60496d37b902a3d",
+    "bytes": 224513448,
+    "scannedAt": "2026-12-05T15:50:51.255Z",
+    "fingerprint": "89932fe58bc987dc3ab103a64f2457b0",
+    "report": "reports/2026-12-05__13.4.0_283670__to__13.4.0_283679.json"
+  },
+  "to": {
+    "version": "13.5.0,283726",
+    "appVersion": "13.5.0",
+    "build": "283726",
+    "url": "https://osx.telegram.org/updates/Telegram-13.5.0.283726.app.zip",
+    "sha256": "22d3f1f6af7a04841829d4dc6ee3b05731d20d7d6d2bb412c9e58c4ba650e75a",
+    "bytes": 231459791,
+    "scannedAt": "2026-12-09T21:27:49.344Z",
+    "fingerprint": "98c85afaf9577ab451fe59109609828e"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Telegram",
+      "bundleId": "ru.keepcoder.Telegram"
+    },
+    "from": {
+      "version": "13.4.0",
+      "build": "283679",
+      "takenAt": "2026-12-05T15:50:51.131Z",
+      "path": "Telegram for macOS 13.4.0,283679 (Homebrew cask telegram)"
+    },
+    "to": {
+      "version": "13.5.0",
+      "build": "283726",
+      "takenAt": "2026-12-09T21:27:49.246Z",
+      "path": "Telegram for macOS 13.5.0,283726 (Homebrew cask telegram)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: GiftCraftingUI_GiftCraftingUI.bundle",
+        "detail": "giftcraftingui.GiftCraftingUI.resources",
+        "where": [
+          "Contents/Resources/GiftCraftingUI_GiftCraftingUI.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: LockdownDialogs_LockdownDialogs.bundle",
+        "detail": "lockdowndialogs.LockdownDialogs.resources",
+        "where": [
+          "Contents/Resources/LockdownDialogs_LockdownDialogs.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: NoticeModals_NoticeModals.bundle",
+        "detail": "noticemodals.NoticeModals.resources",
+        "where": [
+          "Contents/Resources/NoticeModals_NoticeModals.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: ChatHistoryModel_ChatHistoryModel.bundle",
+        "where": [
+          "Contents/Resources/ChatHistoryModel_ChatHistoryModel.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: CubeUI_CubeUI.bundle",
+        "where": [
+          "Contents/Resources/CubeUI_CubeUI.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Sparkle.framework 2.9.6 → 2.10.1",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under github.com",
+        "detail": "api.github.com",
+        "where": [
+          "Contents/MacOS/Telegram"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +13.0 MB (+2.7%), files 1182 → 1212"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 13.4.0 (283679) → 13.5.0 (283726)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 3,
+      "info": 6
+    },
+    "identical": false
+  }
+}

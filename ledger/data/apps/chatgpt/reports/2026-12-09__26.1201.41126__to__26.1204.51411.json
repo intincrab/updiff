@@ -1,0 +1,220 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-09T21:25:54.256Z",
+  "from": {
+    "version": "26.1201.41126",
+    "appVersion": "26.1201.41126",
+    "build": "33981",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1201.41126.zip",
+    "sha256": "a4843925893ed66060e8b3c9ae7a77f5556b0b9edf93348e22fd5331dc806e13",
+    "bytes": 648568601,
+    "scannedAt": "2026-12-05T15:50:01.469Z",
+    "fingerprint": "fb69fb38e1a5cca6a8fcafc2a400b64f",
+    "report": "reports/2026-12-05__26.1123.101703__to__26.1201.41126.json"
+  },
+  "to": {
+    "version": "26.1204.51411",
+    "appVersion": "26.1204.51411",
+    "build": "36969",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1204.51411.zip",
+    "sha256": "9e41b762c79b4bb5463e5bc7b75cce30099394cb444f41be8c1b98a447802f0e",
+    "bytes": 665122421,
+    "scannedAt": "2026-12-09T21:25:54.256Z",
+    "fingerprint": "f347fd06c2668c4aef863cfbfec8b124"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1201.41126",
+      "build": "33981",
+      "takenAt": "2026-12-05T15:50:00.385Z",
+      "path": "ChatGPT 26.1201.41126 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1204.51411",
+      "build": "36969",
+      "takenAt": "2026-12-09T21:25:53.757Z",
+      "path": "ChatGPT 26.1204.51411 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chatgpt.comagent",
+        "detail": "codex-cloud-backend.chatgpt.comagent",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain expo.dev",
+        "detail": "docs.expo.dev",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/early-bootstrap-294-8ccd0409e42fd3ea.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain leeds.ac.uk",
+        "detail": "corpus.leeds.ac.uk",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain nlpl.eu",
+        "detail": "opus.nlpl.eu",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain openai.comtracing",
+        "detail": "auth.openai.comtracing",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain opensubtitles.org",
+        "detail": "www.opensubtitles.org",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain paracrawl.eu",
+        "detail": "paracrawl.eu",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ugent.be",
+        "detail": "crr.ugent.be",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "privacy",
+        "change": "changed",
+        "title": "Explanation for System audio recording access changed",
+        "detail": "“This app needs access to audio capture” → “ChatGPT shares audio playing on this Mac with your Dot when you start a meeting recording.”",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "3 bundled npm packages changed version",
+        "detail": "@oai/cua 0.2.8 → 0.2.9, @oai/cua-repl 0.1.7 → 0.1.8, @oai/sky 0.8.1 → 0.8.3"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "4 domains no longer mentioned",
+        "detail": "codexhandoff.no, comimages.unavailable, provided.localluna, runlocation.cloud"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under cloudflare.com",
+        "detail": "dash.cloudflare.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/376378.535bd4200a.js",
+          "Contents/Resources/webview.asar:webview/assets/async/807297.2409ea3318.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "books.google.com",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under googleapis.com",
+        "detail": "commondatastorage.googleapis.com",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under wikipedia.org",
+        "detail": "wikipedia.org",
+        "where": [
+          "Contents/Resources/THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under openai.com",
+        "detail": "ae.api.openai.com, eu.api.openai.com, mtls.api.openai.com, us.api.openai.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/early-bootstrap-294-8ccd0409e42fd3ea.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +28.7 MB (+2.0%), files 3243 → 3244"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1201.41126 (33981) → 26.1204.51411 (36969)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 8,
+      "info": 10
+    },
+    "identical": false
+  }
+}

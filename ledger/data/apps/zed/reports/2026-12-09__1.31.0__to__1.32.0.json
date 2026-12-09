@@ -1,0 +1,65 @@
+{
+  "cask": "zed",
+  "name": "Zed",
+  "detectedAt": "2026-12-09T21:28:31.411Z",
+  "from": {
+    "version": "1.31.0",
+    "appVersion": "1.31.0",
+    "build": "20261202.153132",
+    "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.dmg",
+    "sha256": "bc101faab896a34f4f10f09ccb39edbbccc06aa4ba8b220703b6173d7284abf0",
+    "bytes": 90717172,
+    "scannedAt": "2026-12-03T07:56:24.991Z",
+    "fingerprint": "46d9010f0da171d9253111764b710dd2",
+    "report": "reports/2026-12-03__1.30.2__to__1.31.0.json"
+  },
+  "to": {
+    "version": "1.32.0",
+    "appVersion": "1.32.0",
+    "build": "20261209.153206",
+    "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-aarch64.dmg",
+    "sha256": "93c3534a5947ad3064ea676ffeb36750e98397b0724c9819c8abb07dbb7ceaae",
+    "bytes": 90961234,
+    "scannedAt": "2026-12-09T21:28:31.411Z",
+    "fingerprint": "54461fc67e2c1fc1a8e55644e20c1877"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Zed",
+      "bundleId": "dev.zed.Zed"
+    },
+    "from": {
+      "version": "1.31.0",
+      "build": "20261202.153132",
+      "takenAt": "2026-12-03T07:56:24.860Z",
+      "path": "Zed 1.31.0 (Homebrew cask zed)"
+    },
+    "to": {
+      "version": "1.32.0",
+      "build": "20261209.153206",
+      "takenAt": "2026-12-09T21:28:31.347Z",
+      "path": "Zed 1.32.0 (Homebrew cask zed)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +567.1 KB (+0.3%), files 8 → 8"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.31.0 (20261202.153132) → 1.32.0 (20261209.153206)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}
