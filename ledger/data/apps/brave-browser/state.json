@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "1.101.63.0,201.63",
+      "appVersion": "159.1.101.63",
+      "build": "201.63",
+      "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/201.63/Brave-Browser-arm64.dmg",
+      "sha256": "c883f0bc39661af4e8827a171c568a5fcb23d5343bb968e041765253a9992791",
+      "bytes": 258649291,
+      "scannedAt": "2026-12-10T23:12:23.134Z",
+      "fingerprint": "8c3f1af57394b380d3a9d33c720a1822",
+      "report": "reports/2026-12-10__1.100.62.0_200.62__to__1.101.63.0_201.63.json"
+    },
+    {
       "version": "1.100.62.0,200.62",
       "appVersion": "158.1.100.62",
       "build": "200.62",
@@ -70,17 +81,17 @@
   "name": "Brave",
   "homepage": "https://brave.com/",
   "desc": "Web browser focusing on privacy",
-  "lastCheckedAt": "2026-12-09T21:25:29.828Z",
+  "lastCheckedAt": "2026-12-10T23:11:54.837Z",
   "latest": {
-    "version": "1.100.62.0,200.62",
-    "appVersion": "158.1.100.62",
-    "build": "200.62",
-    "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/200.62/Brave-Browser-arm64.dmg",
-    "sha256": "b49aec1b061a386c57449b8c00271cf88c32c7f77f9fbbb508f2b642748d1316",
-    "bytes": 252713982,
-    "scannedAt": "2026-12-03T07:54:15.760Z",
-    "fingerprint": "f1b51a41adddaf456616f1cf6094f22f",
-    "report": "reports/2026-12-03__1.100.59.0_200.59__to__1.100.62.0_200.62.json"
+    "version": "1.101.63.0,201.63",
+    "appVersion": "159.1.101.63",
+    "build": "201.63",
+    "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/201.63/Brave-Browser-arm64.dmg",
+    "sha256": "c883f0bc39661af4e8827a171c568a5fcb23d5343bb968e041765253a9992791",
+    "bytes": 258649291,
+    "scannedAt": "2026-12-10T23:12:23.134Z",
+    "fingerprint": "8c3f1af57394b380d3a9d33c720a1822",
+    "report": "reports/2026-12-10__1.100.62.0_200.62__to__1.101.63.0_201.63.json"
   },
   "bundleId": "com.brave.Browser"
 }

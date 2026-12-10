@@ -1,0 +1,121 @@
+{
+  "cask": "arc",
+  "name": "Arc",
+  "detectedAt": "2026-12-10T23:11:54.543Z",
+  "from": {
+    "version": "1.176.1,92241",
+    "appVersion": "1.176.1",
+    "build": "92241",
+    "url": "https://releases.arc.net/release/Arc-1.176.1-92241.zip",
+    "sha256": "5a6e7a0cb3e36a5d1f2f44a8ac8cee775d1419af0cfa27f0c8e3a74dffb0bb30",
+    "bytes": 469593878,
+    "scannedAt": "2026-12-04T15:06:43.989Z",
+    "fingerprint": "b4844642195d1792b3e3f46ff38663fc",
+    "report": "reports/2026-12-04__1.175.0_91669__to__1.176.1_92241.json"
+  },
+  "to": {
+    "version": "1.177.0,92859",
+    "appVersion": "1.177.0",
+    "build": "92859",
+    "url": "https://releases.arc.net/release/Arc-1.177.0-92859.zip",
+    "sha256": "851ff5bbea02a07a02b9eb3647ee9313d396e0324f036fe2b05d7795ef32d938",
+    "bytes": 471239333,
+    "scannedAt": "2026-12-10T23:11:54.543Z",
+    "fingerprint": "94a2a72d39d2263b12cd8e01e662cb05"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Arc",
+      "bundleId": "company.thebrowser.Browser"
+    },
+    "from": {
+      "version": "1.176.1",
+      "build": "92241",
+      "takenAt": "2026-12-04T15:06:43.640Z",
+      "path": "Arc 1.176.1,92241 (Homebrew cask arc)"
+    },
+    "to": {
+      "version": "1.177.0",
+      "build": "92859",
+      "takenAt": "2026-12-10T23:11:54.325Z",
+      "path": "Arc 1.177.0,92859 (Homebrew cask arc)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain digicert.dev",
+        "detail": "phase2.mtc.digicert.dev",
+        "where": [
+          "Contents/Frameworks/ArcCore.framework/Versions/A/ArcCore"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain igorslab.de",
+        "detail": "igorslab.de (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain swiftpackageindex.com",
+        "detail": "swiftpackageindex.com",
+        "where": [
+          "Contents/MacOS/Arc"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ArcCore.framework 158.0.8127.108 → 159.0.8154.59",
+        "where": [
+          "Contents/Frameworks/ArcCore.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "pointfreeco.github.io"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under google.com",
+        "detail": "docs.cloud.google.com, search.google.com",
+        "where": [
+          "Contents/Frameworks/ArcCore.framework/Versions/A/ArcCore"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +537.9 KB (+0.1%), files 1113 → 1111"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.176.1 (92241) → 1.177.0 (92859)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 3,
+      "info": 5
+    },
+    "identical": false
+  }
+}

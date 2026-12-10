@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "0.0.427",
+      "appVersion": "0.0.427",
+      "build": "0.0.427",
+      "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.427/Discord.dmg",
+      "sha256": "f1461087c93470f38c805d0c3c8af0398ab3f0320924d77b479ed3977239d706",
+      "bytes": 11525809,
+      "scannedAt": "2026-12-10T23:12:41.983Z",
+      "fingerprint": "0cd54341c19f0e9bfe9e62c4c517453e",
+      "report": "reports/2026-12-10__0.0.426__to__0.0.427.json"
+    },
+    {
       "version": "0.0.426",
       "appVersion": "0.0.426",
       "build": "0.0.426",
@@ -70,17 +81,17 @@
   "name": "Discord",
   "homepage": "https://discord.com/",
   "desc": "Voice and text chat software",
-  "lastCheckedAt": "2026-12-09T21:26:07.030Z",
+  "lastCheckedAt": "2026-12-10T23:12:40.228Z",
   "latest": {
-    "version": "0.0.426",
-    "appVersion": "0.0.426",
-    "build": "0.0.426",
-    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.426/Discord.dmg",
-    "sha256": "0a35144e88882bf11af124679beb7a681d8b7b161880dad9613728e13509853f",
-    "bytes": 233743150,
-    "scannedAt": "2026-12-08T18:50:47.729Z",
-    "fingerprint": "3d2039ba88acfd51ebe94dfedbe96c41",
-    "report": "reports/2026-12-08__0.0.425__to__0.0.426.json"
+    "version": "0.0.427",
+    "appVersion": "0.0.427",
+    "build": "0.0.427",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.427/Discord.dmg",
+    "sha256": "f1461087c93470f38c805d0c3c8af0398ab3f0320924d77b479ed3977239d706",
+    "bytes": 11525809,
+    "scannedAt": "2026-12-10T23:12:41.983Z",
+    "fingerprint": "0cd54341c19f0e9bfe9e62c4c517453e",
+    "report": "reports/2026-12-10__0.0.426__to__0.0.427.json"
   },
   "bundleId": "com.hnc.Discord"
 }

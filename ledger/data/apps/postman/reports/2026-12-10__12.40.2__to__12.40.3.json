@@ -1,0 +1,149 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-12-10T23:13:00.528Z",
+  "from": {
+    "version": "12.40.2",
+    "appVersion": "12.40.2",
+    "build": "12.40.2",
+    "url": "https://dl.pstmn.io/download/version/12.40.2/osx_arm64",
+    "sha256": "657bf05dfcc35ae4acf15a526a3c21658922db3c530cc61a33cf08b47d1aa302",
+    "bytes": 211177466,
+    "scannedAt": "2026-12-09T21:27:09.409Z",
+    "fingerprint": "212991e68a53b0147b379f094a0fc559",
+    "report": "reports/2026-12-09__12.40.1__to__12.40.2.json"
+  },
+  "to": {
+    "version": "12.40.3",
+    "appVersion": "12.40.3",
+    "build": "12.40.3",
+    "url": "https://dl.pstmn.io/download/version/12.40.3/osx_arm64",
+    "sha256": "d7202f84cd0a6b5ac99a359e297f9e310c07b39c88c27537632a862bd5a8b591",
+    "bytes": 211528538,
+    "scannedAt": "2026-12-10T23:13:00.528Z",
+    "fingerprint": "26f8573a5afcfb61bb00b294b60990f9"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.40.2",
+      "build": "12.40.2",
+      "takenAt": "2026-12-09T21:27:09.206Z",
+      "path": "Postman 12.40.2 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.40.3",
+      "build": "12.40.3",
+      "takenAt": "2026-12-10T23:13:00.282Z",
+      "path": "Postman 12.40.3 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain acme.com",
+        "detail": "conjur.acme.com, idp.acme.com, idp2.acme.com, other.acme.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain browser.dev",
+        "detail": "com.brave.browser.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:node_modules/playwright-core/lib/utilsBundle.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chrome.dev",
+        "detail": "com.google.chrome.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:node_modules/playwright-core/lib/utilsBundle.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain cyberark.cloud",
+        "detail": "abc1234.id.cyberark.cloud, acme.secretsmgr.cyberark.cloud, other.secretsmgr.cyberark.cloud, zzz.id.cyberark.cloud",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain edge.dev",
+        "detail": "com.microsoft.edge.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:node_modules/playwright-core/lib/utilsBundle.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain microsoft.ie",
+        "detail": "com.microsoft.ie (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:node_modules/playwright-core/lib/utilsBundle.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "playwright-core 1.60.0 → 1.65.1"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "dotenvx.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under example.com",
+        "detail": "proxy.example.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +1.1 MB (+0.2%), files 3521 → 3521"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.40.2 (12.40.2) → 12.40.3 (12.40.3)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 6,
+      "info": 5
+    },
+    "identical": false
+  }
+}

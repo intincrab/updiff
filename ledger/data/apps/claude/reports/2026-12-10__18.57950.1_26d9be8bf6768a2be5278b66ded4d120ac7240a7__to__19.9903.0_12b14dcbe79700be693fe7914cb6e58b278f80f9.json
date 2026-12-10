@@ -1,0 +1,203 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-10T23:12:40.089Z",
+  "from": {
+    "version": "18.57950.1,26d9be8bf6768a2be5278b66ded4d120ac7240a7",
+    "appVersion": "18.57950.1",
+    "build": "18.57950.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.1/Claude-26d9be8bf6768a2be5278b66ded4d120ac7240a7.zip",
+    "sha256": "b4d259b53747e8eed8e2c4c7410f1fd61e0c1980bc255482adf3538e6121f2db",
+    "bytes": 434395951,
+    "scannedAt": "2026-12-09T21:26:06.800Z",
+    "fingerprint": "18f3f2a81fd84d1f96f4cef1cb03af72",
+    "report": "reports/2026-12-09__18.35363.2_46c892d3651cef29a7cebafbbdd8b13e91f4be30__to__18.57950.1_26d9be8bf6768a2be5278b66ded4d120ac7240a7.json"
+  },
+  "to": {
+    "version": "19.9903.0,12b14dcbe79700be693fe7914cb6e58b278f80f9",
+    "appVersion": "19.9903.0",
+    "build": "19.9903.0",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.9903.0/Claude-12b14dcbe79700be693fe7914cb6e58b278f80f9.zip",
+    "sha256": "a490fc5cd37a2a84cb46bfa8a06290ab47b38ab3ff301417171560be910a370e",
+    "bytes": 437141559,
+    "scannedAt": "2026-12-10T23:12:40.089Z",
+    "fingerprint": "e6a1771d0b5a4ae7d3e780e3679e3b83"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "18.57950.1",
+      "build": "18.57950.1",
+      "takenAt": "2026-12-09T21:26:06.725Z",
+      "path": "Claude 18.57950.1,26d9be8bf6768a2be5278b66ded4d120ac7240a7 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "19.9903.0",
+      "build": "19.9903.0",
+      "takenAt": "2026-12-10T23:12:39.968Z",
+      "path": "Claude 19.9903.0,12b14dcbe79700be693fe7914cb6e58b278f80f9 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 45.6.1 → 45.7.0",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain bitbucket.io",
+        "detail": "bitbucket.io (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain digitaloceanspaces.com",
+        "detail": "digitaloceanspaces.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gitee.com",
+        "detail": "gitee.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gitlab.io",
+        "detail": "gitlab.io (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain mit-license.org",
+        "detail": "kossnocorp.mit-license.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain oclc.org",
+        "detail": "purl.oclc.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/workbookPage.worker-Bz_uyQqr.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain r2.dev",
+        "detail": "r2.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain sharepoint.com",
+        "detail": "contoso.sharepoint.com",
+        "where": [
+          "Contents/Resources/app.asar:resources/office365-mcp/office365-mcp-stdio.mjs"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "13 domains no longer mentioned",
+        "detail": "d20xtzwzcl0ceb.cloudfront.net, d3uc069fcn7uxw.cloudfront.net, datad0g-browser-agent.com, datad0g.com, datadoghq-browser-agent.com, ddog-gov.com, facebook.github.io, ibm.com, lsu.edu, tug.org, w3c.github.io, w3schools.com, wikibooks.org"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under claude.com",
+        "detail": "sso.claude.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/c9de94b11-Cd7FDpkU.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under googleapis.com",
+        "detail": "claude.googleapis.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/c626327b2-BzlPcDjK.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under jsdelivr.net",
+        "detail": "jsdelivr.net",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under windows.net",
+        "detail": "core.windows.net",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +10.7 MB (+1.0%), files 316 → 316"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 18.57950.1 (18.57950.1) → 19.9903.0 (19.9903.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 9,
+      "info": 7
+    },
+    "identical": false
+  }
+}

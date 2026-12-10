@@ -1,0 +1,131 @@
+{
+  "cask": "raycast",
+  "name": "Raycast",
+  "detectedAt": "2026-12-10T23:13:04.303Z",
+  "from": {
+    "version": "2.15.1.0",
+    "appVersion": "2.15.1.0",
+    "build": "0",
+    "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.15.1.0",
+    "sha256": "4998c459b6a6cdf232f055e90ccf67e4a9d7108ded0aadaca6ef8033bd6f26da",
+    "bytes": 158400727,
+    "scannedAt": "2026-12-04T15:07:54.049Z",
+    "fingerprint": "bf9afc74a53b56b3fb4cfa917f2128f4",
+    "report": "reports/2026-12-04__2.15.0.0__to__2.15.1.0.json"
+  },
+  "to": {
+    "version": "2.16.1.0",
+    "appVersion": "2.16.1.0",
+    "build": "0",
+    "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.16.1.0",
+    "sha256": "2b70e3b6146401082a61649047f3ddac440be8064521156c966075d89429a03d",
+    "bytes": 160041448,
+    "scannedAt": "2026-12-10T23:13:04.303Z",
+    "fingerprint": "aedb4c47f6e935072698c30552f929e9"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Raycast",
+      "bundleId": "com.raycast.macos"
+    },
+    "from": {
+      "version": "2.15.1.0",
+      "build": "0",
+      "takenAt": "2026-12-04T15:07:54.014Z",
+      "path": "Raycast 2.15.1.0 (Homebrew cask raycast)"
+    },
+    "to": {
+      "version": "2.16.1.0",
+      "build": "0",
+      "takenAt": "2026-12-10T23:13:04.259Z",
+      "path": "Raycast 2.16.1.0 (Homebrew cask raycast)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain googleusercontent.com",
+        "detail": "690234628480-4h8a6h78482ks82g3s1ghrqa0ce8qgo3.apps.googleusercontent.com, 690234628480-bhl8vft6dp81bkv4bq0lf9l6vv7nerq4.apps.googleusercontent.com, 690234628480-cnhn445einos7jj5eei5gsc48qjcpeqn.apps.googleusercontent.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/backend/index.mjs"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain taskbarslideritemui.info",
+        "detail": "taskbarslideritemui.info (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/frontend/main-window-DtA6HYau.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vscode.dev",
+        "detail": "insiders.vscode.dev, vscode.dev",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/backend/index.mjs"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "MediaRemoteAdapter.framework 2.15.1.0 → 2.16.1.0",
+        "where": [
+          "Contents/Frameworks/MediaRemoteAdapter.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "figma.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under google.com",
+        "detail": "accounts.google.com, calendar.google.com",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/backend/index.mjs"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under googleapis.com",
+        "detail": "oauth2.googleapis.com, openidconnect.googleapis.com, www.googleapis.com",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/backend/index.mjs"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +2.1 MB (+0.8%), files 1208 → 1226"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 2.15.1.0 (0) → 2.16.1.0 (0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 3,
+      "info": 6
+    },
+    "identical": false
+  }
+}
