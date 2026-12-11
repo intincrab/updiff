@@ -1,0 +1,100 @@
+{
+  "cask": "signal",
+  "name": "Signal",
+  "detectedAt": "2026-12-11T23:46:56.016Z",
+  "from": {
+    "version": "8.37.0",
+    "appVersion": "8.37.0",
+    "build": "1",
+    "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.37.0.zip",
+    "sha256": "8f9491e6285393475b442fbec409b9126e8248a926853f8cc7d9a3c31cf80fd9",
+    "bytes": 145701220,
+    "scannedAt": "2026-12-04T15:07:56.912Z",
+    "fingerprint": "9c9cc39a72dfb03443b8aaab7a7466b9",
+    "report": "reports/2026-12-04__8.36.0__to__8.37.0.json"
+  },
+  "to": {
+    "version": "8.38.0",
+    "appVersion": "8.38.0",
+    "build": "1",
+    "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.38.0.zip",
+    "sha256": "694929420245d91055318a9a49f863ffa7c13414b196ef2a3c587c148a5c5736",
+    "bytes": 145268121,
+    "scannedAt": "2026-12-11T23:46:56.016Z",
+    "fingerprint": "2e767b476667e28190eeb469c9b7cc40"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Signal",
+      "bundleId": "org.whispersystems.signal-desktop"
+    },
+    "from": {
+      "version": "8.37.0",
+      "build": "1",
+      "takenAt": "2026-12-04T15:07:56.884Z",
+      "path": "Signal 8.37.0 (Homebrew cask signal)"
+    },
+    "to": {
+      "version": "8.38.0",
+      "build": "1",
+      "takenAt": "2026-12-11T23:46:55.990Z",
+      "path": "Signal 8.38.0 (Homebrew cask signal)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New native Node module: @signalapp+libsignal-client.node",
+        "where": [
+          "Contents/Resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client-darwin/prebuilds/darwin-arm64/@signalapp+libsignal-client.node"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "package",
+        "change": "added",
+        "title": "1 new bundled npm package",
+        "detail": "@signalapp/libsignal-client-darwin@0.108.8",
+        "where": [
+          "Contents/Resources/app.asar"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed native Node module: @signalapp+libsignal-client.node",
+        "where": [
+          "Contents/Resources/app.asar.unpacked/node_modules/@signalapp/libsignal-client/prebuilds/darwin-arm64/@signalapp+libsignal-client.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "2 bundled npm packages changed version",
+        "detail": "@signalapp/libsignal-client 0.108.0 → 0.108.8, @signalapp/ringrtc 2.75.0 → 2.76.0"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -2.1 MB (-0.6%), files 276 → 276"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 8.37.0 (1) → 8.38.0 (1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 2,
+      "info": 4
+    },
+    "identical": false
+  }
+}

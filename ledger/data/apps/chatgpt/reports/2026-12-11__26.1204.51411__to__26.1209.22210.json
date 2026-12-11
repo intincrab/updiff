@@ -1,0 +1,208 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-11T23:46:30.468Z",
+  "from": {
+    "version": "26.1204.51411",
+    "appVersion": "26.1204.51411",
+    "build": "36969",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1204.51411.zip",
+    "sha256": "9e41b762c79b4bb5463e5bc7b75cce30099394cb444f41be8c1b98a447802f0e",
+    "bytes": 665122421,
+    "scannedAt": "2026-12-09T21:25:54.256Z",
+    "fingerprint": "f347fd06c2668c4aef863cfbfec8b124",
+    "report": "reports/2026-12-09__26.1201.41126__to__26.1204.51411.json"
+  },
+  "to": {
+    "version": "26.1209.22210",
+    "appVersion": "26.1209.22210",
+    "build": "38863",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.22210.zip",
+    "sha256": "bc479db55e3e890cc68579df3e63f84dd826ae922fece197171f0b28339f6971",
+    "bytes": 687629384,
+    "scannedAt": "2026-12-11T23:46:30.468Z",
+    "fingerprint": "480e5f2f38b389f208b2618a0d295e32"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1204.51411",
+      "build": "36969",
+      "takenAt": "2026-12-09T21:25:53.757Z",
+      "path": "ChatGPT 26.1204.51411 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1209.22210",
+      "build": "38863",
+      "takenAt": "2026-12-11T23:46:29.880Z",
+      "path": "ChatGPT 26.1209.22210 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain adobe.com",
+        "detail": "www.adobe.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/694843.f406158430.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain brew.sh",
+        "detail": "formulae.brew.sh",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain brucelindbloom.com",
+        "detail": "www.brucelindbloom.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/694843.f406158430.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain comimages.unavailable",
+        "detail": "codex-cloud-backend.chatgpt.comimages.unavailable",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain condition.at",
+        "detail": "condition.at (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/694843.f406158430.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain oclc.org",
+        "detail": "purl.oclc.org",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/678864.f2da0a3e9d.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain playmedia.to",
+        "detail": "playmedia.to (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/694843.f406158430.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain runlocation.cloud",
+        "detail": "composer.runlocation.cloud (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/167327.119cc84f8a.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain zwobble.org",
+        "detail": "schemas.zwobble.org",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/678864.f2da0a3e9d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Codex Framework.framework 158.0.8127.108 → 159.0.8154.59",
+        "where": [
+          "Contents/Frameworks/Codex Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "urlScheme",
+        "change": "removed",
+        "title": "Stopped handling http://, https://",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "@oai/sky 0.8.3 → 0.8.5"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "3 domains no longer mentioned",
+        "detail": "chatgpt.comagent, openai.comtracing, provided.localmaybedone"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under chatgpt-staging.com",
+        "detail": "checkpoints-us.chatgpt-staging.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/448563.6989a96064.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under openai.org",
+        "detail": "kepler.apps.openai.org",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/460101.0b3305ed01.js",
+          "Contents/Resources/webview.asar:webview/assets/async/652320.b506ec544c.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +32.9 MB (+2.3%), files 3244 → 3251"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1204.51411 (36969) → 26.1209.22210 (38863)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 9,
+      "info": 8
+    },
+    "identical": false
+  }
+}
