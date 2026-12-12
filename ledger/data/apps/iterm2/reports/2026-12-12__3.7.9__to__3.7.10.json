@@ -1,0 +1,65 @@
+{
+  "cask": "iterm2",
+  "name": "iTerm2",
+  "detectedAt": "2026-12-12T22:30:56.711Z",
+  "from": {
+    "version": "3.7.9",
+    "appVersion": "3.7.9",
+    "build": "3.7.9",
+    "url": "https://iterm2.com/downloads/stable/iTerm2-3_7_9.zip",
+    "sha256": "beb96a1089b061c80e030101947aee13d54ba5e4058ad00b82e79633be29d3d2",
+    "bytes": 78118306,
+    "scannedAt": "2026-11-21T14:50:25.511Z",
+    "fingerprint": "a4246cf7933fc344ee4004ef41ce518f",
+    "report": "reports/2026-11-21__3.7.8__to__3.7.9.json"
+  },
+  "to": {
+    "version": "3.7.10",
+    "appVersion": "3.7.10",
+    "build": "3.7.10",
+    "url": "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip",
+    "sha256": "c8ae3e6712316bc23f94504bcbef99ee05c77b67badc695a4a5870d9539bbe08",
+    "bytes": 80706987,
+    "scannedAt": "2026-12-12T22:30:56.711Z",
+    "fingerprint": "778d3c93aba13353b37182e701ef9356"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "iTerm2",
+      "bundleId": "com.googlecode.iterm2"
+    },
+    "from": {
+      "version": "3.7.9",
+      "build": "3.7.9",
+      "takenAt": "2026-11-21T14:50:25.291Z",
+      "path": "iTerm2 3.7.9 (Homebrew cask iterm2)"
+    },
+    "to": {
+      "version": "3.7.10",
+      "build": "3.7.10",
+      "takenAt": "2026-12-12T22:30:56.539Z",
+      "path": "iTerm2 3.7.10 (Homebrew cask iterm2)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +8.5 MB (+3.2%), files 3979 → 3990"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 3.7.9 (3.7.9) → 3.7.10 (3.7.10)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}
