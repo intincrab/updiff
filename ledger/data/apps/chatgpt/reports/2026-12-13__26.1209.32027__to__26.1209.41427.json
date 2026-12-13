@@ -1,0 +1,82 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-13T21:59:36.144Z",
+  "from": {
+    "version": "26.1209.32027",
+    "appVersion": "26.1209.32027",
+    "build": "39845",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.32027.zip",
+    "sha256": "8953b2422557bb9b72d8174b7c8475bbb3d36266b88bd142178b6cdfe3b5c29c",
+    "bytes": 687680377,
+    "scannedAt": "2026-12-12T22:30:52.461Z",
+    "fingerprint": "4d2c32928bf9f5c2fcb1e5090643fb66",
+    "report": "reports/2026-12-12__26.1209.22210__to__26.1209.32027.json"
+  },
+  "to": {
+    "version": "26.1209.41427",
+    "appVersion": "26.1209.41427",
+    "build": "40556",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.41427.zip",
+    "sha256": "59bd34ec425dd37eec7e8f586c1c9bae3fc45bd97579d5da3043c1c6a77ba411",
+    "bytes": 687848632,
+    "scannedAt": "2026-12-13T21:59:36.144Z",
+    "fingerprint": "1a52d5aabfa4a9f3a94a492dc7a66877"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1209.32027",
+      "build": "39845",
+      "takenAt": "2026-12-12T22:30:52.030Z",
+      "path": "ChatGPT 26.1209.32027 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1209.41427",
+      "build": "40556",
+      "takenAt": "2026-12-13T21:59:34.556Z",
+      "path": "ChatGPT 26.1209.41427 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chatgpt.comrust",
+        "detail": "codex-cloud-backend.chatgpt.comrust",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "2 domains no longer mentioned",
+        "detail": "chatgpt.comagent, url.provided"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +661.4 KB (+0.0%), files 3251 → 3251"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1209.32027 (39845) → 26.1209.41427 (40556)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 3
+    },
+    "identical": false
+  }
+}
