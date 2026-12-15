@@ -1,0 +1,65 @@
+{
+  "cask": "discord",
+  "name": "Discord",
+  "detectedAt": "2026-12-15T02:16:30.527Z",
+  "from": {
+    "version": "0.0.427",
+    "appVersion": "0.0.427",
+    "build": "0.0.427",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.427/Discord.dmg",
+    "sha256": "f1461087c93470f38c805d0c3c8af0398ab3f0320924d77b479ed3977239d706",
+    "bytes": 11525809,
+    "scannedAt": "2026-12-10T23:12:41.983Z",
+    "fingerprint": "0cd54341c19f0e9bfe9e62c4c517453e",
+    "report": "reports/2026-12-10__0.0.426__to__0.0.427.json"
+  },
+  "to": {
+    "version": "0.0.428",
+    "appVersion": "0.0.428",
+    "build": "0.0.428",
+    "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/Discord.dmg",
+    "sha256": "92431823cde84657fbc8259e4c205b12473d72146134d00a06d111db5ad6cb0b",
+    "bytes": 11541027,
+    "scannedAt": "2026-12-15T02:16:30.527Z",
+    "fingerprint": "9e5f012fe573dafb3548eadf4a297246"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Discord",
+      "bundleId": "com.hnc.Discord"
+    },
+    "from": {
+      "version": "0.0.427",
+      "build": "0.0.427",
+      "takenAt": "2026-12-10T23:12:41.937Z",
+      "path": "Discord 0.0.427 (Homebrew cask discord)"
+    },
+    "to": {
+      "version": "0.0.428",
+      "build": "0.0.428",
+      "takenAt": "2026-12-15T02:16:30.437Z",
+      "path": "Discord 0.0.428 (Homebrew cask discord)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +16.2 KB (+0.1%), files 29 → 29"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 0.0.427 (0.0.427) → 0.0.428 (0.0.428)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

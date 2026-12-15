@@ -1,0 +1,75 @@
+{
+  "cask": "whatsapp",
+  "name": "WhatsApp",
+  "detectedAt": "2026-12-15T02:17:22.899Z",
+  "from": {
+    "version": "26.49.22",
+    "appVersion": "26.49.22",
+    "build": "1136118073",
+    "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.26.49.22&extension=zip&configuration=Release&branch=master&is_buck=true",
+    "sha256": "727369b9efeb41e4cc2daed74ec54c15219e4b34503692386da5c63557b3118c",
+    "bytes": 396103010,
+    "scannedAt": "2026-12-11T23:47:22.307Z",
+    "fingerprint": "da6a7b4fa89715a80de1a2f91f4ab9fd",
+    "report": "reports/2026-12-11__26.49.20__to__26.49.22.json"
+  },
+  "to": {
+    "version": "27.1.14",
+    "appVersion": "27.1.14",
+    "build": "1137114918",
+    "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.14&extension=zip&configuration=Release&branch=master&is_buck=true",
+    "sha256": "55f6b26a7b04caa2ee6fe33d9ac5c19734ab22fa4251132765d2957cfce6c3ec",
+    "bytes": 399870553,
+    "scannedAt": "2026-12-15T02:17:22.899Z",
+    "fingerprint": "3daabb9c8d5b94ff73a77afc2cc981ed"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "‎WhatsApp",
+      "bundleId": "net.whatsapp.WhatsApp"
+    },
+    "from": {
+      "version": "26.49.22",
+      "build": "1136118073",
+      "takenAt": "2026-12-11T23:47:22.236Z",
+      "path": "WhatsApp 26.49.22 (Homebrew cask whatsapp)"
+    },
+    "to": {
+      "version": "27.1.14",
+      "build": "1137114918",
+      "takenAt": "2026-12-15T02:17:22.788Z",
+      "path": "WhatsApp 27.1.14 (Homebrew cask whatsapp)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "privacy",
+        "change": "changed",
+        "title": "Explanation for Location (always) access changed",
+        "detail": "“‎If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place.” → “‎\"Always\" keeps your live location updated while WhatsApp is closed, and helps save battery as you share. \"While Using the App\" still updates it when WhatsApp is open.”",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +8.2 MB (+0.9%), files 1654 → 1660"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.49.22 (1136118073) → 27.1.14 (1137114918)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}
