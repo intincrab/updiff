@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "2.17.1.0",
+      "appVersion": "2.17.1.0",
+      "build": "0",
+      "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.17.1.0",
+      "sha256": "51bd5688ad77742948873172a5382f8d250e24ba1e50c4a8c512a1aee0579ac3",
+      "bytes": 169378403,
+      "scannedAt": "2026-12-16T02:31:39.568Z",
+      "fingerprint": "234af210937f8d1a4f258d319c6b6804",
+      "report": "reports/2026-12-16__2.16.2.0__to__2.17.1.0.json"
+    },
+    {
       "version": "2.16.2.0",
       "appVersion": "2.16.2.0",
       "build": "0",
@@ -125,17 +136,17 @@
   "name": "Raycast",
   "homepage": "https://raycast.com/",
   "desc": "Control your tools with a few keystrokes",
-  "lastCheckedAt": "2026-12-15T02:16:53.776Z",
+  "lastCheckedAt": "2026-12-16T02:31:34.436Z",
   "latest": {
-    "version": "2.16.2.0",
-    "appVersion": "2.16.2.0",
+    "version": "2.17.1.0",
+    "appVersion": "2.17.1.0",
     "build": "0",
-    "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.16.2.0",
-    "sha256": "708fdb9fff408f9d69bb3b5afbd1cf7378b5f79ba99701e864328c5520b4ee48",
-    "bytes": 160098202,
-    "scannedAt": "2026-12-11T23:46:53.039Z",
-    "fingerprint": "2ba85369cc322d252474e224abc6c599",
-    "report": "reports/2026-12-11__2.16.1.0__to__2.16.2.0.json"
+    "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.17.1.0",
+    "sha256": "51bd5688ad77742948873172a5382f8d250e24ba1e50c4a8c512a1aee0579ac3",
+    "bytes": 169378403,
+    "scannedAt": "2026-12-16T02:31:39.568Z",
+    "fingerprint": "234af210937f8d1a4f258d319c6b6804",
+    "report": "reports/2026-12-16__2.16.2.0__to__2.17.1.0.json"
   },
   "bundleId": "com.raycast.macos"
 }

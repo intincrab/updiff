@@ -1,0 +1,65 @@
+{
+  "cask": "alt-tab",
+  "name": "AltTab",
+  "detectedAt": "2026-12-16T02:29:47.670Z",
+  "from": {
+    "version": "11.11.0",
+    "appVersion": "11.11.0",
+    "build": "11.11.0",
+    "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.11.0/AltTab-11.11.0.zip",
+    "sha256": "deebb047acfdddba0a7c2e4e395a2436ef7025ef1ef32bee0307103099844b0d",
+    "bytes": 4959517,
+    "scannedAt": "2026-12-04T15:06:21.981Z",
+    "fingerprint": "a79241540de941bb4be799b5d154f97c",
+    "report": "reports/2026-12-04__11.10.2__to__11.11.0.json"
+  },
+  "to": {
+    "version": "11.12.0",
+    "appVersion": "11.12.0",
+    "build": "11.12.0",
+    "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip",
+    "sha256": "9df3000ad4e423267c3207f7cee51f4d09b13626d11231ae9578dcb609def26e",
+    "bytes": 5133301,
+    "scannedAt": "2026-12-16T02:29:47.670Z",
+    "fingerprint": "d5c8c5144f726e115bf4e00bb869537c"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "AltTab",
+      "bundleId": "com.lwouis.alt-tab-macos"
+    },
+    "from": {
+      "version": "11.11.0",
+      "build": "11.11.0",
+      "takenAt": "2026-12-04T15:06:21.939Z",
+      "path": "AltTab 11.11.0 (Homebrew cask alt-tab)"
+    },
+    "to": {
+      "version": "11.12.0",
+      "build": "11.12.0",
+      "takenAt": "2026-12-16T02:29:47.658Z",
+      "path": "AltTab 11.12.0 (Homebrew cask alt-tab)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +359.0 KB (+3.1%), files 131 → 131"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 11.11.0 (11.11.0) → 11.12.0 (11.12.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

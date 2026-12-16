@@ -1,0 +1,115 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-12-16T02:31:34.378Z",
+  "from": {
+    "version": "12.41.0",
+    "appVersion": "12.41.0",
+    "build": "12.41.0",
+    "url": "https://dl.pstmn.io/download/version/12.41.0/osx_arm64",
+    "sha256": "4600ec1661dffe4b7fc3d08b7503c37699d12f7f171c75373247811666cf6726",
+    "bytes": 211653441,
+    "scannedAt": "2026-12-15T02:16:53.743Z",
+    "fingerprint": "47033ae1fd07aef5ac2d74b96cd8f4bb",
+    "report": "reports/2026-12-15__12.40.4__to__12.41.0.json"
+  },
+  "to": {
+    "version": "12.41.1",
+    "appVersion": "12.41.1",
+    "build": "12.41.1",
+    "url": "https://dl.pstmn.io/download/version/12.41.1/osx_arm64",
+    "sha256": "a2625a96e63dc53346ce73f93a237ae80b5df32289ec467377dff34dcc1a0aea",
+    "bytes": 211661156,
+    "scannedAt": "2026-12-16T02:31:34.378Z",
+    "fingerprint": "5c736bc1b8d35671861425775bb021db"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.41.0",
+      "build": "12.41.0",
+      "takenAt": "2026-12-15T02:16:53.461Z",
+      "path": "Postman 12.41.0 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.41.1",
+      "build": "12.41.1",
+      "takenAt": "2026-12-16T02:31:34.078Z",
+      "path": "Postman 12.41.1 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain evil.com",
+        "detail": "myvault.vault.azure.net.evil.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain okta.com",
+        "detail": "acme.okta.com, other.okta.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under amazonaws.com",
+        "detail": "secretsmanager.eu-west-1.amazonaws.com, sts.us-east-1.amazonaws.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under azure.net",
+        "detail": "a.b.vault.azure.net, my-vault.vault.azure.net, other.vault.azure.net",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under example.com",
+        "detail": "app.example.com, evil.example.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +46.9 KB (+0.0%), files 3522 → 3522"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.41.0 (12.41.0) → 12.41.1 (12.41.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 2,
+      "info": 5
+    },
+    "identical": false
+  }
+}

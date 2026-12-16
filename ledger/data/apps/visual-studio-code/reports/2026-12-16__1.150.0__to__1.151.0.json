@@ -1,0 +1,158 @@
+{
+  "cask": "visual-studio-code",
+  "name": "Microsoft Visual Studio Code",
+  "detectedAt": "2026-12-16T02:32:00.339Z",
+  "from": {
+    "version": "1.150.0",
+    "appVersion": "1.150.0",
+    "build": "1.150.0",
+    "url": "https://update.code.visualstudio.com/1.150.0/darwin-arm64/stable",
+    "sha256": "31a90ddefe68a95eb6164aa6e34e9fcbf565ca0fd500f9135fc85629ff1a8a33",
+    "bytes": 353217240,
+    "scannedAt": "2026-12-09T21:28:02.781Z",
+    "fingerprint": "bc32a5527edf1ca58323a280df31cbfb",
+    "report": "reports/2026-12-09__1.149.0__to__1.150.0.json"
+  },
+  "to": {
+    "version": "1.151.0",
+    "appVersion": "1.151.0",
+    "build": "1.151.0",
+    "url": "https://update.code.visualstudio.com/1.151.0/darwin-arm64/stable",
+    "sha256": "8c989517a3b48e8e76e27265c82bfe37b4817919aa67d6303aa5a0e7531a6624",
+    "bytes": 356368699,
+    "scannedAt": "2026-12-16T02:32:00.339Z",
+    "fingerprint": "1e9278e336d1286a2ac518af5f82373d"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Code",
+      "bundleId": "com.microsoft.VSCode"
+    },
+    "from": {
+      "version": "1.150.0",
+      "build": "1.150.0",
+      "takenAt": "2026-12-09T21:28:02.520Z",
+      "path": "Microsoft Visual Studio Code 1.150.0 (Homebrew cask visual-studio-code)"
+    },
+    "to": {
+      "version": "1.151.0",
+      "build": "1.151.0",
+      "takenAt": "2026-12-16T02:31:59.982Z",
+      "path": "Microsoft Visual Studio Code 1.151.0 (Homebrew cask visual-studio-code)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New native Node module: foreground_love.node",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/windows-foreground-love/build/Release/foreground_love.node"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain acme.com",
+        "detail": "www.acme.com",
+        "where": [
+          "Contents/Resources/app/node_modules.asar:@novnc/novnc/core/crypto/des.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chrome.dev",
+        "detail": "com.google.chrome.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app/extensions/ms-vscode.js-debug/src/extension.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain draw.io",
+        "detail": "draw.io (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app/extensions/markdown-language-features/markdown-editor-out/editor.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain edge.dev",
+        "detail": "com.microsoft.edge.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app/extensions/ms-vscode.js-debug/src/extension.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain github.comthe",
+        "detail": "github.comthe",
+        "where": [
+          "Contents/Resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-darwin-arm64/prebuilds/darwin-arm64/runtime.node"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain wizhelp.com",
+        "detail": "www.wizhelp.com",
+        "where": [
+          "Contents/Resources/app/node_modules.asar:@novnc/novnc/core/crypto/des.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "3 bundled npm packages changed version",
+        "detail": "uuid 14.0.0 → 14.0.3, ws 7.5.11 → 7.5.14, zod 3.25.76|4.4.3|4.6.7 → 3.25.76|4.6.7"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "3 domains no longer mentioned",
+        "detail": "espen.codes, hono.dev, nfriedly.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under browser.dev",
+        "detail": "com.brave.browser.dev",
+        "where": [
+          "Contents/Resources/app/extensions/ms-vscode.js-debug/src/extension.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +6.8 MB (+0.7%), files 3526 → 3607"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.150.0 (1.150.0) → 1.151.0 (1.151.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 7,
+      "info": 5
+    },
+    "identical": false
+  }
+}

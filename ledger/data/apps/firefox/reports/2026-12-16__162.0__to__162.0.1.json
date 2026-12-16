@@ -1,0 +1,77 @@
+{
+  "cask": "firefox",
+  "name": "Mozilla Firefox",
+  "detectedAt": "2026-12-16T02:30:39.860Z",
+  "from": {
+    "version": "162.0",
+    "appVersion": "162.0",
+    "build": "16226.12.2",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0/mac/en-US/Firefox%20162.0.dmg",
+    "sha256": "5a4df3dcf430831b698bc5ba95a2bf607a05401aab25630223261e382bcdd536",
+    "bytes": 168628735,
+    "scannedAt": "2026-12-09T21:26:19.246Z",
+    "fingerprint": "c35cc9c0a17661246da16635ec75b518",
+    "report": "reports/2026-12-09__161.0.1__to__162.0.json"
+  },
+  "to": {
+    "version": "162.0.1",
+    "appVersion": "162.0.1",
+    "build": "16226.12.14",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-US/Firefox%20162.0.1.dmg",
+    "sha256": "f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835",
+    "bytes": 168809807,
+    "scannedAt": "2026-12-16T02:30:39.860Z",
+    "fingerprint": "2fecd3c771d42458cf864e9326336166"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Firefox",
+      "bundleId": "org.mozilla.firefox"
+    },
+    "from": {
+      "version": "162.0",
+      "build": "16226.12.2",
+      "takenAt": "2026-12-09T21:26:19.204Z",
+      "path": "Mozilla Firefox 162.0 (Homebrew cask firefox)"
+    },
+    "to": {
+      "version": "162.0.1",
+      "build": "16226.12.14",
+      "takenAt": "2026-12-16T02:30:39.797Z",
+      "path": "Mozilla Firefox 162.0.1 (Homebrew cask firefox)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "certs.apple.com",
+        "where": [
+          "Contents/Resources/gmp-clearkey/0.1/libclearkey.dylib",
+          "Contents/MacOS/XUL",
+          "Contents/MacOS/crashhelper"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +182.7 KB (+0.0%), files 110 → 110"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 162.0 (16226.12.2) → 162.0.1 (16226.12.14)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}

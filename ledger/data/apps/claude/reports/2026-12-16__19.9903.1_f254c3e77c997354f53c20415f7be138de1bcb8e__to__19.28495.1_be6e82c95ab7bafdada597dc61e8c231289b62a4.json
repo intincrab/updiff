@@ -1,0 +1,154 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-16T02:30:21.537Z",
+  "from": {
+    "version": "19.9903.1,f254c3e77c997354f53c20415f7be138de1bcb8e",
+    "appVersion": "19.9903.1",
+    "build": "19.9903.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.zip",
+    "sha256": "169aa653f368f3f78ca702d4d77f421a368f614d5b2c6caaeecfa2651c66f46e",
+    "bytes": 437771589,
+    "scannedAt": "2026-12-11T23:46:40.145Z",
+    "fingerprint": "a7c41b83278b0c4f9929a44b0dde22bb",
+    "report": "reports/2026-12-11__19.9903.0_12b14dcbe79700be693fe7914cb6e58b278f80f9__to__19.9903.1_f254c3e77c997354f53c20415f7be138de1bcb8e.json"
+  },
+  "to": {
+    "version": "19.28495.1,be6e82c95ab7bafdada597dc61e8c231289b62a4",
+    "appVersion": "19.28495.1",
+    "build": "19.28495.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.zip",
+    "sha256": "6239450fffb2a35dbaf8fb0980939da09f403fdaf211896263d9da17af4e0721",
+    "bytes": 435331246,
+    "scannedAt": "2026-12-16T02:30:21.537Z",
+    "fingerprint": "01be0065c4cba55a80c1de458ba0b250"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "19.9903.1",
+      "build": "19.9903.1",
+      "takenAt": "2026-12-11T23:46:40.052Z",
+      "path": "Claude 19.9903.1,f254c3e77c997354f53c20415f7be138de1bcb8e (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "19.28495.1",
+      "build": "19.28495.1",
+      "takenAt": "2026-12-16T02:30:21.429Z",
+      "path": "Claude 19.28495.1,be6e82c95ab7bafdada597dc61e8c231289b62a4 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain php.pl",
+        "detail": "txt.md.csv.tsv.json.html.htm.rtf.svg.log.xml.yaml.yml.css.ics.vcf.eml.sh.bat.js.mjs.py.vbs.ps1.hta.php.pl (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/52f65af5d05f7b5173244bebc1fd9351c11f45ada500228f-Djvtx58W.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "privacy",
+        "change": "changed",
+        "title": "Explanation for Documents folder access changed",
+        "detail": "“Claude stores your scheduled tasks, live artifacts and other Cowork files here.” → “Claude stores your scheduled tasks, live artifacts and other files here.”",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "57 domains no longer mentioned",
+        "detail": "adwhispr.com, aleeas.com, amplitude.com, anonaddy.com, anonaddy.me, appfolio.com, avocat.fr, booking.com, bunny.net, calendly.com, clay.com, coefficient.io, confirmdifferentsource.no, coursera.com, div.info, etherscan.io, example.edu, explorium.ai, force.com, gleanmark.com, growthbook.io, healthmail.ie, helium10.com, hscni.net, idf.il, indeed.com, kuliko.ai, live.net, lucidchart.com, lukeed.com, mail.mil, mozmail.com, mulesoft.com, nhs.net, nhs.uk, notaires.fr, passinbox.com, pophive.org, propsol.io, reclaim.ai, references.no, rolldown.rs, scite.ai, send.co, service-now.com, sev.info, sketchup.com, slack.dev, snowflakecomputing.com, thumbtack.com, ticktick.com, tomorrow.io, typekit.net, unsplash.com, veltra.com, vidiq.com, zoom.us"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "account.apple.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/cbbbe68ed-CLBXT_pc.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under brave.com",
+        "detail": "imgs.search.brave.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/52f65af5d05f7b5173244bebc1fd9351c11f45ada500228f-Djvtx58W.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under claudeusercontent.com",
+        "detail": "repl.staging.claudeusercontent.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Bx8RTp39.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "passwords.google.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-Bx8RTp39.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under microsoft.com",
+        "detail": "3rdpartysource.microsoft.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under ubuntu.com",
+        "detail": "ports.ubuntu.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/cb63ed069-DetRQe52.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -14.6 MB (-1.3%), files 316 → 316"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 19.9903.1 (19.9903.1) → 19.28495.1 (19.28495.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 10
+    },
+    "identical": false
+  }
+}
