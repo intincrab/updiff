@@ -1,0 +1,124 @@
+{
+  "cask": "1password",
+  "name": "1Password",
+  "detectedAt": "2026-12-16T17:26:44.580Z",
+  "from": {
+    "version": "8.12.48",
+    "appVersion": "8.12.48",
+    "build": "8.12.48",
+    "url": "https://downloads.1password.com/mac/1Password-8.12.48-aarch64.zip",
+    "sha256": "c7c5f569a04873d32b741d82d010164eef5e38d0c92e20b538ddc32c96dc4ad2",
+    "bytes": 228961843,
+    "scannedAt": "2026-12-02T03:08:53.819Z",
+    "fingerprint": "93166475bbf5e7a86a75bae401aad781",
+    "report": "reports/2026-12-02__8.12.46__to__8.12.48.json"
+  },
+  "to": {
+    "version": "8.12.50",
+    "appVersion": "8.12.50",
+    "build": "8.12.50",
+    "url": "https://downloads.1password.com/mac/1Password-8.12.50-aarch64.zip",
+    "sha256": "718ad004bc9047e5f09b3e3ef0133ffb0ed0195f2504003f6324c9b80a2055f3",
+    "bytes": 243646288,
+    "scannedAt": "2026-12-16T17:26:44.580Z",
+    "fingerprint": "89456b5a95e3894d6e23457a1e26dfb0"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "1Password",
+      "bundleId": "com.1password.1password"
+    },
+    "from": {
+      "version": "8.12.48",
+      "build": "8.12.48",
+      "takenAt": "2026-12-02T03:08:53.646Z",
+      "path": "1Password 8.12.48 (Homebrew cask 1password)"
+    },
+    "to": {
+      "version": "8.12.50",
+      "build": "8.12.50",
+      "takenAt": "2026-12-16T17:26:44.126Z",
+      "path": "1Password 8.12.50 (Homebrew cask 1password)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: pam-mcp",
+        "detail": "team 2BUA8C4S2C · entitlements: com.apple.security.cs.allow-jit",
+        "where": [
+          "Contents/MacOS/pam-mcp"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 43.8.7 → 43.8.13",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain apono.iojson",
+        "detail": "api.apono.iojson",
+        "where": [
+          "Contents/MacOS/pam-mcp"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain go.dev",
+        "detail": "go.dev",
+        "where": [
+          "Contents/MacOS/pam-mcp"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain yosida95.com",
+        "detail": "yosida95.com",
+        "where": [
+          "Contents/Resources/apono-agentic/darwin-arm64/credits.html"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under opensource.google",
+        "detail": "cs.opensource.google",
+        "where": [
+          "Contents/Resources/apono-agentic/darwin-arm64/credits.html"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +30.8 MB (+5.3%), files 382 → 386"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 8.12.48 (8.12.48) → 8.12.50 (8.12.50)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 5,
+      "info": 3
+    },
+    "identical": false
+  }
+}

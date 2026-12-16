@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "27.1.19",
+      "appVersion": "27.1.19",
+      "build": "1139994972",
+      "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.19&extension=zip&configuration=Release&branch=master&is_buck=true",
+      "sha256": "d2d84d471009d766f9328c9bea77af9822a93240f74c9d721afc400a088c1f25",
+      "bytes": 404195130,
+      "scannedAt": "2026-12-16T17:27:47.343Z",
+      "fingerprint": "1e273db68dfea790540645e375b99b40",
+      "report": "reports/2026-12-16__27.1.14__to__27.1.19.json"
+    },
+    {
       "version": "27.1.14",
       "appVersion": "27.1.14",
       "build": "1137114918",
@@ -224,17 +235,17 @@
   "name": "WhatsApp",
   "homepage": "https://www.whatsapp.com/",
   "desc": "Native desktop client for WhatsApp",
-  "lastCheckedAt": "2026-12-16T02:32:00.514Z",
+  "lastCheckedAt": "2026-12-16T17:27:35.119Z",
   "latest": {
-    "version": "27.1.14",
-    "appVersion": "27.1.14",
-    "build": "1137114918",
-    "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.14&extension=zip&configuration=Release&branch=master&is_buck=true",
-    "sha256": "55f6b26a7b04caa2ee6fe33d9ac5c19734ab22fa4251132765d2957cfce6c3ec",
-    "bytes": 399870553,
-    "scannedAt": "2026-12-15T02:17:22.899Z",
-    "fingerprint": "3daabb9c8d5b94ff73a77afc2cc981ed",
-    "report": "reports/2026-12-15__26.49.22__to__27.1.14.json"
+    "version": "27.1.19",
+    "appVersion": "27.1.19",
+    "build": "1139994972",
+    "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.19&extension=zip&configuration=Release&branch=master&is_buck=true",
+    "sha256": "d2d84d471009d766f9328c9bea77af9822a93240f74c9d721afc400a088c1f25",
+    "bytes": 404195130,
+    "scannedAt": "2026-12-16T17:27:47.343Z",
+    "fingerprint": "1e273db68dfea790540645e375b99b40",
+    "report": "reports/2026-12-16__27.1.14__to__27.1.19.json"
   },
   "bundleId": "net.whatsapp.WhatsApp"
 }

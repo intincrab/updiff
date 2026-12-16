@@ -1,0 +1,74 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-16T17:27:13.993Z",
+  "from": {
+    "version": "26.1212.32238",
+    "appVersion": "26.1212.32238",
+    "build": "41890",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.32238.zip",
+    "sha256": "54780ce75b1cd2ed86891b67bcb59ca0351122580beea4dc45ab193c3c5fd6c8",
+    "bytes": 718810635,
+    "scannedAt": "2026-12-16T02:30:11.004Z",
+    "fingerprint": "21030cfe5beeacfdf9dfcf70e20d7034",
+    "report": "reports/2026-12-16__26.1212.21740__to__26.1212.32238.json"
+  },
+  "to": {
+    "version": "26.1212.42035",
+    "appVersion": "26.1212.42035",
+    "build": "42895",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.42035.zip",
+    "sha256": "aa2f69b873cb77fb5923325e4d74a68b2c59fac11f445a6e9a2705bb90670052",
+    "bytes": 719001886,
+    "scannedAt": "2026-12-16T17:27:13.993Z",
+    "fingerprint": "47bf3b8fec3226100d0a7cc1086124ff"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1212.32238",
+      "build": "41890",
+      "takenAt": "2026-12-16T02:30:10.561Z",
+      "path": "ChatGPT 26.1212.32238 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1212.42035",
+      "build": "42895",
+      "takenAt": "2026-12-16T17:27:13.481Z",
+      "path": "ChatGPT 26.1212.42035 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Codex Framework.framework 159.0.8154.59 → 159.0.8154.108",
+        "where": [
+          "Contents/Frameworks/Codex Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +424.8 KB (+0.0%), files 3486 → 3486"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1212.32238 (41890) → 26.1212.42035 (42895)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}

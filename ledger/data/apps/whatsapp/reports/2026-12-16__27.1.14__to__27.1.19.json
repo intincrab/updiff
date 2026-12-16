@@ -1,0 +1,65 @@
+{
+  "cask": "whatsapp",
+  "name": "WhatsApp",
+  "detectedAt": "2026-12-16T17:27:47.343Z",
+  "from": {
+    "version": "27.1.14",
+    "appVersion": "27.1.14",
+    "build": "1137114918",
+    "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.14&extension=zip&configuration=Release&branch=master&is_buck=true",
+    "sha256": "55f6b26a7b04caa2ee6fe33d9ac5c19734ab22fa4251132765d2957cfce6c3ec",
+    "bytes": 399870553,
+    "scannedAt": "2026-12-15T02:17:22.899Z",
+    "fingerprint": "3daabb9c8d5b94ff73a77afc2cc981ed",
+    "report": "reports/2026-12-15__26.49.22__to__27.1.14.json"
+  },
+  "to": {
+    "version": "27.1.19",
+    "appVersion": "27.1.19",
+    "build": "1139994972",
+    "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.19&extension=zip&configuration=Release&branch=master&is_buck=true",
+    "sha256": "d2d84d471009d766f9328c9bea77af9822a93240f74c9d721afc400a088c1f25",
+    "bytes": 404195130,
+    "scannedAt": "2026-12-16T17:27:47.343Z",
+    "fingerprint": "1e273db68dfea790540645e375b99b40"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "‎WhatsApp",
+      "bundleId": "net.whatsapp.WhatsApp"
+    },
+    "from": {
+      "version": "27.1.14",
+      "build": "1137114918",
+      "takenAt": "2026-12-15T02:17:22.788Z",
+      "path": "WhatsApp 27.1.14 (Homebrew cask whatsapp)"
+    },
+    "to": {
+      "version": "27.1.19",
+      "build": "1139994972",
+      "takenAt": "2026-12-16T17:27:47.211Z",
+      "path": "WhatsApp 27.1.19 (Homebrew cask whatsapp)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +7.0 MB (+0.8%), files 1660 → 1659"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 27.1.14 (1137114918) → 27.1.19 (1139994972)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

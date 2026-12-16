@@ -1,0 +1,65 @@
+{
+  "cask": "rectangle",
+  "name": "Rectangle",
+  "detectedAt": "2026-12-16T17:27:34.533Z",
+  "from": {
+    "version": "2.0.5",
+    "appVersion": "2.0.5",
+    "build": "112",
+    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.5/Rectangle2.0.5.dmg",
+    "sha256": "4dec773a2f550d64147d88e07d987ce8119bdff045f1c6993a9a5eeb9f68496c",
+    "bytes": 4940143,
+    "scannedAt": "2026-11-21T14:50:27.357Z",
+    "fingerprint": "534829b64eeaedb392e0a802f0bf61da",
+    "report": "reports/2026-11-21__2.0.4__to__2.0.5.json"
+  },
+  "to": {
+    "version": "2.0.6",
+    "appVersion": "2.0.6",
+    "build": "113",
+    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+    "sha256": "139cf4dc8ad8602ec942b72a10d0758b24619196246546bd3fb96f0299d6b8af",
+    "bytes": 5425290,
+    "scannedAt": "2026-12-16T17:27:34.533Z",
+    "fingerprint": "4e899f54a019c615969ec2d317bfa8bd"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Rectangle",
+      "bundleId": "com.knollsoft.Rectangle"
+    },
+    "from": {
+      "version": "2.0.5",
+      "build": "112",
+      "takenAt": "2026-11-21T14:50:27.286Z",
+      "path": "Rectangle 2.0.5 (Homebrew cask rectangle)"
+    },
+    "to": {
+      "version": "2.0.6",
+      "build": "113",
+      "takenAt": "2026-12-16T17:27:34.468Z",
+      "path": "Rectangle 2.0.6 (Homebrew cask rectangle)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +1.1 MB (+10.4%), files 154 → 154"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 2.0.5 (112) → 2.0.6 (113)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

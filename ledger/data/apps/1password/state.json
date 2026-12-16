@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "8.12.50",
+      "appVersion": "8.12.50",
+      "build": "8.12.50",
+      "url": "https://downloads.1password.com/mac/1Password-8.12.50-aarch64.zip",
+      "sha256": "718ad004bc9047e5f09b3e3ef0133ffb0ed0195f2504003f6324c9b80a2055f3",
+      "bytes": 243646288,
+      "scannedAt": "2026-12-16T17:26:44.580Z",
+      "fingerprint": "89456b5a95e3894d6e23457a1e26dfb0",
+      "report": "reports/2026-12-16__8.12.48__to__8.12.50.json"
+    },
+    {
       "version": "8.12.48",
       "appVersion": "8.12.48",
       "build": "8.12.48",
@@ -37,17 +48,17 @@
   "name": "1Password",
   "homepage": "https://1password.com/",
   "desc": "Password manager that keeps all passwords secure behind one password",
-  "lastCheckedAt": "2026-12-16T02:29:45.867Z",
+  "lastCheckedAt": "2026-12-16T17:26:26.693Z",
   "latest": {
-    "version": "8.12.48",
-    "appVersion": "8.12.48",
-    "build": "8.12.48",
-    "url": "https://downloads.1password.com/mac/1Password-8.12.48-aarch64.zip",
-    "sha256": "c7c5f569a04873d32b741d82d010164eef5e38d0c92e20b538ddc32c96dc4ad2",
-    "bytes": 228961843,
-    "scannedAt": "2026-12-02T03:08:53.819Z",
-    "fingerprint": "93166475bbf5e7a86a75bae401aad781",
-    "report": "reports/2026-12-02__8.12.46__to__8.12.48.json"
+    "version": "8.12.50",
+    "appVersion": "8.12.50",
+    "build": "8.12.50",
+    "url": "https://downloads.1password.com/mac/1Password-8.12.50-aarch64.zip",
+    "sha256": "718ad004bc9047e5f09b3e3ef0133ffb0ed0195f2504003f6324c9b80a2055f3",
+    "bytes": 243646288,
+    "scannedAt": "2026-12-16T17:26:44.580Z",
+    "fingerprint": "89456b5a95e3894d6e23457a1e26dfb0",
+    "report": "reports/2026-12-16__8.12.48__to__8.12.50.json"
   },
   "bundleId": "com.1password.1password"
 }
