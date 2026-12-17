@@ -1,0 +1,75 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-12-17T13:32:45.406Z",
+  "from": {
+    "version": "12.41.2",
+    "appVersion": "12.41.2",
+    "build": "12.41.2",
+    "url": "https://dl.pstmn.io/download/version/12.41.2/osx_arm64",
+    "sha256": "92420472d713357d196da7ecc430fc08223bd1717cfd7469278728e476880386",
+    "bytes": 211662295,
+    "scannedAt": "2026-12-16T17:27:31.762Z",
+    "fingerprint": "2ef1d31f939ddb7716444019411b406e",
+    "report": "reports/2026-12-16__12.41.1__to__12.41.2.json"
+  },
+  "to": {
+    "version": "12.41.3",
+    "appVersion": "12.41.3",
+    "build": "12.41.3",
+    "url": "https://dl.pstmn.io/download/version/12.41.3/osx_arm64",
+    "sha256": "ee8761435fbe1015d227eb373b537fed0ccadede667e6622a8df7eb48f08e23a",
+    "bytes": 211783557,
+    "scannedAt": "2026-12-17T13:32:45.406Z",
+    "fingerprint": "1e7819d2dd0c134b46ef7533764a936f"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.41.2",
+      "build": "12.41.2",
+      "takenAt": "2026-12-16T17:27:31.305Z",
+      "path": "Postman 12.41.2 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.41.3",
+      "build": "12.41.3",
+      "takenAt": "2026-12-17T13:32:44.806Z",
+      "path": "Postman 12.41.3 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under example.com",
+        "detail": "acme.example.com",
+        "where": [
+          "Contents/Resources/app.asar:AgentWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +399.8 KB (+0.1%), files 3522 → 3522"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.41.2 (12.41.2) → 12.41.3 (12.41.3)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}
