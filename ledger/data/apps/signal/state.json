@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "8.39.1",
+      "appVersion": "8.39.1",
+      "build": "1",
+      "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.1.zip",
+      "sha256": "bcefa27501e285ed3c0a177889ad6c65b31f7bf38dc1bebeae96b6611b9625ca",
+      "bytes": 145477367,
+      "scannedAt": "2026-12-18T13:06:15.120Z",
+      "fingerprint": "4d5c6ffaf1f2a3d645b48800788b19f8",
+      "report": "reports/2026-12-18__8.38.0__to__8.39.1.json"
+    },
+    {
       "version": "8.38.0",
       "appVersion": "8.38.0",
       "build": "1",
@@ -59,17 +70,17 @@
   "name": "Signal",
   "homepage": "https://signal.org/",
   "desc": "Instant messaging application focusing on security",
-  "lastCheckedAt": "2026-12-17T13:32:45.830Z",
+  "lastCheckedAt": "2026-12-18T13:06:09.731Z",
   "latest": {
-    "version": "8.38.0",
-    "appVersion": "8.38.0",
+    "version": "8.39.1",
+    "appVersion": "8.39.1",
     "build": "1",
-    "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.38.0.zip",
-    "sha256": "694929420245d91055318a9a49f863ffa7c13414b196ef2a3c587c148a5c5736",
-    "bytes": 145268121,
-    "scannedAt": "2026-12-11T23:46:56.016Z",
-    "fingerprint": "2e767b476667e28190eeb469c9b7cc40",
-    "report": "reports/2026-12-11__8.37.0__to__8.38.0.json"
+    "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.1.zip",
+    "sha256": "bcefa27501e285ed3c0a177889ad6c65b31f7bf38dc1bebeae96b6611b9625ca",
+    "bytes": 145477367,
+    "scannedAt": "2026-12-18T13:06:15.120Z",
+    "fingerprint": "4d5c6ffaf1f2a3d645b48800788b19f8",
+    "report": "reports/2026-12-18__8.38.0__to__8.39.1.json"
   },
   "bundleId": "org.whispersystems.signal-desktop"
 }

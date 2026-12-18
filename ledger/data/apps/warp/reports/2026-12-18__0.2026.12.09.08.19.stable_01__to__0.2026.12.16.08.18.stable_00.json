@@ -1,0 +1,102 @@
+{
+  "cask": "warp",
+  "name": "Warp",
+  "detectedAt": "2026-12-18T13:07:04.940Z",
+  "from": {
+    "version": "0.2026.12.09.08.19.stable_01",
+    "appVersion": "0.2026.12.09.08.19.01",
+    "build": "0.2026.12.09.08.19.01",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.12.09.08.19.stable_01&package=dmg",
+    "sha256": "727a732973121f3d23c1c766b73418e5290ac00672eb95201cfbf087799d0c94",
+    "bytes": 341593591,
+    "scannedAt": "2026-12-11T23:47:04.964Z",
+    "fingerprint": "d6d74e7443acbde3324b11ecd40a1faf",
+    "report": "reports/2026-12-11__0.2026.12.02.08.21.stable_02__to__0.2026.12.09.08.19.stable_01.json"
+  },
+  "to": {
+    "version": "0.2026.12.16.08.18.stable_00",
+    "appVersion": "0.2026.12.16.08.18.00",
+    "build": "0.2026.12.16.08.18.00",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.12.16.08.18.stable_00&package=dmg",
+    "sha256": "ad1d8b65bb33661f44236ed15f0d46f6c8e002360279e32a973b37750e23f040",
+    "bytes": 342803777,
+    "scannedAt": "2026-12-18T13:07:04.940Z",
+    "fingerprint": "f9c5899ea765a5bb4ed5a7a94fbae04c"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Warp",
+      "bundleId": "dev.warp.Warp-Stable"
+    },
+    "from": {
+      "version": "0.2026.12.09.08.19.01",
+      "build": "0.2026.12.09.08.19.01",
+      "takenAt": "2026-12-11T23:47:04.898Z",
+      "path": "Warp 0.2026.12.09.08.19.stable_01 (Homebrew cask warp)"
+    },
+    "to": {
+      "version": "0.2026.12.16.08.18.00",
+      "build": "0.2026.12.16.08.18.00",
+      "takenAt": "2026-12-18T13:07:04.762Z",
+      "path": "Warp 0.2026.12.16.08.18.stable_00 (Homebrew cask warp)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain com.helper",
+        "detail": "dev.azure.com.helper",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain com.usehttppath",
+        "detail": "dev.azure.com.usehttppath",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain helperurl.https",
+        "detail": "github.com.helperurl.https",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "2 domains no longer mentioned",
+        "detail": "helper--addurl.https, x.ai"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +5.7 MB (+0.7%), files 251 → 251"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 0.2026.12.09.08.19.01 (0.2026.12.09.08.19.01) → 0.2026.12.16.08.18.00 (0.2026.12.16.08.18.00)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 3,
+      "info": 3
+    },
+    "identical": false
+  }
+}

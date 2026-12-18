@@ -1,0 +1,361 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-18T13:05:21.630Z",
+  "from": {
+    "version": "19.28495.1,be6e82c95ab7bafdada597dc61e8c231289b62a4",
+    "appVersion": "19.28495.1",
+    "build": "19.28495.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.zip",
+    "sha256": "6239450fffb2a35dbaf8fb0980939da09f403fdaf211896263d9da17af4e0721",
+    "bytes": 435331246,
+    "scannedAt": "2026-12-16T02:30:21.537Z",
+    "fingerprint": "01be0065c4cba55a80c1de458ba0b250",
+    "report": "reports/2026-12-16__19.9903.1_f254c3e77c997354f53c20415f7be138de1bcb8e__to__19.28495.1_be6e82c95ab7bafdada597dc61e8c231289b62a4.json"
+  },
+  "to": {
+    "version": "19.39161.1,9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f",
+    "appVersion": "19.39161.1",
+    "build": "19.39161.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.39161.1/Claude-9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f.zip",
+    "sha256": "28ee00ba2a242701284fff21d22f100a1d3f464a3398310d058bd3ba7d784507",
+    "bytes": 441322804,
+    "scannedAt": "2026-12-18T13:05:21.630Z",
+    "fingerprint": "367fb150dd114db5e25b5f55b244906a"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "19.28495.1",
+      "build": "19.28495.1",
+      "takenAt": "2026-12-16T02:30:21.429Z",
+      "path": "Claude 19.28495.1,be6e82c95ab7bafdada597dc61e8c231289b62a4 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "19.39161.1",
+      "build": "19.39161.1",
+      "takenAt": "2026-12-18T13:05:21.519Z",
+      "path": "Claude 19.39161.1,9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain amazonwebservices.com.cn",
+        "detail": "api.amazonwebservices.com.cn (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain amazonwebservices.eu",
+        "detail": "api.amazonwebservices.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain aol.com",
+        "detail": "aol.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hr7r23x5.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain azure.cn",
+        "detail": "azure.cn (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain azure.us",
+        "detail": "azure.us (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain baranovskiy.com",
+        "detail": "dmitry.baranovskiy.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chrome.dev",
+        "detail": "com.google.chrome.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-bcugh87i.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain claude-staging.ai",
+        "detail": "claude-staging.ai (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain edgemac.dev",
+        "detail": "com.microsoft.edgemac.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-bcugh87i.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain facebook.com",
+        "detail": "www.facebook.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-160-lT6iMCu4.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain freebsd.org",
+        "detail": "www.freebsd.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain illustrativemathematics.org",
+        "detail": "illustrativemathematics.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:i18n/de-DE.json",
+          "Contents/Resources/ion-dist.asar:i18n/en-US.json",
+          "Contents/Resources/ion-dist.asar:i18n/es-419.json"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain js.foundation",
+        "detail": "js.foundation",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain link.com",
+        "detail": "link.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-fx35hz2h.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain microsoft365.mcp",
+        "detail": "microsoft365.mcp",
+        "where": [
+          "Contents/Resources/app.asar:resources/office365-mcp/office365-mcp-stdio.mjs"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain openscied.org",
+        "detail": "openscied.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:i18n/de-DE.json",
+          "Contents/Resources/ion-dist.asar:i18n/en-US.json",
+          "Contents/Resources/ion-dist.asar:i18n/es-419.json"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain raphaeljs.com",
+        "detail": "raphaeljs.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain sencha.com",
+        "detail": "sencha.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain xfree86.org",
+        "detail": "www.xfree86.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "jcgt.org"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under adc-e.uk",
+        "detail": "api.cloud-aws.adc-e.uk",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under amazon.com",
+        "detail": "amazon.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hr7r23x5.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under azure.com",
+        "detail": "azure.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under creativecommons.org",
+        "detail": "wiki.creativecommons.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "maps.google.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/cc5e49e0f-DVEqO_tZ.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under office365.com",
+        "detail": "office365.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hr7r23x5.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under shop.com",
+        "detail": "shop.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-fx35hz2h.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under ic.gov",
+        "detail": "api.aws.hci.ic.gov, api.aws.ic.gov",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-ong4febs.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +17.4 MB (+1.6%), files 316 → 317"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 19.28495.1 (19.28495.1) → 19.39161.1 (19.39161.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 19,
+      "info": 11
+    },
+    "identical": false
+  }
+}

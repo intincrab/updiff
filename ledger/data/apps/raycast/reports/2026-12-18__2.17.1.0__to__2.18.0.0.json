@@ -1,0 +1,101 @@
+{
+  "cask": "raycast",
+  "name": "Raycast",
+  "detectedAt": "2026-12-18T13:06:09.612Z",
+  "from": {
+    "version": "2.17.1.0",
+    "appVersion": "2.17.1.0",
+    "build": "0",
+    "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.17.1.0",
+    "sha256": "51bd5688ad77742948873172a5382f8d250e24ba1e50c4a8c512a1aee0579ac3",
+    "bytes": 169378403,
+    "scannedAt": "2026-12-16T02:31:39.568Z",
+    "fingerprint": "234af210937f8d1a4f258d319c6b6804",
+    "report": "reports/2026-12-16__2.16.2.0__to__2.17.1.0.json"
+  },
+  "to": {
+    "version": "2.18.0.0",
+    "appVersion": "2.18.0.0",
+    "build": "0",
+    "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.18.0.0",
+    "sha256": "0338fa4dc8420128a36d7391ea46928e63b060fb2047ceec44346e3cfc47b4fa",
+    "bytes": 170231495,
+    "scannedAt": "2026-12-18T13:06:09.612Z",
+    "fingerprint": "4dd4a0c2b76c9026672512d9d8006640"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Raycast",
+      "bundleId": "com.raycast.macos"
+    },
+    "from": {
+      "version": "2.17.1.0",
+      "build": "0",
+      "takenAt": "2026-12-16T02:31:39.284Z",
+      "path": "Raycast 2.17.1.0 (Homebrew cask raycast)"
+    },
+    "to": {
+      "version": "2.18.0.0",
+      "build": "0",
+      "takenAt": "2026-12-18T13:06:09.426Z",
+      "path": "Raycast 2.18.0.0 (Homebrew cask raycast)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain flyout.info",
+        "detail": "flyout.info (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/frontend/main-window-D2YujQaB.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "MediaRemoteAdapter.framework 2.17.1.0 → 2.18.0.0",
+        "where": [
+          "Contents/Frameworks/MediaRemoteAdapter.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "taskbarslideritemui.info"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under raycast-releases.com",
+        "detail": "agents.raycast-releases.com, staging-agents.raycast-releases.com",
+        "where": [
+          "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources/backend/index.mjs"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +751.6 KB (+0.3%), files 1337 → 1342"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 2.17.1.0 (0) → 2.18.0.0 (0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 5
+    },
+    "identical": false
+  }
+}

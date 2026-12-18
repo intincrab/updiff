@@ -1,0 +1,101 @@
+{
+  "cask": "arc",
+  "name": "Arc",
+  "detectedAt": "2026-12-18T13:04:21.692Z",
+  "from": {
+    "version": "1.177.0,92859",
+    "appVersion": "1.177.0",
+    "build": "92859",
+    "url": "https://releases.arc.net/release/Arc-1.177.0-92859.zip",
+    "sha256": "851ff5bbea02a07a02b9eb3647ee9313d396e0324f036fe2b05d7795ef32d938",
+    "bytes": 471239333,
+    "scannedAt": "2026-12-10T23:11:54.543Z",
+    "fingerprint": "94a2a72d39d2263b12cd8e01e662cb05",
+    "report": "reports/2026-12-10__1.176.1_92241__to__1.177.0_92859.json"
+  },
+  "to": {
+    "version": "1.178.2,93916",
+    "appVersion": "1.178.2",
+    "build": "93916",
+    "url": "https://releases.arc.net/release/Arc-1.178.2-93916.zip",
+    "sha256": "a170533dc8d01128e5bc89ccdcc8423067b47bc72047b1341ec55c9ac5d0ead8",
+    "bytes": 472618697,
+    "scannedAt": "2026-12-18T13:04:21.692Z",
+    "fingerprint": "c1f40ca817b1444a852c7ff73f71342f"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Arc",
+      "bundleId": "company.thebrowser.Browser"
+    },
+    "from": {
+      "version": "1.177.0",
+      "build": "92859",
+      "takenAt": "2026-12-10T23:11:54.325Z",
+      "path": "Arc 1.177.0,92859 (Homebrew cask arc)"
+    },
+    "to": {
+      "version": "1.178.2",
+      "build": "93916",
+      "takenAt": "2026-12-18T13:04:21.386Z",
+      "path": "Arc 1.178.2,93916 (Homebrew cask arc)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gitlab.com",
+        "detail": "gitlab.com",
+        "where": [
+          "Contents/MacOS/Arc"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain instacart.com",
+        "detail": "display.instacart.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ARCClients_BlockListClient.bundle/Contents/Resources/EasyList.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ArcCore.framework 159.0.8154.59 → 159.0.8154.113",
+        "where": [
+          "Contents/Frameworks/ArcCore.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "2 domains no longer mentioned",
+        "detail": "filecrypt.cc, filecrypt.co"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +3.1 MB (+0.3%), files 1111 → 1111"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.177.0 (92859) → 1.178.2 (93916)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 2,
+      "info": 4
+    },
+    "identical": false
+  }
+}

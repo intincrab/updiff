@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "126.13.7",
+      "appVersion": "126.13.7",
+      "build": "126.13.7",
+      "url": "https://desktop.figma.com/mac-arm/Figma-126.13.7.zip",
+      "sha256": "1a79d5ba9ee81b4a5c0be6c0df990804f6b73a93e338b9eb305d55b357fb4f44",
+      "bytes": 130458590,
+      "scannedAt": "2026-12-18T13:05:25.740Z",
+      "fingerprint": "4618101651af4f415ca3b124d331d333",
+      "report": "reports/2026-12-18__126.12.8__to__126.13.7.json"
+    },
+    {
       "version": "126.12.8",
       "appVersion": "126.12.8",
       "build": "126.12.8",
@@ -48,17 +59,17 @@
   "name": "Figma",
   "homepage": "https://www.figma.com/",
   "desc": "Collaborative team software",
-  "lastCheckedAt": "2026-12-17T13:32:21.870Z",
+  "lastCheckedAt": "2026-12-18T13:05:21.722Z",
   "latest": {
-    "version": "126.12.8",
-    "appVersion": "126.12.8",
-    "build": "126.12.8",
-    "url": "https://desktop.figma.com/mac-arm/Figma-126.12.8.zip",
-    "sha256": "509a12ff25844f51e0ba11b5bc2fb109b3ba9bced110f8b346f546ae26f9a25a",
-    "bytes": 138479106,
-    "scannedAt": "2026-12-04T15:07:28.702Z",
-    "fingerprint": "ae32c3a41e35f4361ece0abf65ba3f2f",
-    "report": "reports/2026-12-04__126.11.11__to__126.12.8.json"
+    "version": "126.13.7",
+    "appVersion": "126.13.7",
+    "build": "126.13.7",
+    "url": "https://desktop.figma.com/mac-arm/Figma-126.13.7.zip",
+    "sha256": "1a79d5ba9ee81b4a5c0be6c0df990804f6b73a93e338b9eb305d55b357fb4f44",
+    "bytes": 130458590,
+    "scannedAt": "2026-12-18T13:05:25.740Z",
+    "fingerprint": "4618101651af4f415ca3b124d331d333",
+    "report": "reports/2026-12-18__126.12.8__to__126.13.7.json"
   },
   "bundleId": "com.figma.Desktop"
 }

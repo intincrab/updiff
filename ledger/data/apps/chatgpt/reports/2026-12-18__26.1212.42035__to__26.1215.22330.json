@@ -1,0 +1,392 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-18T13:05:02.523Z",
+  "from": {
+    "version": "26.1212.42035",
+    "appVersion": "26.1212.42035",
+    "build": "42895",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.42035.zip",
+    "sha256": "aa2f69b873cb77fb5923325e4d74a68b2c59fac11f445a6e9a2705bb90670052",
+    "bytes": 719001886,
+    "scannedAt": "2026-12-16T17:27:13.993Z",
+    "fingerprint": "47bf3b8fec3226100d0a7cc1086124ff",
+    "report": "reports/2026-12-16__26.1212.32238__to__26.1212.42035.json"
+  },
+  "to": {
+    "version": "26.1215.22330",
+    "appVersion": "26.1215.22330",
+    "build": "43690",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.22330.zip",
+    "sha256": "70ccd16fa213e0b089a6546fe4ac1e9d9d54856fcb70a239fb747f057b31b1fc",
+    "bytes": 746315347,
+    "scannedAt": "2026-12-18T13:05:02.523Z",
+    "fingerprint": "61381c2f0659611f1d4535dc5527f324"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1212.42035",
+      "build": "42895",
+      "takenAt": "2026-12-16T17:27:13.481Z",
+      "path": "ChatGPT 26.1212.42035 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1215.22330",
+      "build": "43690",
+      "takenAt": "2026-12-18T13:05:01.966Z",
+      "path": "ChatGPT 26.1215.22330 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Spot.app can now control other apps through Apple Events",
+        "detail": "com.apple.security.automation.apple-events = true",
+        "where": [
+          "Contents/Resources/Spot.app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Spot.app can now record from the microphone",
+        "detail": "com.apple.security.device.audio-input = true",
+        "where": [
+          "Contents/Resources/Spot.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: OpenAIXPlat.framework",
+        "detail": "com.openai.openai-xplat.lib · v1 · team 2DC432GLL2",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Frameworks/OpenAIXPlat.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: Sentry.framework",
+        "detail": "io.sentry.Sentry · v8.52.0 · team 2DC432GLL2",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Frameworks/Sentry.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New helper app: Spot.app",
+        "detail": "com.openai.sky.app · v26.1216.1002597 · team 2DC432GLL2 · entitlements: com.apple.security.application-groups, com.apple.security.automation.apple-events, com.apple.security.device.audio-input, com.apple.security.files.user-selected.read-only, com.apple.security.network.client",
+        "where": [
+          "Contents/Resources/Spot.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: HighlightSwift_HighlightSwift.bundle",
+        "detail": "highlightswift.HighlightSwift.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/HighlightSwift_HighlightSwift.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Package_Core.bundle",
+        "detail": "package.Core.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/Package_Core.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Package_MainDotTranscript.bundle",
+        "detail": "package.MainDotTranscript.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/Package_MainDotTranscript.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Package_SkyPermissions.bundle",
+        "detail": "package.SkyPermissions.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/Package_SkyPermissions.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: Package_SlimCore.bundle",
+        "detail": "package.SlimCore.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/Package_SlimCore.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ShortcutRecorder_ShortcutRecorder.bundle",
+        "detail": "shortcutrecorder.ShortcutRecorder.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: swift-multipart-formdata_MultipartFormData.bundle",
+        "detail": "swift-multipart-formdata.MultipartFormData.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/swift-multipart-formdata_MultipartFormData.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: SwiftProtobuf_SwiftProtobuf.bundle",
+        "detail": "swift-protobuf.SwiftProtobuf.resources · v26.1216.1002597",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/Resources/SwiftProtobuf_SwiftProtobuf.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain anthropic.com",
+        "detail": "api.anthropic.com",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chatgpt.comfailed",
+        "detail": "codex-cloud-backend.chatgpt.comfailed",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain dropdown.no",
+        "detail": "spreadsheeteditor.dropdown.no (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/421316.cabcb9a662.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain exa.ai",
+        "detail": "api.exa.ai",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain geoexemption.no",
+        "detail": "rosalind.geoexemption.no (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/838498.bd91dcf230.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain groq.com",
+        "detail": "api.groq.com",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain llama.com",
+        "detail": "api.llama.com",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain perplexity.ai",
+        "detail": "api.perplexity.ai",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain projecttype.cloud",
+        "detail": "composer.projecttype.cloud (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/620219.943e310e06.js",
+          "Contents/Resources/webview.asar:webview/assets/async/986245.9434bec461.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain snowflake.com",
+        "detail": "app.snowflake.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/237193.e614b79a00.js",
+          "Contents/Resources/webview.asar:webview/assets/async/955905.382e92c5e0.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed native Node module: devicecheck.node",
+        "where": [
+          "Contents/Resources/native/devicecheck.node"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "3 bundled npm packages changed version",
+        "detail": "@oai/cua 0.2.9 → 0.2.10, @oai/cua-repl 0.1.8 → 0.1.9, @oai/sky 0.8.6 → 0.8.8"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "comdesktop.app"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under golinks.io",
+        "detail": "app.golinks.io",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "www.meet.google.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/107843.ecdf2ae60e.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under live.com",
+        "detail": "teams.live.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/107843.ecdf2ae60e.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under microsoft.com",
+        "detail": "teams.microsoft.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/107843.ecdf2ae60e.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under openai.com",
+        "detail": "gov.api.openai.com",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under type.cloud",
+        "detail": "projectsetup.type.cloud",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/266246.d27c4d3ad3.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under sentry.io",
+        "detail": "o4507013418188800.ingest.us.sentry.io, openai.sentry.io, sentry.io",
+        "where": [
+          "Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot",
+          "Contents/Resources/webview.asar:webview/assets/async/129494.e3b739dd4d.js",
+          "Contents/Resources/webview.asar:webview/assets/async/263636.0d7b921bb8.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +58.7 MB (+3.9%), files 3486 → 3581"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1212.42035 (42895) → 26.1215.22330 (43690)"
+      }
+    ],
+    "counts": {
+      "high": 2,
+      "notable": 21,
+      "info": 12
+    },
+    "identical": false
+  }
+}
