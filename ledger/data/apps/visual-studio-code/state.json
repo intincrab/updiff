@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "1.151.1",
+      "appVersion": "1.151.1",
+      "build": "1.151.1",
+      "url": "https://update.code.visualstudio.com/1.151.1/darwin-arm64/stable",
+      "sha256": "c802ae7f615d363eb5c1b7e69618b8abf5d7423be6cf513966054431a018e643",
+      "bytes": 356520939,
+      "scannedAt": "2026-12-19T12:36:03.854Z",
+      "fingerprint": "1f9e01cbc311b4fa0237a1a3e38950f1",
+      "report": "reports/2026-12-19__1.151.0__to__1.151.1.json"
+    },
+    {
       "version": "1.151.0",
       "appVersion": "1.151.0",
       "build": "1.151.0",
@@ -81,17 +92,17 @@
   "name": "Microsoft Visual Studio Code",
   "homepage": "https://code.visualstudio.com/",
   "desc": "Open-source code editor",
-  "lastCheckedAt": "2026-12-18T13:06:50.169Z",
+  "lastCheckedAt": "2026-12-19T12:35:55.984Z",
   "latest": {
-    "version": "1.151.0",
-    "appVersion": "1.151.0",
-    "build": "1.151.0",
-    "url": "https://update.code.visualstudio.com/1.151.0/darwin-arm64/stable",
-    "sha256": "8c989517a3b48e8e76e27265c82bfe37b4817919aa67d6303aa5a0e7531a6624",
-    "bytes": 356368699,
-    "scannedAt": "2026-12-16T02:32:00.339Z",
-    "fingerprint": "1e9278e336d1286a2ac518af5f82373d",
-    "report": "reports/2026-12-16__1.150.0__to__1.151.0.json"
+    "version": "1.151.1",
+    "appVersion": "1.151.1",
+    "build": "1.151.1",
+    "url": "https://update.code.visualstudio.com/1.151.1/darwin-arm64/stable",
+    "sha256": "c802ae7f615d363eb5c1b7e69618b8abf5d7423be6cf513966054431a018e643",
+    "bytes": 356520939,
+    "scannedAt": "2026-12-19T12:36:03.854Z",
+    "fingerprint": "1f9e01cbc311b4fa0237a1a3e38950f1",
+    "report": "reports/2026-12-19__1.151.0__to__1.151.1.json"
   },
   "bundleId": "com.microsoft.VSCode"
 }

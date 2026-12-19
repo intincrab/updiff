@@ -1,0 +1,65 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-19T12:35:38.013Z",
+  "from": {
+    "version": "19.39161.1,9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f",
+    "appVersion": "19.39161.1",
+    "build": "19.39161.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.39161.1/Claude-9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f.zip",
+    "sha256": "28ee00ba2a242701284fff21d22f100a1d3f464a3398310d058bd3ba7d784507",
+    "bytes": 441322804,
+    "scannedAt": "2026-12-18T13:05:21.630Z",
+    "fingerprint": "367fb150dd114db5e25b5f55b244906a",
+    "report": "reports/2026-12-18__19.28495.1_be6e82c95ab7bafdada597dc61e8c231289b62a4__to__19.39161.1_9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f.json"
+  },
+  "to": {
+    "version": "19.39161.4,bdcc341237f0c18e7a65968e2f60a781969860d6",
+    "appVersion": "19.39161.4",
+    "build": "19.39161.4",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.39161.4/Claude-bdcc341237f0c18e7a65968e2f60a781969860d6.zip",
+    "sha256": "8cc99938dbd1f247a3be4ba34b5f264b33d8656a12e4126a0ecfbd7fb454dee2",
+    "bytes": 441426173,
+    "scannedAt": "2026-12-19T12:35:38.013Z",
+    "fingerprint": "a1c785ef8fd6e3d42d6e5857af871606"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "19.39161.1",
+      "build": "19.39161.1",
+      "takenAt": "2026-12-18T13:05:21.519Z",
+      "path": "Claude 19.39161.1,9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "19.39161.4",
+      "build": "19.39161.4",
+      "takenAt": "2026-12-19T12:35:37.904Z",
+      "path": "Claude 19.39161.4,bdcc341237f0c18e7a65968e2f60a781969860d6 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +580.6 KB (+0.1%), files 317 → 317"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 19.39161.1 (19.39161.1) → 19.39161.4 (19.39161.4)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

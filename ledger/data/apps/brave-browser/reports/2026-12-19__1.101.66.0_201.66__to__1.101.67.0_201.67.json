@@ -1,0 +1,74 @@
+{
+  "cask": "brave-browser",
+  "name": "Brave",
+  "detectedAt": "2026-12-19T12:35:07.227Z",
+  "from": {
+    "version": "1.101.66.0,201.66",
+    "appVersion": "159.1.101.66",
+    "build": "201.66",
+    "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/201.66/Brave-Browser-arm64.dmg",
+    "sha256": "05d11a7e9f9aca8e2dc788901dc2cc3ea9b9c9fa891ca3cfc394378f6527e762",
+    "bytes": 258486715,
+    "scannedAt": "2026-12-17T13:32:21.017Z",
+    "fingerprint": "bc90889bd13a8bcfa3fe96247dbf0814",
+    "report": "reports/2026-12-17__1.101.63.0_201.63__to__1.101.66.0_201.66.json"
+  },
+  "to": {
+    "version": "1.101.67.0,201.67",
+    "appVersion": "159.1.101.67",
+    "build": "201.67",
+    "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/201.67/Brave-Browser-arm64.dmg",
+    "sha256": "2e82fdbc9ffef6fc9d5cc47dc3b7e98dd7b7ad9be71b15a8575a5f16eccac1b9",
+    "bytes": 258518114,
+    "scannedAt": "2026-12-19T12:35:07.227Z",
+    "fingerprint": "37f546ca1a8294f8e664455d43a05cf2"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Brave Browser",
+      "bundleId": "com.brave.Browser"
+    },
+    "from": {
+      "version": "159.1.101.66",
+      "build": "201.66",
+      "takenAt": "2026-12-17T13:32:20.702Z",
+      "path": "Brave 1.101.66.0,201.66 (Homebrew cask brave-browser)"
+    },
+    "to": {
+      "version": "159.1.101.67",
+      "build": "201.67",
+      "takenAt": "2026-12-19T12:35:07.056Z",
+      "path": "Brave 1.101.67.0,201.67 (Homebrew cask brave-browser)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Brave Browser Framework.framework 159.1.101.66 → 159.1.101.67",
+        "where": [
+          "Contents/Frameworks/Brave Browser Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -160.3 KB (-0.0%), files 1050 → 1050"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 159.1.101.66 (201.66) → 159.1.101.67 (201.67)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}

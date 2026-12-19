@@ -1,0 +1,74 @@
+{
+  "cask": "signal",
+  "name": "Signal",
+  "detectedAt": "2026-12-19T12:35:55.756Z",
+  "from": {
+    "version": "8.39.1",
+    "appVersion": "8.39.1",
+    "build": "1",
+    "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.1.zip",
+    "sha256": "bcefa27501e285ed3c0a177889ad6c65b31f7bf38dc1bebeae96b6611b9625ca",
+    "bytes": 145477367,
+    "scannedAt": "2026-12-18T13:06:15.120Z",
+    "fingerprint": "4d5c6ffaf1f2a3d645b48800788b19f8",
+    "report": "reports/2026-12-18__8.38.0__to__8.39.1.json"
+  },
+  "to": {
+    "version": "8.39.3",
+    "appVersion": "8.39.3",
+    "build": "1",
+    "url": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.3.zip",
+    "sha256": "e5becc905ee2072bdbe8150a175865575126d6337eadecbb4ca5deaa0238d9f0",
+    "bytes": 145490447,
+    "scannedAt": "2026-12-19T12:35:55.756Z",
+    "fingerprint": "e5256de578d47bfb7db98e109a51094d"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Signal",
+      "bundleId": "org.whispersystems.signal-desktop"
+    },
+    "from": {
+      "version": "8.39.1",
+      "build": "1",
+      "takenAt": "2026-12-18T13:06:15.086Z",
+      "path": "Signal 8.39.1 (Homebrew cask signal)"
+    },
+    "to": {
+      "version": "8.39.3",
+      "build": "1",
+      "takenAt": "2026-12-19T12:35:55.715Z",
+      "path": "Signal 8.39.3 (Homebrew cask signal)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 45.8.0 → 45.8.2",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +16.4 KB (+0.0%), files 276 → 276"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 8.39.1 (1) → 8.39.3 (1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 2
+    },
+    "identical": false
+  }
+}
