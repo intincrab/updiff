@@ -1,0 +1,92 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-22T14:24:48.778Z",
+  "from": {
+    "version": "26.1215.41732",
+    "appVersion": "26.1215.41732",
+    "build": "45005",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.41732.zip",
+    "sha256": "a2afcb283cd841ed70979664b9de7d114f62f70d920076f7cd447fbfcc12b6a8",
+    "bytes": 746238987,
+    "scannedAt": "2026-12-19T12:35:29.262Z",
+    "fingerprint": "980bb1d9915d06ebae3eb648b9c12124",
+    "report": "reports/2026-12-19__26.1215.22330__to__26.1215.41732.json"
+  },
+  "to": {
+    "version": "26.1215.61830",
+    "appVersion": "26.1215.61830",
+    "build": "46709",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.61830.zip",
+    "sha256": "84d8e11a6dace2518e60f03845df37f9f998aaef3629c532264940330c425142",
+    "bytes": 746241968,
+    "scannedAt": "2026-12-22T14:24:48.778Z",
+    "fingerprint": "e00a0d5627dbb380be25ad824ca0f0e9"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1215.41732",
+      "build": "45005",
+      "takenAt": "2026-12-19T12:35:28.910Z",
+      "path": "ChatGPT 26.1215.41732 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1215.61830",
+      "build": "46709",
+      "takenAt": "2026-12-22T14:24:48.262Z",
+      "path": "ChatGPT 26.1215.61830 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain brew.sh",
+        "detail": "formulae.brew.sh",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain comimages.unavailable",
+        "detail": "codex-cloud-backend.chatgpt.comimages.unavailable",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "chatgpt.comfailed"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +98.7 KB (+0.0%), files 3581 → 3581"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1215.41732 (45005) → 26.1215.61830 (46709)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 2,
+      "info": 3
+    },
+    "identical": false
+  }
+}
