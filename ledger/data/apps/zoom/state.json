@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "7.3.0.93366",
+      "appVersion": "7.3.0 (93366)",
+      "build": "7.3.0.93366",
+      "url": "https://cdn.zoom.us/prod/7.3.0.93366/arm64/zoomusInstallerFull.pkg",
+      "sha256": "af3b334d0c3f31c2d9eae9cf146ca1ec638257ab336eb17be359e5d67d09459e",
+      "bytes": 227850162,
+      "scannedAt": "2026-12-23T14:06:24.500Z",
+      "fingerprint": "07b989a24f75a18adb1597b5ba283c59",
+      "report": "reports/2026-12-23__7.2.5.90525__to__7.3.0.93366.json"
+    },
+    {
       "version": "7.2.5.90525",
       "appVersion": "7.2.5 (90525)",
       "build": "7.2.5.90525",
@@ -15,16 +26,17 @@
   "name": "Zoom",
   "homepage": "https://www.zoom.us/",
   "desc": "Video communication and virtual meeting platform",
-  "lastCheckedAt": "2026-12-22T14:25:39.993Z",
+  "lastCheckedAt": "2026-12-23T14:06:15.819Z",
   "latest": {
-    "version": "7.2.5.90525",
-    "appVersion": "7.2.5 (90525)",
-    "build": "7.2.5.90525",
-    "url": "https://cdn.zoom.us/prod/7.2.5.90525/arm64/zoomusInstallerFull.pkg",
-    "sha256": "4c26ebed8bd29ce258ac9dbe0f2b327fad0a0734246ea588339a2cc5fd10533e",
-    "bytes": 217246784,
-    "scannedAt": "2026-11-07T17:46:00.927Z",
-    "fingerprint": "fb9dc1e1ed27940ead453ebe657b8757"
+    "version": "7.3.0.93366",
+    "appVersion": "7.3.0 (93366)",
+    "build": "7.3.0.93366",
+    "url": "https://cdn.zoom.us/prod/7.3.0.93366/arm64/zoomusInstallerFull.pkg",
+    "sha256": "af3b334d0c3f31c2d9eae9cf146ca1ec638257ab336eb17be359e5d67d09459e",
+    "bytes": 227850162,
+    "scannedAt": "2026-12-23T14:06:24.500Z",
+    "fingerprint": "07b989a24f75a18adb1597b5ba283c59",
+    "report": "reports/2026-12-23__7.2.5.90525__to__7.3.0.93366.json"
   },
   "bundleId": "us.zoom.xos"
 }

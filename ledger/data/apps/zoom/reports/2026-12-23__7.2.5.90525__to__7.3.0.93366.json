@@ -1,0 +1,762 @@
+{
+  "cask": "zoom",
+  "name": "Zoom",
+  "detectedAt": "2026-12-23T14:06:24.500Z",
+  "from": {
+    "version": "7.2.5.90525",
+    "appVersion": "7.2.5 (90525)",
+    "build": "7.2.5.90525",
+    "url": "https://cdn.zoom.us/prod/7.2.5.90525/arm64/zoomusInstallerFull.pkg",
+    "sha256": "4c26ebed8bd29ce258ac9dbe0f2b327fad0a0734246ea588339a2cc5fd10533e",
+    "bytes": 217246784,
+    "scannedAt": "2026-11-07T17:46:00.927Z",
+    "fingerprint": "fb9dc1e1ed27940ead453ebe657b8757"
+  },
+  "to": {
+    "version": "7.3.0.93366",
+    "appVersion": "7.3.0 (93366)",
+    "build": "7.3.0.93366",
+    "url": "https://cdn.zoom.us/prod/7.3.0.93366/arm64/zoomusInstallerFull.pkg",
+    "sha256": "af3b334d0c3f31c2d9eae9cf146ca1ec638257ab336eb17be359e5d67d09459e",
+    "bytes": 227850162,
+    "scannedAt": "2026-12-23T14:06:24.500Z",
+    "fingerprint": "07b989a24f75a18adb1597b5ba283c59"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "zoom.us",
+      "bundleId": "us.zoom.xos"
+    },
+    "from": {
+      "version": "7.2.5 (90525)",
+      "build": "7.2.5.90525",
+      "takenAt": "2026-11-07T17:46:00.517Z",
+      "path": "Zoom 7.2.5.90525 (Homebrew cask zoom)"
+    },
+    "to": {
+      "version": "7.3.0 (93366)",
+      "build": "7.3.0.93366",
+      "takenAt": "2026-12-23T14:06:24.275Z",
+      "path": "Zoom 7.3.0.93366 (Homebrew cask zoom)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: ZmMojo.framework",
+        "detail": "com.zoom.ZmMojo · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/ZmMojo.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: zProtoCodec.framework",
+        "detail": "us.zoom.zProtoCodec · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zProtoCodec.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: zUIClientEx.framework",
+        "detail": "com.zoom.zUIClientEx · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zUIClientEx.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: ZWPAgent.framework",
+        "detail": "SaaSBee.ZWPAgent · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/ZWPAgent.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New framework: ZWPHost.framework",
+        "detail": "SaaSBee.ZWPHost · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/ZWPHost.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New helper app: zExternalMeetingMonitor.app",
+        "detail": "us.zoom.zExternalMeetingMonitor · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zExternalMeetingMonitor.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: mojom_services.bundle",
+        "detail": "us.zoom.mojom-services · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/mojom_services.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: ssb_conf_mesh.bundle",
+        "detail": "SaaSbee.ssb_conf_mesh · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/ssb_conf_mesh.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: zAuthService.bundle",
+        "detail": "SaaSBee.zAuthService · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zAuthService.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: zDataBiz.bundle",
+        "detail": "SaaSBee.zDataBiz · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zDataBiz.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: zSipCallVideoCtrl.bundle",
+        "detail": "us.zoom.zSipCallVideoCtrl · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zSipCallVideoCtrl.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: zWebServiceCommon.bundle",
+        "detail": "SaaSBee.zWebServiceCommon · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zWebServiceCommon.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New plug-in bundle: zwprpc.bundle",
+        "detail": "us.zoom.zwprpc · v7.3.0 (93366) · team BJ4HAAB9B3",
+        "where": [
+          "Contents/Frameworks/zwprpc.bundle"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.com",
+        "detail": "teams.live.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain microsoftonline.cn",
+        "detail": "teams.microsoftonline.cn (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain reactrouter.com",
+        "detail": "reactrouter.com",
+        "where": [
+          "Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "asproxy.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/asproxy.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "asrkernel.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/asrkernel.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "cmmbiz.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/cmmbiz.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "cmmlib.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/cmmlib.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "dvf.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/aomhost.app/Contents/Frameworks/dvf.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "libcmlFramework.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/aomhost.app/Contents/Frameworks/libcmlFramework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "libPhoneNumbermacOS.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/libPhoneNumbermacOS.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "MailClient.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/MailClient.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "nydus.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/nydus.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "offline_audio.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/offline_audio.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Prism.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/Prism.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "PTUIBridge.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/PTUIBridge.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed framework: ZoomAIC.framework",
+        "where": [
+          "Contents/Frameworks/ZoomAIC.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed framework: zPluginAgent.framework",
+        "where": [
+          "Contents/Frameworks/zPluginAgent.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed framework: zPluginHost.framework",
+        "where": [
+          "Contents/Frameworks/zPluginHost.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: zChatUIEx.bundle",
+        "where": [
+          "Contents/Frameworks/zChatUIEx.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: zPTUpdaterUI.bundle",
+        "where": [
+          "Contents/Frameworks/zPTUpdaterUI.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "removed",
+        "title": "Removed plug-in bundle: zVideoAppFrame.bundle",
+        "where": [
+          "Contents/Frameworks/zVideoAppFrame.bundle"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "SpacesClient.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/SpacesClient.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "tp.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/tp.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "util.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/util.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "viper.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/viper.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "xmpp_framework.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/xmpp_framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zBusinessUIComponent.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zBusinessUIComponent.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zCCIMeetingProxy.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zCCIMeetingProxy.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zChatBase.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zChatBase.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zChatComponent.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zChatComponent.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zContinuityMedia.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zContinuityMedia.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zEventTracker.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zEventTracker.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zHybridSDK.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zHybridSDK.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zHybridSDKHost.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zHybridSDKHost.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zm_conf_universal_ui_plugin.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zm_conf_universal_ui_plugin.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZMDB.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZMDB.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZMScreenshotKit.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZMScreenshotKit.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zMsgApp.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zMsgApp.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zMsgAppCommon.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zMsgAppCommon.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zNetUtils.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zNetUtils.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomAppUISDK.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomAppUISDK.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomKit.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomKit.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomMeetingBridge.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomMeetingBridge.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomPerformancer.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomPerformancer.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomProxy.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomProxy.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomSetting.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomSetting.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomSettingEx.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomSettingEx.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomTask.framework ? → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomTask.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "ZoomUnit.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomUnit.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zPreMeetingApp.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zPreMeetingApp.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zPTUIEx.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zPTUIEx.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zServiceHubCore.framework ZoomBundleDisplayVersion → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zServiceHubCore.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zToolSuiteIPCHost.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zToolSuiteIPCHost.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zUI.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zUI.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zUIClient.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zUIClient.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zUIClips.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/ZoomClips.app/Contents/Frameworks/zUIClips.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zUnifyWebViewApp.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zUnifyWebViewApp.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zVideoUIBridge.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zVideoUIBridge.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "zVideoUIEx.framework 7.2.5 (90525) → 7.3.0 (93366)",
+        "where": [
+          "Contents/Frameworks/zVideoUIEx.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under microsoft.us",
+        "detail": "dod.teams.microsoft.us",
+        "where": [
+          "Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under zoom.us",
+        "detail": "gointegrations.zoom.us, integrations.zoom.us",
+        "where": [
+          "Contents/Frameworks/zCCIMeeting.dylib"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under zoomdev.us",
+        "detail": "appsnws.zoomdev.us, devscheduler.zoomdev.us",
+        "where": [
+          "Contents/Frameworks/zCCIMeeting.dylib",
+          "Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.a913c0d1.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +19.2 MB (+4.0%), files 5595 → 5459"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 7.2.5 (90525) (7.2.5.90525) → 7.3.0 (93366) (7.3.0.93366)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 16,
+      "info": 61
+    },
+    "identical": false,
+    "notes": [
+      "Notarization was only checked on one side, so it was not compared."
+    ]
+  }
+}

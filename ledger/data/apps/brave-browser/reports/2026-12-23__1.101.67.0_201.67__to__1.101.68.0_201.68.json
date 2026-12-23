@@ -1,0 +1,68 @@
+{
+  "cask": "brave-browser",
+  "name": "Brave",
+  "detectedAt": "2026-12-23T14:05:38.234Z",
+  "from": {
+    "version": "1.101.67.0,201.67",
+    "appVersion": "159.1.101.67",
+    "build": "201.67",
+    "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/201.67/Brave-Browser-arm64.dmg",
+    "sha256": "2e82fdbc9ffef6fc9d5cc47dc3b7e98dd7b7ad9be71b15a8575a5f16eccac1b9",
+    "bytes": 258518114,
+    "scannedAt": "2026-12-19T12:35:07.227Z",
+    "fingerprint": "37f546ca1a8294f8e664455d43a05cf2",
+    "report": "reports/2026-12-19__1.101.66.0_201.66__to__1.101.67.0_201.67.json"
+  },
+  "to": {
+    "version": "1.101.68.0,201.68",
+    "appVersion": "159.1.101.68",
+    "build": "201.68",
+    "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable-arm64/201.68/Brave-Browser-arm64.dmg",
+    "sha256": "3adb7cb9cf76eb9c4083a8eb763267db2f56bc07709fa9fc0223cec6186d8da9",
+    "bytes": 258519506,
+    "scannedAt": "2026-12-23T14:05:38.234Z",
+    "fingerprint": "d27be5dd494ccc630fdd32ed8b12d7b7"
+  },
+  "deep": true,
+  "report": {
+    "app": {
+      "name": "Brave Browser",
+      "bundleId": "com.brave.Browser"
+    },
+    "from": {
+      "version": "159.1.101.67",
+      "build": "201.67",
+      "takenAt": "2026-12-19T12:35:07.056Z",
+      "path": "Brave 1.101.67.0,201.67 (Homebrew cask brave-browser)"
+    },
+    "to": {
+      "version": "159.1.101.68",
+      "build": "201.68",
+      "takenAt": "2026-12-23T14:05:38.193Z",
+      "path": "Brave 1.101.68.0,201.68 (Homebrew cask brave-browser)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Brave Browser Framework.framework 159.1.101.67 → 159.1.101.68",
+        "where": [
+          "Contents/Frameworks/Brave Browser Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 159.1.101.67 (201.67) → 159.1.101.68 (201.68)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}

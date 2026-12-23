@@ -1,0 +1,434 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2026-12-23T14:05:53.475Z",
+  "from": {
+    "version": "26.1215.61830",
+    "appVersion": "26.1215.61830",
+    "build": "46709",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.61830.zip",
+    "sha256": "84d8e11a6dace2518e60f03845df37f9f998aaef3629c532264940330c425142",
+    "bytes": 746241968,
+    "scannedAt": "2026-12-22T14:24:48.778Z",
+    "fingerprint": "e00a0d5627dbb380be25ad824ca0f0e9",
+    "report": "reports/2026-12-22__26.1215.41732__to__26.1215.61830.json"
+  },
+  "to": {
+    "version": "26.1218.51550",
+    "appVersion": "26.1218.51550",
+    "build": "48034",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.51550.zip",
+    "sha256": "c8dac12ed4fc2bfb8cb8c4cffde6069229f1a1e70ec3d6f550afd621dc13299b",
+    "bytes": 746947955,
+    "scannedAt": "2026-12-23T14:05:53.475Z",
+    "fingerprint": "0ed9543bd02539a0d0b9ffa298ad74fa"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1215.61830",
+      "build": "46709",
+      "takenAt": "2026-12-22T14:24:48.262Z",
+      "path": "ChatGPT 26.1215.61830 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1218.51550",
+      "build": "48034",
+      "takenAt": "2026-12-23T14:05:53.247Z",
+      "path": "ChatGPT 26.1218.51550 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable meetings-lid-monitor can now control other apps through Apple Events",
+        "detail": "com.apple.security.automation.apple-events = true",
+        "where": [
+          "Contents/Resources/native/meetings-lid-monitor"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable meetings-lid-monitor can now read your calendars",
+        "detail": "com.apple.security.personal-information.calendars = true",
+        "where": [
+          "Contents/Resources/native/meetings-lid-monitor"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable meetings-lid-monitor can now record from the microphone",
+        "detail": "com.apple.security.device.audio-input = true",
+        "where": [
+          "Contents/Resources/native/meetings-lid-monitor"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable meetings-lid-monitor can now run unsigned executable memory",
+        "detail": "com.apple.security.cs.allow-unsigned-executable-memory = true",
+        "where": [
+          "Contents/Resources/native/meetings-lid-monitor"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable meetings-lid-monitor can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Resources/native/meetings-lid-monitor"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: meetings-lid-monitor",
+        "detail": "team 2DC432GLL2 · entitlements: com.apple.security.app-sandbox, com.apple.security.application-groups, com.apple.security.automation.apple-events, com.apple.security.cs.allow-jit, com.apple.security.cs.allow-unsigned-executable-memory, com.apple.security.device.audio-input, com.apple.security.device.camera, com.apple.security.files.user-selected.read-write, com.apple.security.network.client, com.apple.security.personal-information.calendars",
+        "where": [
+          "Contents/Resources/native/meetings-lid-monitor"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain chatgpt.comcompressed",
+        "detail": "codex-cloud-backend.chatgpt.comcompressed",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain globalprivacycontrol.org",
+        "detail": "globalprivacycontrol.org",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/560234.f01da82150.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain goto.com",
+        "detail": "meet.goto.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gotomeet.me",
+        "detail": "gotomeet.me, www.gotomeet.me (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gotomeeting.com",
+        "detail": "global.gotomeeting.com, gotomeeting.com, www.gotomeeting.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotmail.de",
+        "detail": "hotmail.de (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain hotmail.es",
+        "detail": "hotmail.es (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.co.uk",
+        "detail": "live.co.uk (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.com.mx",
+        "detail": "live.com.mx (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.de",
+        "detail": "live.de (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.fr",
+        "detail": "live.fr (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.it",
+        "detail": "live.it (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain live.nl",
+        "detail": "live.nl (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.co.uk",
+        "detail": "outlook.co.uk (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.com.br",
+        "detail": "outlook.com.br (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.de",
+        "detail": "outlook.de (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.es",
+        "detail": "outlook.es (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.fr",
+        "detail": "outlook.fr (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.it",
+        "detail": "outlook.it (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain outlook.jp",
+        "detail": "outlook.jp (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/702212.0b3fc9a6cf.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain provided.localoverflow",
+        "detail": "no.url.provided.localoverflow",
+        "where": [
+          "Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain webex.com",
+        "detail": "webex.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ziphq.com",
+        "detail": "ziphq.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/542379.b4207b19cd.js",
+          "Contents/Resources/webview.asar:webview/assets/async/582401.c3475e7c2b.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain zoom.com",
+        "detail": "zoom.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain zoom.us",
+        "detail": "zoom.us (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "@oai/cua 0.2.10 → 0.2.14"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "2 domains no longer mentioned",
+        "detail": "brew.sh, comimages.unavailable"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apple.com",
+        "detail": "facetime.apple.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/234600.a1c76fe679.js",
+          "Contents/Resources/webview.asar:webview/assets/async/248306.11a424d9cf.js",
+          "Contents/Resources/webview.asar:webview/assets/async/51965.a17aecc6b7.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under chatgpt-staging.com",
+        "detail": "dev-dotcom.chatgpt-staging.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/446058.9c86ee8e7d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under github.com",
+        "detail": "git-lfs.github.com",
+        "where": [
+          "Contents/Resources/webview.asar:webview/assets/async/417083.3999cadad0.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -9.5 MB (-0.6%), files 3581 → 3611"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1215.61830 (46709) → 26.1218.51550 (48034)"
+      }
+    ],
+    "counts": {
+      "high": 5,
+      "notable": 26,
+      "info": 7
+    },
+    "identical": false
+  }
+}

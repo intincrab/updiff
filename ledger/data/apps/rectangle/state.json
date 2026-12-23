@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "2.0.7",
+      "appVersion": "2.0.7",
+      "build": "114",
+      "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg",
+      "sha256": "b01cbc6308cbaa9130c80dd51e326abe404eda78e1485c5f090167270173827a",
+      "bytes": 5452788,
+      "scannedAt": "2026-12-23T14:06:15.091Z",
+      "fingerprint": "af71a87c469281e65f466675142195b2",
+      "report": "reports/2026-12-23__2.0.6__to__2.0.7.json"
+    },
+    {
       "version": "2.0.6",
       "appVersion": "2.0.6",
       "build": "113",
@@ -49,16 +60,16 @@
   "homepage": "https://rectangleapp.com/",
   "desc": "Move and resize windows using keyboard shortcuts or snap areas",
   "latest": {
-    "version": "2.0.6",
-    "appVersion": "2.0.6",
-    "build": "113",
-    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
-    "sha256": "139cf4dc8ad8602ec942b72a10d0758b24619196246546bd3fb96f0299d6b8af",
-    "bytes": 5425290,
-    "scannedAt": "2026-12-16T17:27:34.533Z",
-    "fingerprint": "4e899f54a019c615969ec2d317bfa8bd",
-    "report": "reports/2026-12-16__2.0.5__to__2.0.6.json"
+    "version": "2.0.7",
+    "appVersion": "2.0.7",
+    "build": "114",
+    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg",
+    "sha256": "b01cbc6308cbaa9130c80dd51e326abe404eda78e1485c5f090167270173827a",
+    "bytes": 5452788,
+    "scannedAt": "2026-12-23T14:06:15.091Z",
+    "fingerprint": "af71a87c469281e65f466675142195b2",
+    "report": "reports/2026-12-23__2.0.6__to__2.0.7.json"
   },
   "bundleId": "com.knollsoft.Rectangle",
-  "lastCheckedAt": "2026-12-22T14:25:39.781Z"
+  "lastCheckedAt": "2026-12-23T14:06:14.143Z"
 }

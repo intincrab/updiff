@@ -1,0 +1,250 @@
+{
+  "cask": "obsidian",
+  "name": "Obsidian",
+  "detectedAt": "2026-12-23T14:06:06.704Z",
+  "from": {
+    "version": "1.15.1",
+    "appVersion": "1.15.1",
+    "build": "1.15.1",
+    "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.dmg",
+    "sha256": "e05c7e3e2262b14c965bb246dcb74a30fc9098bd669e42957c4d9f788d04fdf4",
+    "bytes": 233346990,
+    "scannedAt": "2026-11-13T14:47:10.198Z",
+    "fingerprint": "d3cd07de29741096e4144f22d858670a",
+    "report": "reports/2026-11-13__1.15.0__to__1.15.1.json"
+  },
+  "to": {
+    "version": "1.16.2",
+    "appVersion": "1.16.2",
+    "build": "1.16.2",
+    "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.dmg",
+    "sha256": "fbe15c03e21526a54c8a770de4abbb3fa8b9771bdb8db5a6084c6b0ec50ec81c",
+    "bytes": 234372692,
+    "scannedAt": "2026-12-23T14:06:06.704Z",
+    "fingerprint": "ebb3d7979dde2d75a485fe7b5aa2aeb8"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Obsidian",
+      "bundleId": "md.obsidian"
+    },
+    "from": {
+      "version": "1.15.1",
+      "build": "1.15.1",
+      "takenAt": "2026-11-13T14:47:10.112Z",
+      "path": "Obsidian 1.15.1 (Homebrew cask obsidian)"
+    },
+    "to": {
+      "version": "1.16.2",
+      "build": "1.16.2",
+      "takenAt": "2026-12-23T14:06:06.675Z",
+      "path": "Obsidian 1.16.2 (Homebrew cask obsidian)"
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "App can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/MacOS/Obsidian"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable app_shim_loader can now load code signed by other developers",
+        "detail": "com.apple.security.cs.disable-library-validation = true",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/app_shim_loader"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable app_shim_loader can now read your calendars",
+        "detail": "com.apple.security.personal-information.calendars = true",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/app_shim_loader"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable app_shim_loader can now record from the microphone",
+        "detail": "com.apple.security.device.audio-input = true",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/app_shim_loader"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable app_shim_loader can now run unsigned executable memory",
+        "detail": "com.apple.security.cs.allow-unsigned-executable-memory = true",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/app_shim_loader"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable app_shim_loader can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/app_shim_loader"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable chrome_crashpad_handler can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/chrome_crashpad_handler"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable obsidian-cli can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/MacOS/obsidian-cli"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Executable ShipIt can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Squirrel.framework/Versions/A/Resources/ShipIt"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Obsidian Helper (GPU).app can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Obsidian Helper (GPU).app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Obsidian Helper (Plugin).app can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Obsidian Helper (Plugin).app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Obsidian Helper (Renderer).app can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Obsidian Helper (Renderer).app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Obsidian Helper.app can now use the camera",
+        "detail": "com.apple.security.device.camera = true",
+        "where": [
+          "Contents/Frameworks/Obsidian Helper.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New executable: app_shim_loader",
+        "detail": "team 6JSW4SJWN9 · entitlements: com.apple.security.cs.allow-jit, com.apple.security.cs.allow-unsigned-executable-memory, com.apple.security.cs.disable-library-validation, com.apple.security.device.audio-input, com.apple.security.device.camera, com.apple.security.personal-information.calendars",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/app_shim_loader"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 43.8.9 → 45.3.4",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "1 domain no longer mentioned",
+        "detail": "minify-js.com"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "mail.google.com",
+        "where": [
+          "Contents/Resources/obsidian.asar:lib/defuddle.full.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under reddit.com",
+        "detail": "www.reddit.com",
+        "where": [
+          "Contents/Resources/obsidian.asar:lib/defuddle.full.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Minimum macOS 12.0 → 13.0",
+        "where": [
+          "Contents/Info.plist"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -20.9 MB (-4.0%), files 285 → 284"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 1.15.1 (1.15.1) → 1.16.2 (1.16.2)"
+      }
+    ],
+    "counts": {
+      "high": 13,
+      "notable": 2,
+      "info": 6
+    },
+    "identical": false
+  }
+}

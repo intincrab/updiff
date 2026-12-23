@@ -1,0 +1,617 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-23T14:06:00.248Z",
+  "from": {
+    "version": "19.39161.7,8886f361d995f1da5d3c7526d77094a0002371a4",
+    "appVersion": "19.39161.7",
+    "build": "19.39161.7",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.zip",
+    "sha256": "5265b8b87b72ee58b4412ead3fb6dcd438b27dece71f0cb2b9d71ce5fe4a866f",
+    "bytes": 441629485,
+    "scannedAt": "2026-12-22T14:25:10.759Z",
+    "fingerprint": "591fa9670204b182c75a5122a21da630",
+    "report": "reports/2026-12-22__19.39161.4_bdcc341237f0c18e7a65968e2f60a781969860d6__to__19.39161.7_8886f361d995f1da5d3c7526d77094a0002371a4.json"
+  },
+  "to": {
+    "version": "19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5",
+    "appVersion": "19.56994.1",
+    "build": "19.56994.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.56994.1/Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip",
+    "sha256": "078c6bf89f18f7174b26f31be14d6e5671c6d6ffc8ff56f40f096a74af9126d2",
+    "bytes": 415996499,
+    "scannedAt": "2026-12-23T14:06:00.248Z",
+    "fingerprint": "93dc639be03b9222463cdd7842fa8383"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "19.39161.7",
+      "build": "19.39161.7",
+      "takenAt": "2026-12-22T14:25:10.583Z",
+      "path": "Claude 19.39161.7,8886f361d995f1da5d3c7526d77094a0002371a4 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "19.56994.1",
+      "build": "19.56994.1",
+      "takenAt": "2026-12-23T14:06:00.154Z",
+      "path": "Claude 19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Claude Opal Newt Preview.app gained entitlement com.apple.security.temporary-exception.files.home-relative-path.read-only",
+        "detail": "com.apple.security.temporary-exception.files.home-relative-path.read-only = [\"/Applications/\",\"/Library/Application Support/com.anthropic.claude.opal-newt/\"]",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app/Contents/Helpers/Claude Opal Newt Preview.app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Claude Opal Newt Preview.app gained entitlement com.apple.security.temporary-exception.sbpl",
+        "detail": "com.apple.security.temporary-exception.sbpl = [\"(deny lsopen)\",\"(deny process-exec* (subpath \\\"/\\\"))\",\"(deny process-fork)\",\"(deny file-read* file-write* (home-subpath \\\"/Library/Keychains\\\"))\",\"(deny mach-lookup (global-name-prefix \\\"\\\") (local-name-prefix \\\"\\\") (xpc-service-name-prefix \\\"\\\"))\",\"(allow mach-lookup (xpc-service-name \\\"com.apple.MTLCompilerService\\\"))\",\"(allow mach-lookup (global-name \\\"com.apple.system.opendirectoryd.libinfo\\\" \\\"com.apple.trustd.agent\\\"))\",\"(deny mach-register (global-name-prefix \\\"\\\") (local-name-prefix \\\"\\\"))\",\"(deny file-read* file-write* file-clone file-link (require-all (home-subpath \\\"\\\") (require-not (require-any (container-subpath \\\"\\\") (subpath (param \\\"application_bundle\\\")) (home-subpath \\\"/Applications\\\") (home-subpath \\\"/Library/Application Support/com.anthropic.claude.opal-newt\\\")))))\",\"(deny file-read* file-write* file-clone file-link (mount-relative-regex \\\"^/[.](Trashes|TemporaryItems)(/|$)\\\"))\",\"(deny network-outbound network-bind (subpath \\\"/\\\"))\",\"(deny ipc-posix* ipc-posix-shm* ipc-posix-shm-read* ipc-posix-shm-write-create ipc-posix-shm-write-data (ipc-posix-name-prefix \\\"\\\"))\",\"(deny iokit-open-service (require-not (iokit-registry-entry-class \\\"IOAccelerator\\\")))\",\"(deny iokit-open-user-client (iokit-user-client-class \\\"IOSurfaceRootUserClient\\\" \\\"IOSurfaceSendRight\\\" \\\"IOSurfaceAcceleratorClient\\\" \\\"IOFramebufferSharedUserClient\\\" \\\"IOMobileFramebufferUserClient\\\"))\"]",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app/Contents/Helpers/Claude Opal Newt Preview.app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Claude Opal Newt.app gained entitlement com.apple.security.temporary-exception.files.home-relative-path.read-only",
+        "detail": "com.apple.security.temporary-exception.files.home-relative-path.read-only = [\"/Applications/\",\"/Library/Application Support/com.anthropic.claude.opal-newt/\",\"/Library/Application Support/com.apple.wallpaper/Store/\"]",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Claude Opal Newt.app gained entitlement com.apple.security.temporary-exception.sbpl",
+        "detail": "com.apple.security.temporary-exception.sbpl = [\"(deny lsopen)\",\"(deny process-exec* (subpath \\\"/\\\"))\",\"(deny process-fork)\",\"(deny file-read* file-write* (home-subpath \\\"/Library/Keychains\\\"))\"]",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app"
+        ]
+      },
+      {
+        "severity": "high",
+        "category": "entitlement",
+        "change": "added",
+        "title": "Helper app Claude Opal Newt.app gained entitlement com.apple.security.temporary-exception.shared-preference.read-only",
+        "detail": "com.apple.security.temporary-exception.shared-preference.read-only = [\"com.apple.WindowManager\"]",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New helper app: Claude Opal Newt Preview.app",
+        "detail": "com.anthropic.claude.opal-newt.preview · v1.0 · team Q6L2SF6YDW · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string, com.apple.security.temporary-exception.files.home-relative-path.read-only, com.apple.security.temporary-exception.sbpl",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app/Contents/Helpers/Claude Opal Newt Preview.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "code",
+        "change": "added",
+        "title": "New helper app: Claude Opal Newt.app",
+        "detail": "com.anthropic.claude.opal-newt · v1.0 · team Q6L2SF6YDW · entitlements: com.apple.security.app-sandbox, com.apple.security.hardened-process, com.apple.security.hardened-process.checked-allocations, com.apple.security.hardened-process.dyld-ro, com.apple.security.hardened-process.enhanced-security-version-string, com.apple.security.hardened-process.hardened-heap, com.apple.security.hardened-process.platform-restrictions-string, com.apple.security.temporary-exception.files.home-relative-path.read-only, com.apple.security.temporary-exception.sbpl, com.apple.security.temporary-exception.shared-preference.read-only",
+        "where": [
+          "Contents/Helpers/Claude Opal Newt.app"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "electron",
+        "change": "changed",
+        "title": "Electron 45.7.0 → 45.8.2",
+        "where": [
+          "Contents/Frameworks/Electron Framework.framework"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain acme.com",
+        "detail": "www.acme.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain alexsancho.name",
+        "detail": "alexsancho.name",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ams.org",
+        "detail": "www.ams.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain angular.io",
+        "detail": "angular.io",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain bitwarden.eu",
+        "detail": "send.bitwarden.eu, vault.bitwarden.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain doc.gov",
+        "detail": "www.bis.doc.gov",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain docker.com",
+        "detail": "www.docker.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ecma-international.org",
+        "detail": "ecma-international.org",
+        "where": [
+          "Contents/Resources/app.asar:resources/frame/types/slides/artifact-type/third-party-licenses.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain freetype.org",
+        "detail": "freetype.org, www.freetype.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gnu.org",
+        "detail": "www.gnu.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain greensteam.dk",
+        "detail": "greensteam.dk",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain howardhinnant.github.io",
+        "detail": "howardhinnant.github.io",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain keepersecurity.ca",
+        "detail": "keepersecurity.ca (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain keepersecurity.com.au",
+        "detail": "keepersecurity.com.au (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain keepersecurity.eu",
+        "detail": "keepersecurity.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain keepersecurity.jp",
+        "detail": "keepersecurity.jp (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain keepersecurity.us",
+        "detail": "keepersecurity.us (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain lastpass.eu",
+        "detail": "lastpass.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain latex-project.org",
+        "detail": "www.latex-project.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain magic.io",
+        "detail": "magic.io",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain modular.com",
+        "detail": "www.modular.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain nordpass.com",
+        "detail": "app.nordpass.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain org.pl",
+        "detail": "www.gust.org.pl",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain rachum.com",
+        "detail": "amir.rachum.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain roboform.com",
+        "detail": "online.roboform.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain smartsheet.au",
+        "detail": "mcp.smartsheet.au (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c8663bf41-DGbjyehO.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain smartsheet.com",
+        "detail": "mcp.smartsheet.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c8663bf41-DGbjyehO.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain smartsheet.eu",
+        "detail": "mcp.smartsheet.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/c8663bf41-DGbjyehO.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain stackoverflow.com",
+        "detail": "stackoverflow.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain svengreb.de",
+        "detail": "www.svengreb.de",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain texnia.com",
+        "detail": "www.texnia.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain tug.org",
+        "detail": "tug.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain utah.edu",
+        "detail": "ftp.math.utah.edu",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain wizhelp.com",
+        "detail": "www.wizhelp.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain zohocloud.ca",
+        "detail": "vault.zohocloud.ca (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "ws 8.23.0 → 8.23.4"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "62 domains no longer mentioned",
+        "detail": "amazonwebservices.com.cn, amazonwebservices.eu, anaconda.com, anaconda.org, antibodyregistry.org, arxiv.org, azure.cn, azure.net, azure.us, bindingdb.org, bioconductor.org, biorxiv.org, broadinstitute.org, cbioportal.org, chembl.github.io, civicdb.org, claude-staging.ai, clinicalgenome.org, clinicaltrials.gov, clinpgx.org, cloudflarestorage.com, crossref.org, cziscience.com, docking.org, doi.org, ebi.ac.uk, elixir.no, encodeproject.org, ensembl.org, fda.gov, finngen.fi, foldseek.com, fsf.org, geneontology.org, grants.gov, gtexportal.org, kegg.jp, listenlabs.ai, medrxiv.org, mygene.info, nih.gov, openalex.org, opentargets.org, pheweb.jp, proteinatlas.org, qualtrics.com, r-project.org, rcsb.org, reactome.org, rfam.org, rhea-db.org, ror.org, sanger.ac.uk, scicrunch.org, semanticscholar.org, string-db.org, stuartk.com, stuk.github.io, typeform.com, ucsc.edu, uio.no, uniprot.org"
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under 1password.ca",
+        "detail": "www.1password.ca",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under 1password.eu",
+        "detail": "www.1password.eu",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under googleapis.com",
+        "detail": "gmail.googleapis.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/app.asar:.vite/build/mcp-runtime/directMcpHost.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/c71860c77-B4nhiC9d.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under proton.me",
+        "detail": "pass.proton.me",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under 1password.com",
+        "detail": "blog.1password.com, developer.1password.com, releases.1password.com, status.1password.com, support.1password.com, www.1password.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under bitwarden.com",
+        "detail": "send.bitwarden.com, vault.bitwarden.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under dashlane.com",
+        "detail": "app.dashlane.com, console.dashlane.com, share.dashlane.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under lastpass.com",
+        "detail": "blog.lastpass.com, community.lastpass.com, support.lastpass.com, www.lastpass.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-hq0lnea9.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under stackexchange.com",
+        "detail": "chat.stackexchange.com, tex.stackexchange.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -57.9 MB (-5.2%), files 317 → 322"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 19.39161.7 (19.39161.7) → 19.56994.1 (19.56994.1)"
+      }
+    ],
+    "counts": {
+      "high": 5,
+      "notable": 38,
+      "info": 13
+    },
+    "identical": false
+  }
+}

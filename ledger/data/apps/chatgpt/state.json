@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "26.1218.51550",
+      "appVersion": "26.1218.51550",
+      "build": "48034",
+      "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.51550.zip",
+      "sha256": "c8dac12ed4fc2bfb8cb8c4cffde6069229f1a1e70ec3d6f550afd621dc13299b",
+      "bytes": 746947955,
+      "scannedAt": "2026-12-23T14:05:53.475Z",
+      "fingerprint": "0ed9543bd02539a0d0b9ffa298ad74fa",
+      "report": "reports/2026-12-23__26.1215.61830__to__26.1218.51550.json"
+    },
+    {
       "version": "26.1215.61830",
       "appVersion": "26.1215.61830",
       "build": "46709",
@@ -257,17 +268,17 @@
   "name": "ChatGPT",
   "homepage": "https://chatgpt.com/",
   "desc": "OpenAI's official ChatGPT desktop app",
-  "lastCheckedAt": "2026-12-22T14:24:16.818Z",
+  "lastCheckedAt": "2026-12-23T14:05:38.530Z",
   "latest": {
-    "version": "26.1215.61830",
-    "appVersion": "26.1215.61830",
-    "build": "46709",
-    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.61830.zip",
-    "sha256": "84d8e11a6dace2518e60f03845df37f9f998aaef3629c532264940330c425142",
-    "bytes": 746241968,
-    "scannedAt": "2026-12-22T14:24:48.778Z",
-    "fingerprint": "e00a0d5627dbb380be25ad824ca0f0e9",
-    "report": "reports/2026-12-22__26.1215.41732__to__26.1215.61830.json"
+    "version": "26.1218.51550",
+    "appVersion": "26.1218.51550",
+    "build": "48034",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.51550.zip",
+    "sha256": "c8dac12ed4fc2bfb8cb8c4cffde6069229f1a1e70ec3d6f550afd621dc13299b",
+    "bytes": 746947955,
+    "scannedAt": "2026-12-23T14:05:53.475Z",
+    "fingerprint": "0ed9543bd02539a0d0b9ffa298ad74fa",
+    "report": "reports/2026-12-23__26.1215.61830__to__26.1218.51550.json"
   },
   "bundleId": "com.openai.codex"
 }

@@ -1,0 +1,72 @@
+{
+  "cask": "postman",
+  "name": "Postman",
+  "detectedAt": "2026-12-23T14:06:13.984Z",
+  "from": {
+    "version": "12.42.2",
+    "appVersion": "12.42.2",
+    "build": "12.42.2",
+    "url": "https://dl.pstmn.io/download/version/12.42.2/osx_arm64",
+    "sha256": "9247d5e4327f89b22cae04aa8cf2b49b0984995dd6e0e1043188256ca95e13b3",
+    "bytes": 211758712,
+    "scannedAt": "2026-12-22T14:25:39.640Z",
+    "fingerprint": "8a77cffd2eac3815033022a4e69e3370",
+    "report": "reports/2026-12-22__12.41.7__to__12.42.2.json"
+  },
+  "to": {
+    "version": "12.42.3",
+    "appVersion": "12.42.3",
+    "build": "12.42.3",
+    "url": "https://dl.pstmn.io/download/version/12.42.3/osx_arm64",
+    "sha256": "70160c32594dceb420b9350bbdaaabe83d09026dd967cc6f9dea656cbbeacb83",
+    "bytes": 211786524,
+    "scannedAt": "2026-12-23T14:06:13.984Z",
+    "fingerprint": "1c6a0a2baed6a651af4f5a4a840f7ed2"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Postman",
+      "bundleId": "com.postmanlabs.mac"
+    },
+    "from": {
+      "version": "12.42.2",
+      "build": "12.42.2",
+      "takenAt": "2026-12-22T14:25:39.309Z",
+      "path": "Postman 12.42.2 (Homebrew cask postman)"
+    },
+    "to": {
+      "version": "12.42.3",
+      "build": "12.42.3",
+      "takenAt": "2026-12-23T14:06:13.791Z",
+      "path": "Postman 12.42.3 (Homebrew cask postman)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "package",
+        "change": "changed",
+        "title": "1 bundled npm package changed version",
+        "detail": "playwright-core 1.65.1 → 1.66.0"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +75.4 KB (+0.0%), files 3522 → 3522"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 12.42.2 (12.42.2) → 12.42.3 (12.42.3)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 3
+    },
+    "identical": false
+  }
+}
