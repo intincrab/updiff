@@ -1,0 +1,646 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-25T14:06:29.833Z",
+  "from": {
+    "version": "19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5",
+    "appVersion": "19.56994.1",
+    "build": "19.56994.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/19.56994.1/Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip",
+    "sha256": "078c6bf89f18f7174b26f31be14d6e5671c6d6ffc8ff56f40f096a74af9126d2",
+    "bytes": 415996499,
+    "scannedAt": "2026-12-23T14:06:00.248Z",
+    "fingerprint": "93dc639be03b9222463cdd7842fa8383",
+    "report": "reports/2026-12-23__19.39161.7_8886f361d995f1da5d3c7526d77094a0002371a4__to__19.56994.1_2725f49e33ce3f892f8eaae5d66e86c1209260b5.json"
+  },
+  "to": {
+    "version": "20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4",
+    "appVersion": "20.3155.1",
+    "build": "20.3155.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip",
+    "sha256": "0b9b6cd05c500d56c5bb2ac48a2fdbd3e13206d7e8577eb3d49cef2da717bea4",
+    "bytes": 426227413,
+    "scannedAt": "2026-12-25T14:06:29.833Z",
+    "fingerprint": "cee363162a6b9727399732717c7d225a"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "19.56994.1",
+      "build": "19.56994.1",
+      "takenAt": "2026-12-23T14:06:00.154Z",
+      "path": "Claude 19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "20.3155.1",
+      "build": "20.3155.1",
+      "takenAt": "2026-12-25T14:06:29.602Z",
+      "path": "Claude 20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ag-grid.com",
+        "detail": "ag-grid.com, www.ag-grid.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.grid.29f35a525411e729e588a35b466e599a.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain anaconda.com",
+        "detail": "repo.anaconda.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain anaconda.org",
+        "detail": "conda.anaconda.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain arxiv.org",
+        "detail": "arxiv.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-tensorflow.300dfae273d20b4046f46a06d735688f.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain auth0app.com",
+        "detail": "auth0app.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain b2clogin.com",
+        "detail": "b2clogin.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain ciamlogin.com",
+        "detail": "ciamlogin.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain cpan.org",
+        "detail": "cpan.org, www.cpan.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain cyberark.cloud",
+        "detail": "cyberark.cloud (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain d3js.org",
+        "detail": "d3js.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-d3.d6b03aefc9f6c44c7bc78713679c78c2.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain dojofoundation.org",
+        "detail": "dojofoundation.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.licenses.1e845fd6501877732a49d57b7f506672.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain framer.com",
+        "detail": "www.framer.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.motion.25061473186e1d3180ae165e6d52c06b.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain frontegg.com",
+        "detail": "frontegg.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain golang.org",
+        "detail": "proxy.golang.org, sum.golang.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain goo.gl",
+        "detail": "goo.gl",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-mammoth.deb07bf230d1cb3e190bc5adc6743f35.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain gradle.org",
+        "detail": "plugins-artifacts.gradle.org, plugins.gradle.org, services.gradle.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain haskell.org",
+        "detail": "hackage.haskell.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain identitynow.com",
+        "detail": "identitynow.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain jsr.io",
+        "detail": "jsr.io, npm.jsr.io (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain launchpad.net",
+        "detail": "ppa.launchpad.net (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain link.info",
+        "detail": "get.link.info (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain maven.org",
+        "detail": "repo1.maven.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain npms.io",
+        "detail": "npms.io",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-lodash.a8d7e6291ad80256f976ace90824a710.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain nuget.org",
+        "detail": "api.nuget.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain oasis-open.org",
+        "detail": "docs.oasis-open.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain okta-gov.com",
+        "detail": "okta-gov.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain openxmlformats.org",
+        "detail": "sheetjs.openxmlformats.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain options.me",
+        "detail": "options.me (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain packagist.org",
+        "detail": "packagist.org, repo.packagist.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain pub.dev",
+        "detail": "pub.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain radix-ui.com",
+        "detail": "radix-ui.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.ui.0ffb1747a77950ab06ee7a6f99e4a254.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain rubygems.org",
+        "detail": "api.rubygems.org, index.rubygems.org, rubygems.org (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain securid.com",
+        "detail": "securid.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain shadertoy.com",
+        "detail": "www.shadertoy.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-tensorflow.300dfae273d20b4046f46a06d735688f.js.txt",
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.licenses.1e845fd6501877732a49d57b7f506672.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain sheetjs.com",
+        "detail": "sheetjs.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain show.info",
+        "detail": "show.info (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain stuartk.com",
+        "detail": "stuartk.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-exceljs.7e49da68588e250dbb8bba190d2caa8a.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain stuk.github.io",
+        "detail": "stuk.github.io",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-mammoth.deb07bf230d1cb3e190bc5adc6743f35.js.txt",
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-exceljs.7e49da68588e250dbb8bba190d2caa8a.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain subscribe.to",
+        "detail": "subscribe.to (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain summary.info",
+        "detail": "summary.info (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-xlsx.c9506197caf809a075b6dee1da0d36fb.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain tabler.io",
+        "detail": "tabler.io",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/imagine/tabler-icons-webfont-3.42.0/tabler-icons.min.css"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain typoland.com",
+        "detail": "www.typoland.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:third-party-notices.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vmwareidentity.com",
+        "detail": "vmwareidentity.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain wordpress.com",
+        "detail": "eheitzresearch.wordpress.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.licenses.1e845fd6501877732a49d57b7f506672.js.txt"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain zitadel.cloud",
+        "detail": "zitadel.cloud (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/043cefba4ccc29eb2e03e1c37c9537279ca06b61a73341d0-B7m8kB49.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain zwobble.org",
+        "detail": "schemas.zwobble.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-mammoth.deb07bf230d1cb3e190bc5adc6743f35.js.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under apache.org",
+        "detail": "repo.maven.apache.org",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under claude.ai",
+        "detail": "sealed-entry.claude.ai",
+        "where": [
+          "Contents/Resources/ion-dist.asar:assets/v1/29d499a6dd36e140d10328eff283e3e862bdd252ab58917b-CYMufBen.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under github.com",
+        "detail": "raw.github.com",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-exceljs.7e49da68588e250dbb8bba190d2caa8a.js.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under google.com",
+        "detail": "maven.google.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under mit-license.org",
+        "detail": "jryans.mit-license.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.licenses.1e845fd6501877732a49d57b7f506672.js.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under mozilla.org",
+        "detail": "developer.mozilla.org",
+        "where": [
+          "Contents/Resources/ion-dist.asar:libs/frame-player/legacy-react.lib-tensorflow.300dfae273d20b4046f46a06d735688f.js.txt"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under nordpass.com",
+        "detail": "nordpass.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-exn09lut.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under roboform.com",
+        "detail": "roboform.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-exn09lut.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under rust-lang.org",
+        "detail": "static.rust-lang.org",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/managedConfigSchemas.js",
+          "Contents/Resources/ion-dist.asar:assets/v1/shared-1-ocX01mgy.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New hosts under salesforce.com",
+        "detail": "login.salesforce.com, test.salesforce.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-exn09lut.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +29.3 MB (+2.8%), files 322 → 321"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 19.56994.1 (19.56994.1) → 20.3155.1 (20.3155.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 46,
+      "info": 12
+    },
+    "identical": false
+  }
+}
