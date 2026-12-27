@@ -1,6 +1,17 @@
 {
   "history": [
     {
+      "version": "3.7.11",
+      "appVersion": "3.7.11",
+      "build": "3.7.11",
+      "url": "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip",
+      "sha256": "78cb4c07841388b04b4d632554c7bed4e6d94f1b1864fc85e1e21ec6e39cee58",
+      "bytes": 85862931,
+      "scannedAt": "2026-12-27T13:42:02.111Z",
+      "fingerprint": "5acf8a64a993e3e2e6d57a361099baec",
+      "report": "reports/2026-12-27__3.7.10__to__3.7.11.json"
+    },
+    {
       "version": "3.7.10",
       "appVersion": "3.7.10",
       "build": "3.7.10",
@@ -48,17 +59,17 @@
   "name": "iTerm2",
   "homepage": "https://iterm2.com/",
   "desc": "Terminal emulator as alternative to Apple's Terminal app",
-  "lastCheckedAt": "2026-12-26T13:29:21.945Z",
+  "lastCheckedAt": "2026-12-27T13:41:53.305Z",
   "latest": {
-    "version": "3.7.10",
-    "appVersion": "3.7.10",
-    "build": "3.7.10",
-    "url": "https://iterm2.com/downloads/stable/iTerm2-3_7_10.zip",
-    "sha256": "c8ae3e6712316bc23f94504bcbef99ee05c77b67badc695a4a5870d9539bbe08",
-    "bytes": 80706987,
-    "scannedAt": "2026-12-12T22:30:56.711Z",
-    "fingerprint": "778d3c93aba13353b37182e701ef9356",
-    "report": "reports/2026-12-12__3.7.9__to__3.7.10.json"
+    "version": "3.7.11",
+    "appVersion": "3.7.11",
+    "build": "3.7.11",
+    "url": "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip",
+    "sha256": "78cb4c07841388b04b4d632554c7bed4e6d94f1b1864fc85e1e21ec6e39cee58",
+    "bytes": 85862931,
+    "scannedAt": "2026-12-27T13:42:02.111Z",
+    "fingerprint": "5acf8a64a993e3e2e6d57a361099baec",
+    "report": "reports/2026-12-27__3.7.10__to__3.7.11.json"
   },
   "bundleId": "com.googlecode.iterm2"
 }
