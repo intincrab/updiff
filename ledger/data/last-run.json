@@ -1,72 +1,79 @@
 {
-  "startedAt": "2026-12-28T16:59:25.461Z",
-  "finishedAt": "2026-12-28T16:59:27.941Z",
+  "startedAt": "2026-12-29T15:15:27.501Z",
+  "finishedAt": "2026-12-29T15:15:58.699Z",
   "outcomes": [
     {
       "cask": "1password",
       "status": "unchanged",
       "version": "8.12.50",
-      "ms": 136
+      "ms": 142
     },
     {
       "cask": "alt-tab",
       "status": "unchanged",
       "version": "11.12.0",
-      "ms": 129
+      "ms": 77
     },
     {
       "cask": "arc",
       "status": "unchanged",
       "version": "1.178.2,93916",
-      "ms": 124
+      "ms": 130
     },
     {
       "cask": "brave-browser",
       "status": "unchanged",
       "version": "1.101.68.0,201.68",
-      "ms": 79
+      "ms": 83
     },
     {
       "cask": "bruno",
       "status": "unchanged",
       "version": "4.4.0",
-      "ms": 126
+      "ms": 123
     },
     {
       "cask": "chatgpt",
-      "status": "unchanged",
-      "version": "26.1218.51550",
-      "ms": 77
+      "status": "updated",
+      "version": "26.1218.102019",
+      "from": "26.1218.51550",
+      "report": "reports/2026-12-29__26.1218.51550__to__26.1218.102019.json",
+      "counts": {
+        "high": 0,
+        "notable": 0,
+        "info": 2
+      },
+      "ms": 28920
     },
     {
       "cask": "claude",
       "status": "unchanged",
       "version": "20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4",
-      "ms": 77
+      "ms": 25
     },
     {
       "cask": "cursor",
       "status": "failed",
       "error": "Cask \"cursor\": HTTP 404 from the Homebrew API",
-      "ms": 136
+      "ms": 144
     },
     {
       "cask": "discord",
       "status": "unchanged",
       "version": "0.0.429",
-      "ms": 94
+      "ms": 80
     },
     {
       "cask": "figma",
       "status": "unchanged",
       "version": "126.13.7",
-      "ms": 130
+      "ms": 145
     },
     {
       "cask": "firefox",
       "status": "unchanged",
       "version": "162.0.2",
-      "ms": 9
+      "ms": 90
     },
     {
       "cask": "ghostty",
@@ -78,109 +85,109 @@
       "cask": "google-chrome",
       "status": "unchanged",
       "version": "159.0.8154.113",
-      "ms": 6
+      "ms": 4
     },
     {
       "cask": "insomnia",
       "status": "unchanged",
       "version": "13.5.0",
-      "ms": 149
+      "ms": 81
     },
     {
       "cask": "iterm2",
       "status": "unchanged",
       "version": "3.7.11",
-      "ms": 89
+      "ms": 22
     },
     {
       "cask": "linear",
       "status": "unchanged",
       "version": "1.32.10",
-      "ms": 79
+      "ms": 6
     },
     {
       "cask": "notion",
       "status": "unchanged",
       "version": "7.48.0",
-      "ms": 86
+      "ms": 186
     },
     {
       "cask": "obsidian",
       "status": "unchanged",
       "version": "1.16.2",
-      "ms": 89
+      "ms": 77
     },
     {
       "cask": "postman",
       "status": "unchanged",
       "version": "12.42.3",
-      "ms": 82
+      "ms": 135
     },
     {
       "cask": "raycast",
       "status": "unchanged",
       "version": "2.18.1.0",
-      "ms": 8
+      "ms": 128
     },
     {
       "cask": "rectangle",
       "status": "unchanged",
       "version": "2.0.7",
-      "ms": 78
+      "ms": 6
     },
     {
       "cask": "signal",
       "status": "unchanged",
       "version": "8.39.3",
-      "ms": 78
+      "ms": 122
     },
     {
       "cask": "slack",
       "status": "unchanged",
       "version": "4.53.304",
-      "ms": 76
+      "ms": 6
     },
     {
       "cask": "spotify",
       "status": "unchanged",
       "version": "1.3.14.3042",
-      "ms": 76
+      "ms": 7
     },
     {
       "cask": "telegram",
       "status": "unchanged",
       "version": "13.5.0,283726",
-      "ms": 76
+      "ms": 137
     },
     {
       "cask": "visual-studio-code",
       "status": "unchanged",
       "version": "1.151.1",
-      "ms": 9
+      "ms": 5
     },
     {
       "cask": "warp",
       "status": "unchanged",
       "version": "0.2026.12.16.08.18.stable_00",
-      "ms": 80
+      "ms": 75
     },
     {
       "cask": "whatsapp",
       "status": "unchanged",
       "version": "27.1.19",
-      "ms": 136
+      "ms": 78
     },
     {
       "cask": "zed",
       "status": "unchanged",
       "version": "1.33.0",
-      "ms": 79
+      "ms": 77
     },
     {
       "cask": "zoom",
       "status": "unchanged",
       "version": "7.3.0.93366",
-      "ms": 8
+      "ms": 9
     }
   ]
 }
