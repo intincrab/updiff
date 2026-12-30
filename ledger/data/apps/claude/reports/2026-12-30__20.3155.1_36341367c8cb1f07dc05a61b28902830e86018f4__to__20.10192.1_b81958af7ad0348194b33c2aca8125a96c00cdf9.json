@@ -1,0 +1,281 @@
+{
+  "cask": "claude",
+  "name": "Claude",
+  "detectedAt": "2026-12-30T14:33:46.879Z",
+  "from": {
+    "version": "20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4",
+    "appVersion": "20.3155.1",
+    "build": "20.3155.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip",
+    "sha256": "0b9b6cd05c500d56c5bb2ac48a2fdbd3e13206d7e8577eb3d49cef2da717bea4",
+    "bytes": 426227413,
+    "scannedAt": "2026-12-25T14:06:29.833Z",
+    "fingerprint": "cee363162a6b9727399732717c7d225a",
+    "report": "reports/2026-12-25__19.56994.1_2725f49e33ce3f892f8eaae5d66e86c1209260b5__to__20.3155.1_36341367c8cb1f07dc05a61b28902830e86018f4.json"
+  },
+  "to": {
+    "version": "20.10192.1,b81958af7ad0348194b33c2aca8125a96c00cdf9",
+    "appVersion": "20.10192.1",
+    "build": "20.10192.1",
+    "url": "https://downloads.claude.ai/releases/darwin/universal/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.zip",
+    "sha256": "7df1e1d02a05d8170906b8cc479861b04e3c0a70118644b841f3d96f7281f3c7",
+    "bytes": 432804700,
+    "scannedAt": "2026-12-30T14:33:46.879Z",
+    "fingerprint": "4e1c7a7ac60c1a8cf62f11e6198ce5db"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Claude",
+      "bundleId": "com.anthropic.claudefordesktop"
+    },
+    "from": {
+      "version": "20.3155.1",
+      "build": "20.3155.1",
+      "takenAt": "2026-12-25T14:06:29.602Z",
+      "path": "Claude 20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4 (Homebrew cask claude)"
+    },
+    "to": {
+      "version": "20.10192.1",
+      "build": "20.10192.1",
+      "takenAt": "2026-12-30T14:33:46.580Z",
+      "path": "Claude 20.10192.1,b81958af7ad0348194b33c2aca8125a96c00cdf9 (Homebrew cask claude)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain adobelogin.com",
+        "detail": "ims-na1.adobelogin.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-j04xp8gt.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain facebookmail.com",
+        "detail": "facebookmail.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-lz22stao.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain lucid.co",
+        "detail": "lucid.co (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain magicpatterns.com",
+        "detail": "magicpatterns.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain metamail.com",
+        "detail": "metamail.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-lz22stao.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain personio.com",
+        "detail": "login.personio.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-j04xp8gt.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain replit.com",
+        "detail": "replit.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain slack-mail.com",
+        "detail": "slack-mail.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-lz22stao.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain v0.dev",
+        "detail": "v0.dev (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vanihq.ca",
+        "detail": "vanihq.ca (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vanihq.com",
+        "detail": "vanihq.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vanihq.com.au",
+        "detail": "vanihq.com.au (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vanihq.eu",
+        "detail": "vanihq.eu (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain vanihq.in",
+        "detail": "vanihq.in (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain wix.com",
+        "detail": "wix.com (seen only as a bare string, not in a URL)",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under base44.com",
+        "detail": "base44.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under canva.com",
+        "detail": "canva.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under dropbox.com",
+        "detail": "www.dropbox.com",
+        "where": [
+          "Contents/Frameworks/libScriptText.dylib",
+          "Contents/Resources/app.asar:.vite/build/index.chunk-j04xp8gt.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under hubspot.com",
+        "detail": "hubspot.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under lovable.dev",
+        "detail": "lovable.dev",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "added",
+        "title": "New host under miro.com",
+        "detail": "miro.com",
+        "where": [
+          "Contents/Resources/app.asar:.vite/build/frame-local-worker/frameLocalWorker.js"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +8.5 MB (+0.8%), files 321 → 321"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 20.3155.1 (20.3155.1) → 20.10192.1 (20.10192.1)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 15,
+      "info": 8
+    },
+    "identical": false
+  }
+}
