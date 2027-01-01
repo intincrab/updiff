@@ -1,0 +1,120 @@
+{
+  "cask": "alt-tab",
+  "name": "AltTab",
+  "detectedAt": "2027-01-01T15:11:39.806Z",
+  "from": {
+    "version": "11.12.0",
+    "appVersion": "11.12.0",
+    "build": "11.12.0",
+    "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.12.0/AltTab-11.12.0.zip",
+    "sha256": "9df3000ad4e423267c3207f7cee51f4d09b13626d11231ae9578dcb609def26e",
+    "bytes": 5133301,
+    "scannedAt": "2026-12-16T02:29:47.670Z",
+    "fingerprint": "d5c8c5144f726e115bf4e00bb869537c",
+    "report": "reports/2026-12-16__11.11.0__to__11.12.0.json"
+  },
+  "to": {
+    "version": "11.13.0",
+    "appVersion": "11.13.0",
+    "build": "11.13.0",
+    "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.13.0/AltTab-11.13.0.zip",
+    "sha256": "d15759e22c164b17b0831157093d5d93838c61d23290fb2f21ddca239e225790",
+    "bytes": 5703382,
+    "scannedAt": "2027-01-01T15:11:39.806Z",
+    "fingerprint": "b0572d8738604f4963ec1cb34757708d"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "AltTab",
+      "bundleId": "com.lwouis.alt-tab-macos"
+    },
+    "from": {
+      "version": "11.12.0",
+      "build": "11.12.0",
+      "takenAt": "2026-12-16T02:29:47.658Z",
+      "path": "AltTab 11.12.0 (Homebrew cask alt-tab)"
+    },
+    "to": {
+      "version": "11.13.0",
+      "build": "11.13.0",
+      "takenAt": "2027-01-01T15:11:39.755Z",
+      "path": "AltTab 11.13.0 (Homebrew cask alt-tab)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain alt-tab.app",
+        "detail": "alt-tab.app",
+        "where": [
+          "Contents/MacOS/AltTab"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "entitlement",
+        "change": "removed",
+        "title": "Entitlement com.apple.security.app-sandbox removed",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "entitlement",
+        "change": "removed",
+        "title": "Entitlement com.apple.security.app-sandbox removed",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "entitlement",
+        "change": "removed",
+        "title": "Entitlement com.apple.security.cs.disable-library-validation removed",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "entitlement",
+        "change": "removed",
+        "title": "Entitlement com.apple.security.cs.disable-library-validation removed",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "code",
+        "change": "changed",
+        "title": "Sparkle.framework 1.0 → 2.11.1",
+        "where": [
+          "Contents/Frameworks/Sparkle.framework"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +1.1 MB (+9.1%), files 131 → 128"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 11.12.0 (11.12.0) → 11.13.0 (11.13.0)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 7
+    },
+    "identical": false
+  }
+}

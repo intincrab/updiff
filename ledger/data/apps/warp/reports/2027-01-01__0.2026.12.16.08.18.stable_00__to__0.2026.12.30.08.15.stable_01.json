@@ -1,0 +1,82 @@
+{
+  "cask": "warp",
+  "name": "Warp",
+  "detectedAt": "2027-01-01T15:12:20.384Z",
+  "from": {
+    "version": "0.2026.12.16.08.18.stable_00",
+    "appVersion": "0.2026.12.16.08.18.00",
+    "build": "0.2026.12.16.08.18.00",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.12.16.08.18.stable_00&package=dmg",
+    "sha256": "ad1d8b65bb33661f44236ed15f0d46f6c8e002360279e32a973b37750e23f040",
+    "bytes": 342803777,
+    "scannedAt": "2026-12-18T13:07:04.940Z",
+    "fingerprint": "f9c5899ea765a5bb4ed5a7a94fbae04c",
+    "report": "reports/2026-12-18__0.2026.12.09.08.19.stable_01__to__0.2026.12.16.08.18.stable_00.json"
+  },
+  "to": {
+    "version": "0.2026.12.30.08.15.stable_01",
+    "appVersion": "0.2026.12.30.08.15.01",
+    "build": "0.2026.12.30.08.15.01",
+    "url": "https://app.warp.dev/download/brew?version=v0.2026.12.30.08.15.stable_01&package=dmg",
+    "sha256": "1124543452eb87dcb3c73b0ca2952472c23431a49c00e4bb4754d2faef75500a",
+    "bytes": 343327473,
+    "scannedAt": "2027-01-01T15:12:20.384Z",
+    "fingerprint": "5f8c1b6e1181a95b86294efc06b571df"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "Warp",
+      "bundleId": "dev.warp.Warp-Stable"
+    },
+    "from": {
+      "version": "0.2026.12.16.08.18.00",
+      "build": "0.2026.12.16.08.18.00",
+      "takenAt": "2026-12-18T13:07:04.762Z",
+      "path": "Warp 0.2026.12.16.08.18.stable_00 (Homebrew cask warp)"
+    },
+    "to": {
+      "version": "0.2026.12.30.08.15.01",
+      "build": "0.2026.12.30.08.15.01",
+      "takenAt": "2027-01-01T15:12:20.225Z",
+      "path": "Warp 0.2026.12.30.08.15.stable_01 (Homebrew cask warp)"
+    },
+    "findings": [
+      {
+        "severity": "notable",
+        "category": "host",
+        "change": "added",
+        "title": "New domain x.ai",
+        "detail": "auth.x.ai",
+        "where": [
+          "Contents/MacOS/stable"
+        ]
+      },
+      {
+        "severity": "info",
+        "category": "host",
+        "change": "removed",
+        "title": "2 domains no longer mentioned",
+        "detail": "chatgpt.com, helperurl.https"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size +1.6 MB (+0.2%), files 251 → 251"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 0.2026.12.16.08.18.00 (0.2026.12.16.08.18.00) → 0.2026.12.30.08.15.01 (0.2026.12.30.08.15.01)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 1,
+      "info": 3
+    },
+    "identical": false
+  }
+}
