@@ -1,0 +1,65 @@
+{
+  "cask": "chatgpt",
+  "name": "ChatGPT",
+  "detectedAt": "2027-01-02T13:56:24.860Z",
+  "from": {
+    "version": "26.1218.102019",
+    "appVersion": "26.1218.102019",
+    "build": "49173",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.102019.zip",
+    "sha256": "83c14e62bf4930b4bdc5b4c9898b6d4db389dbd9c1c976a88b4837afef9372cd",
+    "bytes": 746945049,
+    "scannedAt": "2026-12-29T15:15:56.825Z",
+    "fingerprint": "495981316aef8e12e4025a4dd8a707f3",
+    "report": "reports/2026-12-29__26.1218.51550__to__26.1218.102019.json"
+  },
+  "to": {
+    "version": "26.1218.151242",
+    "appVersion": "26.1218.151242",
+    "build": "49946",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.151242.zip",
+    "sha256": "ca37ef76582607f1d90ee4e5d01a9c190f764894a37cd8474b3563d07c7137ee",
+    "bytes": 746941524,
+    "scannedAt": "2027-01-02T13:56:24.860Z",
+    "fingerprint": "bbb8aa26e3abf7a6c5c2b9fc61727dfa"
+  },
+  "deep": false,
+  "report": {
+    "app": {
+      "name": "ChatGPT",
+      "bundleId": "com.openai.codex"
+    },
+    "from": {
+      "version": "26.1218.102019",
+      "build": "49173",
+      "takenAt": "2026-12-29T15:15:55.967Z",
+      "path": "ChatGPT 26.1218.102019 (Homebrew cask chatgpt)"
+    },
+    "to": {
+      "version": "26.1218.151242",
+      "build": "49946",
+      "takenAt": "2027-01-02T13:56:24.498Z",
+      "path": "ChatGPT 26.1218.151242 (Homebrew cask chatgpt)"
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Size -25.1 KB (-0.0%), files 3611 → 3611"
+      },
+      {
+        "severity": "info",
+        "category": "identity",
+        "change": "changed",
+        "title": "Version 26.1218.102019 (49173) → 26.1218.151242 (49946)"
+      }
+    ],
+    "counts": {
+      "high": 0,
+      "notable": 0,
+      "info": 2
+    },
+    "identical": false
+  }
+}
